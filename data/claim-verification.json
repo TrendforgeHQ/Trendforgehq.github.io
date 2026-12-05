@@ -1,17 +1,968 @@
 {
   "version": 18,
-  "generatedAt": "2026-12-05T14:59:05.293Z",
-  "articlePath": "",
-  "articleTitle": "",
-  "claimCount": 0,
+  "generatedAt": "2026-12-05T23:41:06.613Z",
+  "articlePath": "content/articles/openai-and-anthropic-ai-models-expose-internet-cryptography-flaws.md",
+  "articleTitle": "OpenAI and Anthropic: AI Models Expose Internet Cryptography Flaws",
+  "verificationMode": "authoritative-evidence-pack-v20-fact-map-synthesis",
+  "sourceCount": 4,
+  "usableSourceCount": 4,
+  "claimCount": 11,
   "editorialCount": 0,
-  "verified": 0,
-  "partial": 0,
-  "unsupported": 1,
+  "verified": 6,
+  "partial": 5,
+  "unsupported": 0,
   "sourceUnavailable": 0,
-  "averageConfidence": 0,
-  "pass": false,
-  "reason": "Generated article does not match the current brief (state=mismatch).",
-  "claims": [],
+  "averageConfidence": 80,
+  "pass": true,
+  "policy": {
+    "verifiedMin": 62,
+    "partialMin": 45,
+    "blockUnsupported": true,
+    "minimumAverageConfidence": 60,
+    "numericMismatchAlwaysBlocks": true,
+    "entitySupportRequired": true,
+    "sourceScopedEvidence": true,
+    "semanticNormalization": true,
+    "contextualSynthesis": true,
+    "multiPassageComposition": true,
+    "factMapSynthesis": true,
+    "synthesisRequiresTwoCoreFacts": true,
+    "synthesisProvenanceRequired": true,
+    "topicDriftDetection": true,
+    "contradictionDetection": true,
+    "directEvidencePack": true,
+    "authoritativePackCanonical": true,
+    "reextractPublisherPages": false,
+    "claimAudit": true,
+    "atomicClaimExtraction": true,
+    "editorialAnalysisExcluded": true,
+    "repairMayReplaceOnlyFailedSentences": true,
+    "partialClaimsNonBlocking": true,
+    "modifierEvidenceSufficiency": true,
+    "markdownAwareSegmentation": true,
+    "citationAwareSegmentation": true
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption - Engadget",
+      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "domain": "engadget.com",
+      "passageCount": 2,
+      "articleBodyLength": 619
+    },
+    {
+      "id": "S2",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet - BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "domain": "bleepingcomputer.com",
+      "passageCount": 5,
+      "articleBodyLength": 779
+    },
+    {
+      "id": "S3",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "domain": "theverge.com",
+      "passageCount": 2,
+      "articleBodyLength": 475
+    },
+    {
+      "id": "S4",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "domain": "thehackernews.com",
+      "passageCount": 3,
+      "articleBodyLength": 382
+    }
+  ],
+  "claims": [
+    {
+      "index": 1,
+      "claim": "In a significant development, OpenAI and Anthropic have released a joint statement confirming that their unreleased AI models have discovered weaknesses in the cryptography that underpins internet security.",
+      "status": "partial",
+      "classification": "supported_with_context",
+      "confidence": 89,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption - Engadget",
+      "bestUrl": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "bestDomain": "engadget.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F1",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 89
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 89,
+          "passageIndex": 2
+        },
+        {
+          "factId": "F8",
+          "sourceId": "S3",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 80,
+          "passageIndex": 3
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-FF1,S3-FF8",
+      "evidence": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information. Their joint statement begins: > In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+      "bestPassage": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information. Their joint statement begins: > In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+      "matchedPassages": [
+        "S1-P1",
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "openai",
+        "and",
+        "anthropic",
+        "release",
+        "joint",
+        "statement",
+        "confirm",
+        "unreleas",
+        "models",
+        "weakness",
+        "the",
+        "cryptography",
+        "internet",
+        "security"
+      ],
+      "entityShared": [
+        "openai",
+        "anthropic"
+      ],
+      "topicShared": [
+        "openai",
+        "and",
+        "anthropic",
+        "weakness",
+        "cryptography",
+        "internet"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [
+        "significant"
+      ],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": true,
+        "attributionDropped": true,
+        "blocked": true
+      },
+      "factCoverage": 2,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored"
+    },
+    {
+      "index": 2,
+      "claim": "This revelation comes days after US government agencies announced that AI companies had disclosed discoveries that could threaten digital infrastructure.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 81,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption - Engadget",
+      "bestUrl": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "bestDomain": "engadget.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F1",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 81
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 81,
+          "passageIndex": 2
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-P1",
+      "evidence": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "bestPassage": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "matchedPassages": [
+        "S1-P1",
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "days",
+        "government",
+        "agenci",
+        "announce",
+        "compani",
+        "had",
+        "disclos",
+        "discoveri",
+        "threaten",
+        "infrastructure"
+      ],
+      "entityShared": [],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": true,
+        "evidenceAttributed": true,
+        "claimAttributed": true,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage"
+    },
+    {
+      "index": 3,
+      "claim": "The joint statement reveals that researchers at both companies independently identified these vulnerabilities while testing their models.",
+      "status": "partial",
+      "classification": "supported_with_context",
+      "confidence": 58,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "bestUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "bestDomain": "theverge.com",
+      "sourceId": "S3",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F8",
+        "sourceId": "S3",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 51
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F8",
+          "sourceId": "S3",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 51,
+          "passageIndex": 3
+        },
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 41,
+          "passageIndex": 2
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S3-FF8,S1-FF1",
+      "evidence": "Their joint statement begins: > In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "bestPassage": "Their joint statement begins: > In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "matchedPassages": [
+        "S3-BODY",
+        "S3-P1"
+      ],
+      "sharedTerms": [
+        "the",
+        "joint",
+        "statement",
+        "researcher",
+        "compani",
+        "test",
+        "models"
+      ],
+      "entityShared": [],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": true,
+        "blocked": true
+      },
+      "factCoverage": 2,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored"
+    },
+    {
+      "index": 4,
+      "claim": "These weaknesses are inherent in the mathematical foundations of current cryptographic systems, which are widely used to protect sensitive information online.",
+      "status": "partial",
+      "classification": "uncertain",
+      "confidence": 50,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption - Engadget",
+      "bestUrl": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "bestDomain": "engadget.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F1",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 41
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 41,
+          "passageIndex": 2
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "bestPassage": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P1"
+      ],
+      "sharedTerms": [
+        "weakness",
+        "are",
+        "the",
+        "protect",
+        "sensitive",
+        "information"
+      ],
+      "entityShared": [],
+      "topicShared": [
+        "weakness"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": true,
+        "attributionDropped": true,
+        "blocked": true
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage"
+    },
+    {
+      "index": 5,
+      "claim": "In response to these findings, OpenAI and Anthropic are expediting their transition to post-quantum cryptography.Anthropic and OpenAI are significantly accelerating their own migrations to post‑quantum cryptography, bringing forward timelines originally spanning several years to the first half of 2027, with critical systems transitioning even sooner.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 93,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Anthropic, OpenAI confirm flaws in cryptography securing the internet - BleepingComputer",
+      "bestUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "bestDomain": "bleepingcomputer.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F4",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 93
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F4",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 93,
+          "passageIndex": 10
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-FF4",
+      "evidence": "However, Anthropic and OpenAI are significantly accelerating their own migrations to post-quantum cryptography, bringing forward timelines originally spanning several years to the first half of 2027, with critical systems transitioning even sooner.",
+      "bestPassage": "However, Anthropic and OpenAI are significantly accelerating their own migrations to post-quantum cryptography, bringing forward timelines originally spanning several years to the first half of 2027, with critical systems transitioning even sooner.",
+      "matchedPassages": [
+        "S2-P2",
+        "S2-BODY"
+      ],
+      "sharedTerms": [
+        "openai",
+        "and",
+        "anthropic",
+        "are",
+        "transition",
+        "post",
+        "quantum",
+        "cryptography",
+        "significantly",
+        "accelerate",
+        "own",
+        "migration",
+        "bring",
+        "forward",
+        "timelin",
+        "originally",
+        "spann",
+        "several",
+        "year",
+        "the",
+        "first",
+        "half",
+        "2027",
+        "critical",
+        "system",
+        "sooner"
+      ],
+      "entityShared": [
+        "openai",
+        "anthropic"
+      ],
+      "topicShared": [
+        "openai",
+        "and",
+        "anthropic",
+        "cryptography"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": true,
+      "directExact": true,
+      "matchingMode": "direct-exact-evidence"
+    },
+    {
+      "index": 6,
+      "claim": "The companies are also collaborating with the US government to support the broader implementation of post-quantum cryptography standards.",
+      "status": "partial",
+      "classification": "supported_with_context",
+      "confidence": 81,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption - Engadget",
+      "bestUrl": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "bestDomain": "engadget.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F2",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 56
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F9",
+          "sourceId": "S3",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 63,
+          "passageIndex": 2
+        },
+        {
+          "factId": "F2",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 56,
+          "passageIndex": 5
+        },
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 54,
+          "passageIndex": 2
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S3-FF9,S1-FF2,S1-FF1",
+      "evidence": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. OpenAI, Anthropic and other tech companies said they are working with the government to support the implementation of this transition. Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "bestPassage": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. OpenAI, Anthropic and other tech companies said they are working with the government to support the implementation of this transition. Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "the",
+        "compani",
+        "are",
+        "government",
+        "support",
+        "implementation",
+        "post",
+        "quantum",
+        "cryptography",
+        "standard"
+      ],
+      "entityShared": [],
+      "topicShared": [
+        "cryptography"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": true,
+        "attributionDropped": true,
+        "blocked": true
+      },
+      "factCoverage": 3,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored"
+    },
+    {
+      "index": 7,
+      "claim": "Importantly, the companies emphasize that these discoveries are unrelated to Anthropic's research into lattice cryptography, which was published on Monday.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 87,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Anthropic, OpenAI confirm flaws in cryptography securing the internet - BleepingComputer",
+      "bestUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "bestDomain": "bleepingcomputer.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F5",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 87
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F5",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 87,
+          "passageIndex": 21
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-P3",
+      "evidence": "The companies also confirmed that these discoveries are unrelated to Anthropic's research into lattice cryptography published Monday .",
+      "bestPassage": "The companies also confirmed that these discoveries are unrelated to Anthropic's research into lattice cryptography published Monday .",
+      "matchedPassages": [
+        "S2-P3",
+        "S2-BODY"
+      ],
+      "sharedTerms": [
+        "the",
+        "compani",
+        "discoveri",
+        "are",
+        "unrelat",
+        "anthropic",
+        "research",
+        "lattice",
+        "cryptography",
+        "publish",
+        "monday"
+      ],
+      "entityShared": [
+        "anthropic",
+        "monday"
+      ],
+      "topicShared": [
+        "anthropic",
+        "cryptography"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage"
+    },
+    {
+      "index": 8,
+      "claim": "This clarification comes after widespread criticism and speculation that an unreleased AI model had cracked RSA-2048 encryption, only for Anthropic to release theoretical research papers with no immediate impact on existing cryptographic standards.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 93,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Anthropic, OpenAI confirm flaws in cryptography securing the internet - BleepingComputer",
+      "bestUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "bestDomain": "bleepingcomputer.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F6",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 91
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F6",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 91,
+          "passageIndex": 22
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-BODY",
+      "evidence": "That disclosure drew widespread criticism after days of speculation that an unreleased AI model had cracked RSA-2048 encryption, only for Anthropic to publish four theoretical research papers with no immediate implications for existing cryptographic standards.",
+      "bestPassage": "That disclosure drew widespread criticism after days of speculation that an unreleased AI model had cracked RSA-2048 encryption, only for Anthropic to publish four theoretical research papers with no immediate implications for existing cryptographic standards.",
+      "matchedPassages": [
+        "S2-BODY",
+        "S2-P4"
+      ],
+      "sharedTerms": [
+        "widespread",
+        "criticism",
+        "and",
+        "speculation",
+        "unreleas",
+        "models",
+        "had",
+        "crack",
+        "rsa",
+        "2048",
+        "encryption",
+        "for",
+        "anthropic",
+        "theoretical",
+        "research",
+        "paper",
+        "immediate",
+        "exist",
+        "cryptographic",
+        "standard"
+      ],
+      "entityShared": [
+        "rsa",
+        "2048",
+        "anthropic"
+      ],
+      "topicShared": [
+        "and",
+        "anthropic"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage"
+    },
+    {
+      "index": 9,
+      "claim": "OpenAI and Anthropic's joint statement confirms that their unreleased AI models have identified weaknesses in internet cryptography, prompting a call for faster post-quantum cryptography adoption.",
+      "status": "partial",
+      "classification": "supported_with_context",
+      "confidence": 87,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption - Engadget",
+      "bestUrl": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "bestDomain": "engadget.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F1",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 87
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 87,
+          "passageIndex": 2
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-P1",
+      "evidence": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "bestPassage": "Days after US government agencies announced that AI companies had disclosed discoveries that could threaten the security of digital infrastructure, OpenAI and Anthropic have released a joint statement confirming their unreleased models \"found weaknesses in some of the cryptography that protects the internet.\" In the statement published on Saturday, the companies echoed the government's call for a speedier transition to post-quantum cryptography for securing sensitive information.",
+      "matchedPassages": [
+        "S1-P1",
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "openai",
+        "and",
+        "anthropic",
+        "joint",
+        "statement",
+        "confirm",
+        "unreleas",
+        "models",
+        "weakness",
+        "internet",
+        "cryptography",
+        "call",
+        "for",
+        "post",
+        "quantum"
+      ],
+      "entityShared": [
+        "openai",
+        "anthropic"
+      ],
+      "topicShared": [
+        "openai",
+        "and",
+        "anthropic",
+        "weakness",
+        "internet",
+        "cryptography"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": true,
+        "attributionDropped": true,
+        "blocked": true
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage"
+    },
+    {
+      "index": 10,
+      "claim": "The companies are accelerating their own migrations to post-quantum cryptography, with critical systems transitioning by the first half of 2027.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 87,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Anthropic, OpenAI confirm flaws in cryptography securing the internet - BleepingComputer",
+      "bestUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "bestDomain": "bleepingcomputer.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F4",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 87
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F4",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 87,
+          "passageIndex": 10
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-FF4",
+      "evidence": "However, Anthropic and OpenAI are significantly accelerating their own migrations to post-quantum cryptography, bringing forward timelines originally spanning several years to the first half of 2027, with critical systems transitioning even sooner.",
+      "bestPassage": "However, Anthropic and OpenAI are significantly accelerating their own migrations to post-quantum cryptography, bringing forward timelines originally spanning several years to the first half of 2027, with critical systems transitioning even sooner.",
+      "matchedPassages": [
+        "S2-BODY",
+        "S2-P2"
+      ],
+      "sharedTerms": [
+        "the",
+        "are",
+        "accelerate",
+        "own",
+        "migration",
+        "post",
+        "quantum",
+        "cryptography",
+        "critical",
+        "system",
+        "transition",
+        "first",
+        "half",
+        "2027"
+      ],
+      "entityShared": [],
+      "topicShared": [
+        "cryptography"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": true,
+      "directExact": true,
+      "matchingMode": "direct-exact-evidence"
+    },
+    {
+      "index": 11,
+      "claim": "These discoveries are distinct from Anthropic's lattice cryptography research, which has not led to any immediate changes in cryptographic standards.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 73,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Anthropic, OpenAI confirm flaws in cryptography securing the internet - BleepingComputer",
+      "bestUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "bestDomain": "bleepingcomputer.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F5",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 52
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F5",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 52,
+          "passageIndex": 21
+        },
+        {
+          "factId": "F12",
+          "sourceId": "S4",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 49,
+          "passageIndex": 10
+        },
+        {
+          "factId": "F6",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 41,
+          "passageIndex": 22
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-FF5,S4-FF12,S2-FF6",
+      "evidence": "The companies also confirmed that these discoveries are unrelated to Anthropic's research into lattice cryptography published Monday . The weaknesses are unrelated to Anthropic's lattice cryptography research , the statement said. That disclosure drew widespread criticism after days of speculation that an unreleased AI model had cracked RSA-2048 encryption, only for Anthropic to publish four theoretical research papers with no immediate implications for existing cryptographic standards.",
+      "bestPassage": "The companies also confirmed that these discoveries are unrelated to Anthropic's research into lattice cryptography published Monday . The weaknesses are unrelated to Anthropic's lattice cryptography research , the statement said. That disclosure drew widespread criticism after days of speculation that an unreleased AI model had cracked RSA-2048 encryption, only for Anthropic to publish four theoretical research papers with no immediate implications for existing cryptographic standards.",
+      "matchedPassages": [
+        "S2-BODY",
+        "S2-P3"
+      ],
+      "sharedTerms": [
+        "discoveri",
+        "are",
+        "anthropic",
+        "lattice",
+        "cryptography",
+        "research",
+        "immediate",
+        "cryptographic",
+        "standard"
+      ],
+      "entityShared": [
+        "anthropic"
+      ],
+      "topicShared": [
+        "anthropic",
+        "cryptography"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 3,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored"
+    }
+  ],
   "editorial": []
 }
