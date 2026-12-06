@@ -2,109 +2,14 @@
   "version": 10,
   "providers": {
     "Groq": {
-      "failures": 140,
+      "failures": 141,
       "quotaBlockedUntil": 0,
       "lastStatus": 200,
-      "lastError": "No repair objects",
-      "lastClass": "error",
-      "successes": 444,
-      "lastSuccessAt": "2026-12-06T14:56:39.022Z",
+      "lastError": null,
+      "lastClass": "success",
+      "successes": 448,
+      "lastSuccessAt": "2026-12-06T23:52:31.870Z",
       "history": [
-        {
-          "at": 1795963675809,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 1289,
-          "usage": {
-            "queue_time": 0.118942009,
-            "prompt_tokens": 5201,
-            "prompt_time": 0.276584785,
-            "completion_tokens": 719,
-            "completion_time": 0.723797398,
-            "total_tokens": 5920,
-            "total_time": 1.000382183,
-            "completion_tokens_details": {
-              "reasoning_tokens": 38
-            }
-          }
-        },
-        {
-          "at": 1795995301739,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 1649,
-          "usage": {
-            "queue_time": 0.22163474,
-            "prompt_tokens": 4911,
-            "prompt_time": 0.269693934,
-            "completion_tokens": 923,
-            "completion_time": 0.950419407,
-            "total_tokens": 5834,
-            "total_time": 1.220113341,
-            "completion_tokens_details": {
-              "reasoning_tokens": 34
-            }
-          }
-        },
-        {
-          "at": 1795995319144,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 15680,
-          "usage": {
-            "queue_time": 0.118414964,
-            "prompt_tokens": 3010,
-            "prompt_time": 0.160527565,
-            "completion_tokens": 1600,
-            "completion_time": 1.645538664,
-            "total_tokens": 4610,
-            "total_time": 1.806066229,
-            "completion_tokens_details": {
-              "reasoning_tokens": 1354
-            }
-          }
-        },
-        {
-          "at": 1795995356293,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 22138,
-          "usage": {
-            "queue_time": 0.098028476,
-            "prompt_tokens": 3049,
-            "prompt_time": 0.163724221,
-            "completion_tokens": 1112,
-            "completion_time": 1.196012755,
-            "total_tokens": 4161,
-            "total_time": 1.359736976,
-            "completion_tokens_details": {
-              "reasoning_tokens": 821
-            }
-          }
-        },
-        {
-          "at": 1795995386026,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 29589,
-          "usage": {
-            "queue_time": 0.118316358,
-            "prompt_tokens": 3010,
-            "prompt_time": 0.171779386,
-            "completion_tokens": 552,
-            "completion_time": 0.563965281,
-            "total_tokens": 3562,
-            "total_time": 0.735744667,
-            "completion_tokens_details": {
-              "reasoning_tokens": 294
-            }
-          }
-        },
         {
           "at": 1796061075744,
           "ok": true,
@@ -376,19 +281,101 @@
           "ok": false,
           "class": "error",
           "status": 200
+        },
+        {
+          "at": 1796600884325,
+          "ok": false,
+          "class": "request",
+          "status": 400
+        },
+        {
+          "at": 1796601096071,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 1518,
+          "usage": {
+            "queue_time": 0.030696772,
+            "prompt_tokens": 5288,
+            "prompt_time": 0.315443814,
+            "completion_tokens": 850,
+            "completion_time": 0.897735579,
+            "total_tokens": 6138,
+            "total_time": 1.2131793929999999,
+            "completion_tokens_details": {
+              "reasoning_tokens": 47
+            }
+          }
+        },
+        {
+          "at": 1796601112589,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 15406,
+          "usage": {
+            "queue_time": 0.169271721,
+            "prompt_tokens": 3507,
+            "prompt_time": 0.188033274,
+            "completion_tokens": 755,
+            "completion_time": 0.764368031,
+            "total_tokens": 4262,
+            "total_time": 0.952401305,
+            "completion_tokens_details": {
+              "reasoning_tokens": 456
+            }
+          }
+        },
+        {
+          "at": 1796601134331,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 21365,
+          "usage": {
+            "queue_time": 0.136815228,
+            "prompt_tokens": 1867,
+            "prompt_time": 0.101379514,
+            "completion_tokens": 605,
+            "completion_time": 0.633307642,
+            "total_tokens": 2472,
+            "total_time": 0.734687156,
+            "completion_tokens_details": {
+              "reasoning_tokens": 363
+            }
+          }
+        },
+        {
+          "at": 1796601151870,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 2537,
+          "usage": {
+            "queue_time": 0.168058566,
+            "prompt_tokens": 1906,
+            "prompt_time": 0.116717564,
+            "completion_tokens": 586,
+            "completion_time": 0.631902529,
+            "total_tokens": 2492,
+            "total_time": 0.748620093,
+            "completion_tokens_details": {
+              "reasoning_tokens": 354
+            }
+          }
         }
       ],
-      "lastLatencyMs": 5359,
+      "lastLatencyMs": 2537,
       "lastUsage": {
-        "queue_time": 0.119431002,
-        "prompt_tokens": 2066,
-        "prompt_time": 0.125529906,
-        "completion_tokens": 388,
-        "completion_time": 0.409861271,
-        "total_tokens": 2454,
-        "total_time": 0.535391177,
+        "queue_time": 0.168058566,
+        "prompt_tokens": 1906,
+        "prompt_time": 0.116717564,
+        "completion_tokens": 586,
+        "completion_time": 0.631902529,
+        "total_tokens": 2492,
+        "total_time": 0.748620093,
         "completion_tokens_details": {
-          "reasoning_tokens": 206
+          "reasoning_tokens": 354
         }
       }
     },
@@ -746,7 +733,7 @@
       "lastClass": "error"
     },
     "OpenRouter": {
-      "failures": 122,
+      "failures": 124,
       "quotaBlockedUntil": 0,
       "lastStatus": 404,
       "lastError": "404: {\"error\":{\"message\":\"liquid/lfm-2.5-2.6b:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_3JMLXasaSz6nyI4cn1uM6VTlW3j\"}",
@@ -754,18 +741,6 @@
       "successes": 3,
       "lastSuccessAt": "2026-10-26T18:01:53.331Z",
       "history": [
-        {
-          "at": 1791430529847,
-          "ok": false,
-          "class": "rate_limit",
-          "status": 429
-        },
-        {
-          "at": 1791430538131,
-          "ok": false,
-          "class": "rate_limit",
-          "status": 429
-        },
         {
           "at": 1791517189496,
           "ok": false,
@@ -897,6 +872,18 @@
           "ok": false,
           "class": "request",
           "status": 404
+        },
+        {
+          "at": 1796601093552,
+          "ok": false,
+          "class": "request",
+          "status": 404
+        },
+        {
+          "at": 1796601094049,
+          "ok": false,
+          "class": "request",
+          "status": 404
         }
       ],
       "lastLatencyMs": 11010,
@@ -925,20 +912,14 @@
       }
     },
     "Cohere": {
-      "failures": 143,
-      "quotaBlockedUntil": 0,
-      "lastStatus": 200,
-      "lastError": null,
-      "lastClass": "success",
+      "failures": 144,
+      "quotaBlockedUntil": 1796601118333,
+      "lastStatus": 0,
+      "lastError": "The operation was aborted due to timeout",
+      "lastClass": "transient",
       "successes": 34,
       "lastSuccessAt": "2026-12-06T14:57:06.929Z",
       "history": [
-        {
-          "at": 1791632227087,
-          "ok": false,
-          "class": "transient",
-          "status": 200
-        },
         {
           "at": 1791632268463,
           "ok": false,
@@ -1268,6 +1249,12 @@
             },
             "cached_tokens": 144
           }
+        },
+        {
+          "at": 1796601088333,
+          "ok": false,
+          "class": "transient",
+          "status": 0
         }
       ],
       "lastLatencyMs": 10235,
@@ -1285,5 +1272,5 @@
     }
   },
   "rotationCursor": 0,
-  "updatedAt": "2026-12-06T14:57:06.929Z"
+  "updatedAt": "2026-12-06T23:52:31.870Z"
 }
