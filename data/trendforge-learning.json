@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T03:35:48.271Z",
+  "updatedAt": "2026-12-10T23:29:02.401Z",
   "mode": "shadow",
   "policy": {
     "advisoryOnly": true,
@@ -26,7 +26,7 @@
   },
   "evidence": {
     "samples": 120,
-    "passRate": 32,
+    "passRate": 33,
     "blockRate": 9,
     "strongRate": 10,
     "singleSourceRate": 23
@@ -50,8 +50,8 @@
     },
     "Cohere": {
       "samples": 120,
-      "successes": 3172,
-      "failures": 17165,
+      "successes": 3187,
+      "failures": 17166,
       "successRate": 16,
       "cooldownRuns": 0,
       "latestStatus": 0,
@@ -59,8 +59,8 @@
     },
     "Gemini": {
       "samples": 120,
-      "successes": 2524,
-      "failures": 10901,
+      "successes": 2548,
+      "failures": 10910,
       "successRate": 19,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -68,8 +68,8 @@
     },
     "Groq": {
       "samples": 120,
-      "successes": 41098,
-      "failures": 16475,
+      "successes": 41326,
+      "failures": 16483,
       "successRate": 71,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -86,8 +86,8 @@
     },
     "OpenRouter": {
       "samples": 120,
-      "successes": 333,
-      "failures": 14241,
+      "successes": 334,
+      "failures": 14249,
       "successRate": 2,
       "cooldownRuns": 0,
       "latestStatus": 404,
@@ -192,14 +192,14 @@
   },
   "trends": {
     "latestVsPrevious": {
-      "evidencePassRate": 3,
-      "evidenceBlockRate": 1,
-      "claimConfidence": -2,
-      "claimUnsupported": 1,
+      "evidencePassRate": 0,
+      "evidenceBlockRate": 0,
+      "claimConfidence": 0,
+      "claimUnsupported": 0,
       "editorialAverage": 0
     },
-    "latestRunAt": "2026-12-10T03:34:45.698Z",
-    "previousRunAt": "2026-12-09T11:56:55.622Z"
+    "latestRunAt": "2026-12-10T23:27:45.122Z",
+    "previousRunAt": "2026-12-10T03:34:45.698Z"
   },
   "signals": [
     {
@@ -210,8 +210,8 @@
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "singleSource": 6180,
-        "strong": 2637
+        "singleSource": 6185,
+        "strong": 2664
       }
     },
     {
@@ -240,38 +240,38 @@
       "id": "evidence-pass-rate-change",
       "type": "trend",
       "observation": false,
-      "detail": "Evidence pass rate changed by +3 percentage points versus the previous run.",
+      "detail": "Evidence pass rate changed by +0 percentage points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 3
+        "delta": 0
       }
     },
     {
       "id": "claim-confidence-change",
       "type": "trend",
       "observation": false,
-      "detail": "Average claim confidence changed by -2 points versus the previous run.",
+      "detail": "Average claim confidence changed by +0 points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": -2
+        "delta": 0
       }
     },
     {
       "id": "claim-unsupported-change",
       "type": "trend",
-      "observation": true,
-      "detail": "Unsupported-claim count changed by +1 versus the previous run.",
+      "observation": false,
+      "detail": "Unsupported-claim count changed by +0 versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 1
+        "delta": 0
       }
     }
   ],
   "history": {
-    "previousUpdatedAt": "2026-12-09T11:58:00.323Z",
+    "previousUpdatedAt": "2026-12-10T03:35:48.271Z",
     "previousVersion": 2
   }
 }
