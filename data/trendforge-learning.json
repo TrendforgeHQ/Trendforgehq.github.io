@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T09:55:31.321Z",
+  "updatedAt": "2026-12-13T04:53:03.121Z",
   "mode": "shadow",
   "policy": {
     "advisoryOnly": true,
@@ -13,7 +13,7 @@
   "sample": {
     "runs": 120,
     "topics": 500,
-    "articles": 132
+    "articles": 133
   },
   "decisions": {
     "samples": 120,
@@ -33,7 +33,7 @@
   },
   "claims": {
     "samples": 120,
-    "passRate": 63,
+    "passRate": 64,
     "averageConfidence": 72,
     "averageUnsupported": 0,
     "averageClaimsPerArticle": 16
@@ -50,17 +50,17 @@
     },
     "Cohere": {
       "samples": 120,
-      "successes": 3217,
-      "failures": 17168,
+      "successes": 3233,
+      "failures": 17169,
       "successRate": 16,
       "cooldownRuns": 0,
-      "latestStatus": 0,
-      "latestClass": "transient"
+      "latestStatus": 200,
+      "latestClass": "success"
     },
     "Gemini": {
       "samples": 120,
-      "successes": 2596,
-      "failures": 10927,
+      "successes": 2620,
+      "failures": 10935,
       "successRate": 19,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -68,8 +68,8 @@
     },
     "Groq": {
       "samples": 120,
-      "successes": 41776,
-      "failures": 16499,
+      "successes": 41997,
+      "failures": 16507,
       "successRate": 72,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -86,8 +86,8 @@
     },
     "OpenRouter": {
       "samples": 120,
-      "successes": 336,
-      "failures": 14264,
+      "successes": 337,
+      "failures": 14271,
       "successRate": 2,
       "cooldownRuns": 0,
       "latestStatus": 404,
@@ -96,51 +96,51 @@
   },
   "categories": {
     "AI": {
-      "topicSamples": 145,
+      "topicSamples": 150,
       "averageScore": 65,
       "averageConfidence": 86,
       "evidenceLevels": {
-        "strong": 64,
-        "none": 49,
-        "single-source-verified": 32
+        "strong": 67,
+        "none": 50,
+        "single-source-verified": 33
       },
       "decisions": {
-        "review": 64,
-        "hold": 81
+        "review": 65,
+        "hold": 85
       }
     },
     "Crypto": {
-      "topicSamples": 106,
+      "topicSamples": 101,
       "averageScore": 64,
-      "averageConfidence": 86,
+      "averageConfidence": 85,
       "evidenceLevels": {
-        "single-source-verified": 20,
-        "none": 38,
-        "strong": 48
+        "strong": 47,
+        "single-source-verified": 19,
+        "none": 35
       },
       "decisions": {
-        "review": 49,
-        "hold": 57
+        "hold": 57,
+        "review": 44
       }
     },
     "Digital Life": {
-      "topicSamples": 46,
-      "averageScore": 68,
+      "topicSamples": 50,
+      "averageScore": 67,
       "averageConfidence": 86,
       "evidenceLevels": {
-        "single-source-verified": 10,
-        "none": 10,
-        "strong": 26
+        "single-source-verified": 9,
+        "strong": 28,
+        "none": 13
       },
       "decisions": {
-        "review": 39,
-        "hold": 7
+        "review": 35,
+        "hold": 15
       }
     },
     "How-To": {
       "topicSamples": 11,
       "averageScore": 55,
-      "averageConfidence": 65,
+      "averageConfidence": 66,
       "evidenceLevels": {
         "none": 8,
         "single-source-verified": 2,
@@ -151,55 +151,55 @@
       }
     },
     "Innovation": {
-      "topicSamples": 41,
-      "averageScore": 56,
+      "topicSamples": 40,
+      "averageScore": 57,
       "averageConfidence": 59,
       "evidenceLevels": {
-        "none": 41
+        "none": 40
       },
       "decisions": {
-        "hold": 38,
+        "hold": 37,
         "review": 3
       }
     },
     "Product Launches": {
       "topicSamples": 14,
       "averageScore": 58,
-      "averageConfidence": 76,
+      "averageConfidence": 75,
       "evidenceLevels": {
         "strong": 6,
         "none": 8
       },
       "decisions": {
-        "hold": 11,
-        "review": 3
+        "hold": 12,
+        "review": 2
       }
     },
     "Technology": {
-      "topicSamples": 137,
-      "averageScore": 64,
+      "topicSamples": 134,
+      "averageScore": 65,
       "averageConfidence": 83,
       "evidenceLevels": {
-        "none": 55,
         "strong": 68,
-        "single-source-verified": 14
+        "none": 51,
+        "single-source-verified": 15
       },
       "decisions": {
-        "hold": 90,
-        "review": 47
+        "review": 49,
+        "hold": 85
       }
     }
   },
   "trends": {
     "latestVsPrevious": {
-      "evidencePassRate": 0,
-      "evidenceBlockRate": 2,
-      "claimConfidence": -5,
-      "claimUnsupported": 3,
+      "evidencePassRate": -12,
+      "evidenceBlockRate": 0,
+      "claimConfidence": 6,
+      "claimUnsupported": -3,
       "editorialAverage": 0
     },
-    "latestRunAt": "2026-12-12T09:54:23.102Z",
-    "previousRunAt": "2026-12-11T15:43:26.999Z"
+    "latestRunAt": "2026-12-13T04:51:50.090Z",
+    "previousRunAt": "2026-12-12T09:54:23.102Z"
   },
   "signals": [
     {
@@ -210,8 +210,8 @@
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "singleSource": 6152,
-        "strong": 2674
+        "singleSource": 6114,
+        "strong": 2666
       }
     },
     {
@@ -239,39 +239,39 @@
     {
       "id": "evidence-pass-rate-change",
       "type": "trend",
-      "observation": false,
-      "detail": "Evidence pass rate changed by +0 percentage points versus the previous run.",
+      "observation": true,
+      "detail": "Evidence pass rate changed by -12 percentage points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 0
+        "delta": -12
       }
     },
     {
       "id": "claim-confidence-change",
       "type": "trend",
       "observation": true,
-      "detail": "Average claim confidence changed by -5 points versus the previous run.",
+      "detail": "Average claim confidence changed by +6 points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": -5
+        "delta": 6
       }
     },
     {
       "id": "claim-unsupported-change",
       "type": "trend",
       "observation": true,
-      "detail": "Unsupported-claim count changed by +3 versus the previous run.",
+      "detail": "Unsupported-claim count changed by -3 versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 3
+        "delta": -3
       }
     }
   ],
   "history": {
-    "previousUpdatedAt": "2026-12-11T15:44:33.149Z",
+    "previousUpdatedAt": "2026-12-12T09:55:31.321Z",
     "previousVersion": 2
   }
 }
