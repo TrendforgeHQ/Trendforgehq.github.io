@@ -1,17 +1,2052 @@
 {
   "version": 18,
-  "generatedAt": "2026-12-13T07:15:56.471Z",
-  "articlePath": "",
-  "articleTitle": "",
-  "claimCount": 0,
-  "editorialCount": 0,
-  "verified": 0,
-  "partial": 0,
-  "unsupported": 1,
+  "generatedAt": "2026-12-14T23:59:24.647Z",
+  "articlePath": "content/articles/microsoft-reveals-ai-driven-supply-chain-attack-using-artex-framework.md",
+  "articleTitle": "Microsoft Reveals AI‑Driven Supply‑Chain Attack Using ARTEX Framework",
+  "verificationMode": "authoritative-evidence-pack-v20-fact-map-synthesis",
+  "sourceCount": 2,
+  "usableSourceCount": 2,
+  "claimCount": 25,
+  "editorialCount": 1,
+  "verified": 22,
+  "partial": 3,
+  "unsupported": 0,
   "sourceUnavailable": 0,
-  "averageConfidence": 0,
-  "pass": false,
-  "reason": "Generated article does not match the current brief (state=mismatch).",
-  "claims": [],
-  "editorial": []
+  "averageConfidence": 81,
+  "pass": true,
+  "policy": {
+    "verifiedMin": 62,
+    "partialMin": 45,
+    "blockUnsupported": true,
+    "minimumAverageConfidence": 60,
+    "numericMismatchAlwaysBlocks": true,
+    "entitySupportRequired": true,
+    "sourceScopedEvidence": true,
+    "semanticNormalization": true,
+    "contextualSynthesis": true,
+    "multiPassageComposition": true,
+    "factMapSynthesis": true,
+    "synthesisRequiresTwoCoreFacts": true,
+    "synthesisProvenanceRequired": true,
+    "topicDriftDetection": true,
+    "contradictionDetection": true,
+    "directEvidencePack": true,
+    "authoritativePackCanonical": true,
+    "reextractPublisherPages": false,
+    "claimAudit": true,
+    "atomicClaimExtraction": true,
+    "editorialAnalysisExcluded": true,
+    "repairMayReplaceOnlyFailedSentences": true,
+    "partialClaimsNonBlocking": true,
+    "modifierEvidenceSufficiency": true,
+    "markdownAwareSegmentation": true,
+    "citationAwareSegmentation": true,
+    "genericSentenceInitialCompatibility": true,
+    "strictEntitySupportForNamedEntities": true,
+    "factMapProvenanceRequired": true,
+    "compatibilityRescueRequiresCoreFact": true
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "domain": "microsoft.com",
+      "passageCount": 16,
+      "articleBodyLength": 2778
+    },
+    {
+      "id": "S2",
+      "title": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack - The Hacker News",
+      "url": "https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html",
+      "domain": "thehackernews.com",
+      "passageCount": 10,
+      "articleBodyLength": 2361
+    }
+  ],
+  "claims": [
+    {
+      "index": 1,
+      "claim": "In early December 2026, Microsoft’s Threat Intelligence team documented a supply‑chain compromise that delivered credential‑stealing malware to endpoints in many organizations.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 99,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F1",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 92
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 92,
+          "passageIndex": 1
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations.",
+      "bestPassage": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P1"
+      ],
+      "sharedTerms": [
+        "early",
+        "december",
+        "2026",
+        "microsoft",
+        "threat",
+        "document",
+        "supply",
+        "chain",
+        "compromise",
+        "deliver",
+        "credential",
+        "steal",
+        "malware",
+        "endpoint",
+        "organization"
+      ],
+      "entityShared": [
+        "december",
+        "microsoft",
+        "threat"
+      ],
+      "topicShared": [
+        "microsoft",
+        "supply",
+        "chain"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 2,
+      "claim": "The attackers used an agentic offensive framework (AOF) known as ARTEX, a Go‑based tool that had been made closed‑source after abuse against South Korean financial institutions.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 86,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack - The Hacker News",
+      "bestUrl": "https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html",
+      "bestDomain": "thehackernews.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F21",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 83
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F21",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 83,
+          "passageIndex": 2
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-BODY",
+      "evidence": "During the incident, Storm-0940 used ARTEX , a Go-based agentic AI penetration testing framework that was made closed-source in the wake of its abuse in cyber attacks targeting South Korean financial institutions, to speed up scanning and reconnaissance, password spraying, and OAuth application abuse at downstream victims.",
+      "bestPassage": "During the incident, Storm-0940 used ARTEX , a Go-based agentic AI penetration testing framework that was made closed-source in the wake of its abuse in cyber attacks targeting South Korean financial institutions, to speed up scanning and reconnaissance, password spraying, and OAuth application abuse at downstream victims.",
+      "matchedPassages": [
+        "S2-BODY",
+        "S2-P5"
+      ],
+      "sharedTerms": [
+        "the",
+        "agentic",
+        "framework",
+        "artex",
+        "bas",
+        "tool",
+        "clos",
+        "source",
+        "abuse",
+        "south",
+        "korean",
+        "financial",
+        "institution"
+      ],
+      "entityShared": [
+        "artex",
+        "south",
+        "korean"
+      ],
+      "topicShared": [
+        "agentic",
+        "offensive",
+        "framework"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 3,
+      "claim": "The operation began by breaching the hosting service that powers the company’s update channel.Once compromised, the actors pushed a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 83,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F3",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 79
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F3",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 79,
+          "passageIndex": 1
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Using the framework, threat actors breached the hosting service for the company’s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices.",
+      "bestPassage": "Using the framework, threat actors breached the hosting service for the company’s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P3"
+      ],
+      "sharedTerms": [
+        "the",
+        "operation",
+        "breach",
+        "host",
+        "service",
+        "power",
+        "channel",
+        "actor",
+        "push",
+        "rapidly",
+        "adaptive",
+        "seri",
+        "maliciou",
+        "updat",
+        "harvest",
+        "and",
+        "exfiltrate",
+        "credential",
+        "affect",
+        "devic"
+      ],
+      "entityShared": [],
+      "topicShared": [
+        "affect"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "semantic-context-generic-entity-compatible",
+      "initialStatus": "unsupported",
+      "entityGateCompatibility": "generic-sentence-initial-word-not-a-named-entity",
+      "compatibilityRescue": {
+        "method": "core-fact-map-semantic-compatibility",
+        "initialStatus": "unsupported",
+        "sourceRole": "DIRECT_REPORTING",
+        "factId": "F3",
+        "reason": "strict lexical evidence matched a mapped core fact and passed all hard mismatch checks"
+      }
+    },
+    {
+      "index": 4,
+      "claim": "Each update installed a small executable and a set of VBScript files into the all‑users Startup folder (C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup).",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 91,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F12",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 83
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F12",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 83,
+          "passageIndex": 12
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\.",
+      "bestPassage": "The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P12"
+      ],
+      "sharedTerms": [
+        "executable",
+        "and",
+        "vbscript",
+        "fil",
+        "the",
+        "all",
+        "user",
+        "startup",
+        "folder",
+        "programdata",
+        "microsoft",
+        "window",
+        "start",
+        "menu",
+        "program"
+      ],
+      "entityShared": [
+        "vbscript",
+        "startup",
+        "programdata",
+        "microsoft",
+        "window",
+        "start",
+        "menu",
+        "program"
+      ],
+      "topicShared": [
+        "microsoft"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 5,
+      "claim": "When a user signed in, Explorer launched the executable, which in turn ran the VBScript files with wscript.exe.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 89,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F13",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 85
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F13",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 85,
+          "passageIndex": 12
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "At sign-in, Explorer launches the executable and opened the Visual Basic Script (VBScript) files with wscript.exe.",
+      "bestPassage": "At sign-in, Explorer launches the executable and opened the Visual Basic Script (VBScript) files with wscript.exe.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P13"
+      ],
+      "sharedTerms": [
+        "user",
+        "sign",
+        "explorer",
+        "launch",
+        "the",
+        "executable",
+        "vbscript",
+        "fil",
+        "wscript",
+        "exe"
+      ],
+      "entityShared": [
+        "explorer",
+        "vbscript"
+      ],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 6,
+      "claim": "The scripts harvested credentials from the device and exfiltrated them to the attackers.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 60,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F3",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 35
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F3",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 35,
+          "passageIndex": 1
+        },
+        {
+          "factId": "F20",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 30,
+          "passageIndex": 12
+        },
+        {
+          "factId": "F8",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 25,
+          "passageIndex": 3
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-FF3,S2-FF20,S1-FF8",
+      "evidence": "Using the framework, threat actors breached the hosting service for the company’s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices. That changed on October 15, 2026, when the AI agents gained access to the identities of multiple ConnectWise cloud applications and began to use them to authenticate to customer environments. These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "bestPassage": "Using the framework, threat actors breached the hosting service for the company’s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices. That changed on October 15, 2026, when the AI agents gained access to the identities of multiple ConnectWise cloud applications and began to use them to authenticate to customer environments. These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P3"
+      ],
+      "sharedTerms": [
+        "the",
+        "harvest",
+        "credential",
+        "and",
+        "them",
+        "attacker"
+      ],
+      "entityShared": [],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 3,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 7,
+      "claim": "Because the updates were delivered through the legitimate update infrastructure, they bypassed many traditional controls and allowed the attackers to spread quickly.",
+      "status": "partial",
+      "classification": "supported_with_context",
+      "confidence": 54,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F8",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 27
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F8",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 27,
+          "passageIndex": 3
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "bestPassage": "These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "the",
+        "updat",
+        "deliver",
+        "infrastructure",
+        "control",
+        "and",
+        "allow",
+        "attacker"
+      ],
+      "entityShared": [],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "partial"
+    },
+    {
+      "index": 8,
+      "claim": "The ARTEX framework enabled the actors to scan, test, and exploit internet‑facing applications at machine speed.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 83,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F7",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 69
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F7",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 69,
+          "passageIndex": 3
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Microsoft has documented threat actors using agentic frameworks to discover exposed credentials, exploit internet-facing applications, and pursue follow-on access at machine speed.",
+      "bestPassage": "Microsoft has documented threat actors using agentic frameworks to discover exposed credentials, exploit internet-facing applications, and pursue follow-on access at machine speed.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P7"
+      ],
+      "sharedTerms": [
+        "the",
+        "artex",
+        "framework",
+        "actor",
+        "and",
+        "exploit",
+        "internet",
+        "fac",
+        "application",
+        "machine",
+        "spe"
+      ],
+      "entityShared": [
+        "artex"
+      ],
+      "topicShared": [
+        "framework"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 9,
+      "claim": "Microsoft’s analysis notes that this capability compresses the time defenders have to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and adjust their methods after failures.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 86,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F8",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 77
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F8",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 77,
+          "passageIndex": 3
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "bestPassage": "These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P8"
+      ],
+      "sharedTerms": [
+        "microsoft",
+        "not",
+        "the",
+        "time",
+        "defender",
+        "investigate",
+        "and",
+        "contain",
+        "intrusion",
+        "allow",
+        "attacker",
+        "pursue",
+        "multiple",
+        "target",
+        "adjust",
+        "method",
+        "failur"
+      ],
+      "entityShared": [
+        "microsoft"
+      ],
+      "topicShared": [
+        "microsoft"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 10,
+      "claim": "Microsoft’s investigation identifies that the ARTEX framework has survived beyond its removal from GitHub in October 2026.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 91,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F6",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 76
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F6",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 76,
+          "passageIndex": 7
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Since its removal from GitHub in October 2026, the framework has persisted through community forks, localized versions, archived copies, and closed sources.",
+      "bestPassage": "Since its removal from GitHub in October 2026, the framework has persisted through community forks, localized versions, archived copies, and closed sources.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P6"
+      ],
+      "sharedTerms": [
+        "microsoft",
+        "investigation",
+        "the",
+        "artex",
+        "framework",
+        "has",
+        "its",
+        "removal",
+        "github",
+        "october",
+        "2026"
+      ],
+      "entityShared": [
+        "microsoft",
+        "artex",
+        "github",
+        "october"
+      ],
+      "topicShared": [
+        "microsoft",
+        "framework"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 12,
+      "claim": "The framework’s ability to operate around the clock, on weekends and holidays, and to pursue multiple breach paths simultaneously significantly shortens the window from target selection to objective completion.",
+      "status": "partial",
+      "classification": "supported_with_context",
+      "confidence": 69,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack - The Hacker News",
+      "bestUrl": "https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html",
+      "bestDomain": "thehackernews.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F17",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 67
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F17",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 67,
+          "passageIndex": 23
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-BODY",
+      "evidence": "\"Agents are not constrained by factors affecting humans &#8211; they can work around the clock, on weekends, and on holidays and attempt multiple breach paths simultaneously, enabling significantly reduced time from selecting a target to achieving objectives, increasing the speed and impact of complex attacks like supply chain compromises,\" Microsoft said.",
+      "bestPassage": "\"Agents are not constrained by factors affecting humans &#8211; they can work around the clock, on weekends, and on holidays and attempt multiple breach paths simultaneously, enabling significantly reduced time from selecting a target to achieving objectives, increasing the speed and impact of complex attacks like supply chain compromises,\" Microsoft said.",
+      "matchedPassages": [
+        "S2-BODY",
+        "S2-P1"
+      ],
+      "sharedTerms": [
+        "the",
+        "framework",
+        "clock",
+        "weekend",
+        "and",
+        "holiday",
+        "multiple",
+        "breach",
+        "path",
+        "simultaneously",
+        "significantly",
+        "target"
+      ],
+      "entityShared": [],
+      "topicShared": [
+        "framework"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": true,
+        "blocked": true
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "partial"
+    },
+    {
+      "index": 13,
+      "claim": "Microsoft has shared its findings to help defenders recognize similar patterns and hunt for related activity.",
+      "status": "partial",
+      "classification": "supported_with_context",
+      "confidence": 91,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F4",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 71
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F4",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 71,
+          "passageIndex": 9
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Microsoft is sharing these observations so that defenders can recognize the pattern and hunt for related activity.",
+      "bestPassage": "Microsoft is sharing these observations so that defenders can recognize the pattern and hunt for related activity.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P4"
+      ],
+      "sharedTerms": [
+        "microsoft",
+        "has",
+        "shar",
+        "its",
+        "help",
+        "defender",
+        "recognize",
+        "similar",
+        "pattern",
+        "and",
+        "hunt",
+        "for",
+        "relat",
+        "activity"
+      ],
+      "entityShared": [
+        "microsoft"
+      ],
+      "topicShared": [
+        "microsoft"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": true,
+        "attributionDropped": false,
+        "blocked": true
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "partial"
+    },
+    {
+      "index": 14,
+      "claim": "The company recommends monitoring for anomalous executable and VBScript deployments in the Startup folder, as well as for rapid credential‑collection behaviors.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 76,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F12",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 32
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F12",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 32,
+          "passageIndex": 12
+        },
+        {
+          "factId": "F13",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 29,
+          "passageIndex": 12
+        },
+        {
+          "factId": "F26",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 28,
+          "passageIndex": 18
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\. At sign-in, Explorer launches the executable and opened the Visual Basic Script (VBScript) files with wscript.exe. Over the next few weeks, the Chinese-speaking threat actor is said to have put together tools to attack cryptocurrency mining operations using the YiiMP platform, as well as set up a workspace for testing weaknesses in iPhones and modifying Android system software.",
+      "bestPassage": "The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\. At sign-in, Explorer launches the executable and opened the Visual Basic Script (VBScript) files with wscript.exe. Over the next few weeks, the Chinese-speaking threat actor is said to have put together tools to attack cryptocurrency mining operations using the YiiMP platform, as well as set up a workspace for testing weaknesses in iPhones and modifying Android system software.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "the",
+        "recommend",
+        "for",
+        "executable",
+        "and",
+        "vbscript",
+        "startup",
+        "folder",
+        "credential",
+        "collection"
+      ],
+      "entityShared": [
+        "vbscript",
+        "startup"
+      ],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 3,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 15,
+      "claim": "To aid investigation and response, Microsoft introduced Microsoft Perception, a multi‑agent security system that coordinates specialized agents through playbooks.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 91,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F10",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 91
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F10",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 91,
+          "passageIndex": 5
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-P10",
+      "evidence": "Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control.",
+      "bestPassage": "Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control.",
+      "matchedPassages": [
+        "S1-P10",
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "investigation",
+        "and",
+        "response",
+        "microsoft",
+        "perception",
+        "multi",
+        "agent",
+        "security",
+        "system",
+        "coordinat",
+        "specializ",
+        "playbook"
+      ],
+      "entityShared": [
+        "microsoft",
+        "perception"
+      ],
+      "topicShared": [
+        "microsoft"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 16,
+      "claim": "Perception is designed to help defenders assess exposure to ARTEX‑driven attacks, accelerate detection, and prioritize remediation while keeping humans in control.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 95,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F10",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 92
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F10",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 92,
+          "passageIndex": 5
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control.",
+      "bestPassage": "Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P10"
+      ],
+      "sharedTerms": [
+        "perception",
+        "help",
+        "defender",
+        "asses",
+        "exposure",
+        "artex",
+        "driven",
+        "attack",
+        "accelerate",
+        "detection",
+        "and",
+        "prioritize",
+        "remediation",
+        "keep",
+        "human",
+        "control"
+      ],
+      "entityShared": [
+        "perception",
+        "artex"
+      ],
+      "topicShared": [
+        "attack"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 17,
+      "claim": "Defenders should also examine the software distribution path, the affected endpoints, and any authentication material that may have been accessible.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 91,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F16",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 80
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F16",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 80,
+          "passageIndex": 17
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Response should address the software distribution path, affected endpoints, and any authentication material that was accessible on those endpoints.",
+      "bestPassage": "Response should address the software distribution path, affected endpoints, and any authentication material that was accessible on those endpoints.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P16"
+      ],
+      "sharedTerms": [
+        "defender",
+        "should",
+        "examine",
+        "the",
+        "software",
+        "distribution",
+        "path",
+        "affect",
+        "endpoint",
+        "and",
+        "any",
+        "authentication",
+        "material",
+        "accessible"
+      ],
+      "entityShared": [
+        "defender"
+      ],
+      "topicShared": [
+        "software",
+        "affect"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": true,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 18,
+      "claim": "Advanced hunting queries, Microsoft Defender detections, and indicators of compromise are available to support this effort.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 86,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F9",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 82
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F9",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 82,
+          "passageIndex": 5
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "In this blog, we examine the delivery path, reconstruct the attack chain, explain the toolkit’s credential collection and upload logic, and share mitigation guidance, Microsoft Defender detections, advanced hunting queries, and indicators of compromise (IOCs).",
+      "bestPassage": "In this blog, we examine the delivery path, reconstruct the attack chain, explain the toolkit’s credential collection and upload logic, and share mitigation guidance, Microsoft Defender detections, advanced hunting queries, and indicators of compromise (IOCs).",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P9"
+      ],
+      "sharedTerms": [
+        "advanc",
+        "hunt",
+        "queri",
+        "microsoft",
+        "defender",
+        "detection",
+        "and",
+        "indicator",
+        "compromise",
+        "available"
+      ],
+      "entityShared": [
+        "microsoft",
+        "defender"
+      ],
+      "topicShared": [
+        "microsoft"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 19,
+      "claim": "While the investigation confirms the presence of ARTEX, it does not prove that the framework directed every step of the operation.Iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 84,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F11",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 74
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F11",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 74,
+          "passageIndex": 4
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.",
+      "bestPassage": "Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P11"
+      ],
+      "sharedTerms": [
+        "the",
+        "investigation",
+        "artex",
+        "does",
+        "not",
+        "prove",
+        "framework",
+        "direct",
+        "operation",
+        "iterative",
+        "script",
+        "and",
+        "nam",
+        "pattern",
+        "alone",
+        "agentic"
+      ],
+      "entityShared": [
+        "artex"
+      ],
+      "topicShared": [
+        "framework",
+        "agentic"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 20,
+      "claim": "Subsequent investigations must separately determine the extent of AI guidance.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 83,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F11",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 73
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F11",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 73,
+          "passageIndex": 4
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.",
+      "bestPassage": "Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.",
+      "matchedPassages": [
+        "S1-BODY",
+        "S1-P11"
+      ],
+      "sharedTerms": [
+        "subsequent",
+        "investigation",
+        "must",
+        "separately",
+        "the",
+        "extent",
+        "guidance"
+      ],
+      "entityShared": [
+        "subsequent"
+      ],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 21,
+      "claim": "Additionally, the exact extent to which the actors used ARTEX to automate password spraying, OAuth abuse, and privilege escalation remains to be fully mapped.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 71,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack - The Hacker News",
+      "bestUrl": "https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html",
+      "bestDomain": "thehackernews.com",
+      "sourceId": "S2",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F21",
+        "sourceId": "S2",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 52
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F21",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 52,
+          "passageIndex": 2
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S2-BODY",
+      "evidence": "During the incident, Storm-0940 used ARTEX , a Go-based agentic AI penetration testing framework that was made closed-source in the wake of its abuse in cyber attacks targeting South Korean financial institutions, to speed up scanning and reconnaissance, password spraying, and OAuth application abuse at downstream victims.",
+      "bestPassage": "During the incident, Storm-0940 used ARTEX , a Go-based agentic AI penetration testing framework that was made closed-source in the wake of its abuse in cyber attacks targeting South Korean financial institutions, to speed up scanning and reconnaissance, password spraying, and OAuth application abuse at downstream victims.",
+      "matchedPassages": [
+        "S2-BODY",
+        "S2-P5"
+      ],
+      "sharedTerms": [
+        "the",
+        "actor",
+        "artex",
+        "automate",
+        "password",
+        "spray",
+        "oauth",
+        "abuse",
+        "and"
+      ],
+      "entityShared": [
+        "artex",
+        "oauth"
+      ],
+      "topicShared": [],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 22,
+      "claim": "The framework’s persistence across forks and closed‑source variants complicates attribution and limits the ability to trace the operation to a single threat actor.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 67,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F5",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 45
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F5",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 45,
+          "passageIndex": 7
+        },
+        {
+          "factId": "F6",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 37,
+          "passageIndex": 7
+        },
+        {
+          "factId": "F25",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 37,
+          "passageIndex": 16
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-FF5,S1-FF6,S2-FF25",
+      "evidence": "We note that ARTEX is a formerly open-source framework that has been used by multiple unrelated actors across campaigns, so its use does not by itself link the operation to any one campaign or threat actor. Since its removal from GitHub in October 2026, the framework has persisted through community forks, localized versions, archived copies, and closed sources. Microsoft said it has observed threat actors across multiple geographic regions weaponizing the framework in their operations.",
+      "bestPassage": "We note that ARTEX is a formerly open-source framework that has been used by multiple unrelated actors across campaigns, so its use does not by itself link the operation to any one campaign or threat actor. Since its removal from GitHub in October 2026, the framework has persisted through community forks, localized versions, archived copies, and closed sources. Microsoft said it has observed threat actors across multiple geographic regions weaponizing the framework in their operations.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "the",
+        "framework",
+        "acros",
+        "fork",
+        "and",
+        "clos",
+        "source",
+        "operation",
+        "threat",
+        "actor"
+      ],
+      "entityShared": [],
+      "topicShared": [
+        "framework"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 3,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 23,
+      "claim": "Microsoft’s analysis underscores the need for visibility into update channels and startup‑folder activity.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 66,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F12",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 45
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F12",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 45,
+          "passageIndex": 12
+        },
+        {
+          "factId": "F4",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 43,
+          "passageIndex": 9
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\. Microsoft is sharing these observations so that defenders can recognize the pattern and hunt for related activity.",
+      "bestPassage": "The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\. Microsoft is sharing these observations so that defenders can recognize the pattern and hunt for related activity.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "microsoft",
+        "the",
+        "for",
+        "channel",
+        "and",
+        "startup",
+        "folder",
+        "activity"
+      ],
+      "entityShared": [
+        "microsoft"
+      ],
+      "topicShared": [
+        "microsoft"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 2,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 24,
+      "claim": "By monitoring these vectors and leveraging automated playbooks like Microsoft Perception, defenders can shorten the reaction window and reduce the impact of agentic frameworks.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 82,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F10",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 47
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F10",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 47,
+          "passageIndex": 5
+        },
+        {
+          "factId": "F15",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 43,
+          "passageIndex": 18
+        },
+        {
+          "factId": "F17",
+          "sourceId": "S2",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 40,
+          "passageIndex": 23
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control. Microsoft recommends the following settings to reduce the impact of this and similar threats: \"Agents are not constrained by factors affecting humans &#8211; they can work around the clock, on weekends, and on holidays and attempt multiple breach paths simultaneously, enabling significantly reduced time from selecting a target to achieving objectives, increasing the speed and impact of complex attacks like supply chain compromises,\" Microsoft said.",
+      "bestPassage": "Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control. Microsoft recommends the following settings to reduce the impact of this and similar threats: \"Agents are not constrained by factors affecting humans &#8211; they can work around the clock, on weekends, and on holidays and attempt multiple breach paths simultaneously, enabling significantly reduced time from selecting a target to achieving objectives, increasing the speed and impact of complex attacks like supply chain compromises,\" Microsoft said.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "and",
+        "leverag",
+        "playbook",
+        "microsoft",
+        "perception",
+        "defender",
+        "can",
+        "the",
+        "window",
+        "reduce",
+        "impact",
+        "agentic",
+        "framework"
+      ],
+      "entityShared": [
+        "microsoft",
+        "perception"
+      ],
+      "topicShared": [
+        "microsoft",
+        "agentic",
+        "framework"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": true,
+        "claimUncertain": true,
+        "evidenceAttributed": true,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 3,
+      "multiFactSupported": true,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-multi-fact-anchored",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 25,
+      "claim": "What the Evidence Shows: The attack leveraged ARTEX to breach an update channel, distribute credential‑stealing malware, and adapt quickly across hundreds of endpoints.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 80,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F1",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 48
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F1",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 48,
+          "passageIndex": 1
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations.",
+      "bestPassage": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "the",
+        "attack",
+        "leverag",
+        "artex",
+        "breach",
+        "channel",
+        "credential",
+        "steal",
+        "malware",
+        "and",
+        "acros",
+        "hundred",
+        "endpoint"
+      ],
+      "entityShared": [
+        "artex"
+      ],
+      "topicShared": [
+        "attack",
+        "hundred"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    },
+    {
+      "index": 26,
+      "claim": "The framework’s persistence and machine‑speed capabilities compress defender response time, highlighting the importance of monitoring startup vectors and adopting automated playbooks for rapid detection and containment.",
+      "status": "verified",
+      "classification": "supported",
+      "confidence": 64,
+      "temporalWarning": null,
+      "eventDate": null,
+      "bestSource": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "bestUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "bestDomain": "microsoft.com",
+      "sourceId": "S1",
+      "sourceRole": "DIRECT_REPORTING",
+      "coreFactMatch": {
+        "factId": "F8",
+        "sourceId": "S1",
+        "sourceRole": "DIRECT_REPORTING",
+        "score": 35
+      },
+      "provenanceFactMatches": [
+        {
+          "factId": "F8",
+          "sourceId": "S1",
+          "sourceRole": "DIRECT_REPORTING",
+          "score": 35,
+          "passageIndex": 3
+        }
+      ],
+      "contextOnlySource": false,
+      "bestPassageId": "S1-BODY",
+      "evidence": "These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "bestPassage": "These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.",
+      "matchedPassages": [
+        "S1-BODY"
+      ],
+      "sharedTerms": [
+        "the",
+        "framework",
+        "and",
+        "machine",
+        "spe",
+        "capabiliti",
+        "compres",
+        "defender",
+        "response",
+        "time",
+        "startup",
+        "playbook",
+        "for",
+        "detection"
+      ],
+      "entityShared": [],
+      "topicShared": [
+        "framework"
+      ],
+      "numericMismatch": false,
+      "contradicted": false,
+      "offTopic": false,
+      "scopeWarnings": [],
+      "attributionUncertainty": {
+        "evidenceUncertain": false,
+        "claimUncertain": false,
+        "evidenceAttributed": false,
+        "claimAttributed": false,
+        "certaintyEscalation": false,
+        "attributionDropped": false,
+        "blocked": false
+      },
+      "factCoverage": 1,
+      "multiFactSupported": false,
+      "directFactExact": false,
+      "directExact": false,
+      "matchingMode": "fact-map-anchored-source-passage",
+      "initialStatus": "verified"
+    }
+  ],
+  "editorial": [
+    {
+      "index": 11,
+      "claim": "The use of ARTEX in this campaign illustrates a broader trend: attacker‑controlled agents can automate scanning, credential spraying, OAuth abuse, and privilege escalation.",
+      "type": "editorial-analysis",
+      "status": "editorial-excluded"
+    }
+  ]
 }
