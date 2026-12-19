@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T22:26:10.071Z",
+  "updatedAt": "2026-12-19T05:42:51.704Z",
   "mode": "shadow",
   "policy": {
     "advisoryOnly": true,
@@ -50,8 +50,8 @@
     },
     "Cohere": {
       "samples": 120,
-      "successes": 3403,
-      "failures": 17180,
+      "successes": 3421,
+      "failures": 17181,
       "successRate": 17,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -59,8 +59,8 @@
     },
     "Gemini": {
       "samples": 120,
-      "successes": 2876,
-      "failures": 11013,
+      "successes": 2899,
+      "failures": 11020,
       "successRate": 21,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -68,8 +68,8 @@
     },
     "Groq": {
       "samples": 120,
-      "successes": 44378,
-      "failures": 16587,
+      "successes": 44589,
+      "failures": 16596,
       "successRate": 73,
       "cooldownRuns": 0,
       "latestStatus": 400,
@@ -86,8 +86,8 @@
     },
     "OpenRouter": {
       "samples": 120,
-      "successes": 348,
-      "failures": 14348,
+      "successes": 349,
+      "failures": 14355,
       "successRate": 2,
       "cooldownRuns": 0,
       "latestStatus": 404,
@@ -110,17 +110,17 @@
       }
     },
     "Crypto": {
-      "topicSamples": 71,
+      "topicSamples": 70,
       "averageScore": 63,
       "averageConfidence": 86,
       "evidenceLevels": {
-        "none": 20,
+        "none": 19,
         "strong": 34,
         "single-source-verified": 17
       },
       "decisions": {
-        "hold": 52,
-        "review": 19
+        "review": 19,
+        "hold": 51
       }
     },
     "Digital Life": {
@@ -151,14 +151,14 @@
       }
     },
     "Innovation": {
-      "topicSamples": 33,
+      "topicSamples": 34,
       "averageScore": 56,
       "averageConfidence": 59,
       "evidenceLevels": {
-        "none": 33
+        "none": 34
       },
       "decisions": {
-        "hold": 32,
+        "hold": 33,
         "review": 1
       }
     },
@@ -193,14 +193,14 @@
   },
   "trends": {
     "latestVsPrevious": {
-      "evidencePassRate": 2,
-      "evidenceBlockRate": 1,
-      "claimConfidence": 3,
-      "claimUnsupported": 1,
+      "evidencePassRate": 0,
+      "evidenceBlockRate": 0,
+      "claimConfidence": 0,
+      "claimUnsupported": 0,
       "editorialAverage": 0
     },
-    "latestRunAt": "2026-12-18T22:24:40.244Z",
-    "previousRunAt": "2026-12-18T13:18:03.464Z"
+    "latestRunAt": "2026-12-19T05:41:39.367Z",
+    "previousRunAt": "2026-12-18T22:24:40.244Z"
   },
   "signals": [
     {
@@ -211,8 +211,8 @@
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "singleSource": 5934,
-        "strong": 2762
+        "singleSource": 5924,
+        "strong": 2771
       }
     },
     {
@@ -241,38 +241,38 @@
       "id": "evidence-pass-rate-change",
       "type": "trend",
       "observation": false,
-      "detail": "Evidence pass rate changed by +2 percentage points versus the previous run.",
+      "detail": "Evidence pass rate changed by +0 percentage points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 2
+        "delta": 0
       }
     },
     {
       "id": "claim-confidence-change",
       "type": "trend",
       "observation": false,
-      "detail": "Average claim confidence changed by +3 points versus the previous run.",
+      "detail": "Average claim confidence changed by +0 points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 3
+        "delta": 0
       }
     },
     {
       "id": "claim-unsupported-change",
       "type": "trend",
-      "observation": true,
-      "detail": "Unsupported-claim count changed by +1 versus the previous run.",
+      "observation": false,
+      "detail": "Unsupported-claim count changed by +0 versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 1
+        "delta": 0
       }
     }
   ],
   "history": {
-    "previousUpdatedAt": "2026-12-18T13:19:18.811Z",
+    "previousUpdatedAt": "2026-12-18T22:26:10.071Z",
     "previousVersion": 2
   }
 }
