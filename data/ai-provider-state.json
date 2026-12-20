@@ -3,89 +3,13 @@
   "providers": {
     "Groq": {
       "failures": 143,
-      "quotaBlockedUntil": 1797629478653,
-      "lastStatus": 400,
-      "lastError": "400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n",
-      "lastClass": "request",
-      "successes": 474,
-      "lastSuccessAt": "2026-12-18T21:30:37.120Z",
+      "quotaBlockedUntil": 0,
+      "lastStatus": 200,
+      "lastError": null,
+      "lastClass": "success",
+      "successes": 478,
+      "lastSuccessAt": "2026-12-20T02:52:46.089Z",
       "history": [
-        {
-          "at": 1796845610721,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 25522,
-          "usage": {
-            "queue_time": 0.167941832,
-            "prompt_tokens": 2304,
-            "prompt_time": 0.139431363,
-            "completion_tokens": 927,
-            "completion_time": 0.996063526,
-            "total_tokens": 3231,
-            "total_time": 1.135494889,
-            "completion_tokens_details": {
-              "reasoning_tokens": 648
-            }
-          }
-        },
-        {
-          "at": 1796967310449,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 806,
-          "usage": {
-            "queue_time": 0.167153401,
-            "prompt_tokens": 2856,
-            "prompt_time": 0.188426124,
-            "completion_tokens": 333,
-            "completion_time": 0.353643625,
-            "total_tokens": 3189,
-            "total_time": 0.542069749,
-            "completion_tokens_details": {
-              "reasoning_tokens": 202
-            }
-          }
-        },
-        {
-          "at": 1797080453765,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 657,
-          "usage": {
-            "queue_time": 0.083612104,
-            "prompt_tokens": 1726,
-            "prompt_time": 0.091012878,
-            "completion_tokens": 291,
-            "completion_time": 0.308151497,
-            "total_tokens": 2017,
-            "total_time": 0.399164375,
-            "completion_tokens_details": {
-              "reasoning_tokens": 175
-            }
-          }
-        },
-        {
-          "at": 1797080454749,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 504,
-          "usage": {
-            "queue_time": 0.083422105,
-            "prompt_tokens": 1476,
-            "prompt_time": 0.078134592,
-            "completion_tokens": 199,
-            "completion_time": 0.203942504,
-            "total_tokens": 1675,
-            "total_time": 0.282077096,
-            "completion_tokens_details": {
-              "reasoning_tokens": 139
-            }
-          }
-        },
         {
           "at": 1797146155903,
           "ok": true,
@@ -363,19 +287,104 @@
           "ok": false,
           "class": "request",
           "status": 400
+        },
+        {
+          "at": 1797735147370,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 898,
+          "usage": {
+            "queue_time": 0.030574383,
+            "prompt_tokens": 4833,
+            "prompt_time": 0.276678663,
+            "completion_tokens": 381,
+            "completion_time": 0.405470253,
+            "total_tokens": 5214,
+            "total_time": 0.682148916,
+            "completion_tokens_details": {
+              "reasoning_tokens": 10
+            }
+          }
+        },
+        {
+          "at": 1797735149605,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 906,
+          "usage": {
+            "queue_time": 0.080867072,
+            "prompt_tokens": 1615,
+            "prompt_time": 0.221156135,
+            "completion_tokens": 476,
+            "completion_time": 0.482574635,
+            "total_tokens": 2091,
+            "total_time": 0.70373077,
+            "completion_tokens_details": {
+              "reasoning_tokens": 324
+            }
+          }
+        },
+        {
+          "at": 1797735165295,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 680,
+          "usage": {
+            "queue_time": 0.074562688,
+            "prompt_tokens": 1654,
+            "prompt_time": 0.011630723,
+            "completion_tokens": 514,
+            "completion_time": 0.51843917,
+            "total_tokens": 2168,
+            "total_time": 0.530069893,
+            "prompt_tokens_details": {
+              "cached_tokens": 1536
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 364
+            }
+          }
+        },
+        {
+          "at": 1797735166089,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 650,
+          "usage": {
+            "queue_time": 0.074535539,
+            "prompt_tokens": 1615,
+            "prompt_time": 0.009411789,
+            "completion_tokens": 446,
+            "completion_time": 0.449193923,
+            "total_tokens": 2061,
+            "total_time": 0.458605712,
+            "prompt_tokens_details": {
+              "cached_tokens": 1536
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 281
+            }
+          }
         }
       ],
-      "lastLatencyMs": 1181,
+      "lastLatencyMs": 650,
       "lastUsage": {
-        "queue_time": 0.114194279,
-        "prompt_tokens": 2222,
-        "prompt_time": 0.138647004,
-        "completion_tokens": 823,
-        "completion_time": 0.83462369,
-        "total_tokens": 3045,
-        "total_time": 0.973270694,
+        "queue_time": 0.074535539,
+        "prompt_tokens": 1615,
+        "prompt_time": 0.009411789,
+        "completion_tokens": 446,
+        "completion_time": 0.449193923,
+        "total_tokens": 2061,
+        "total_time": 0.458605712,
+        "prompt_tokens_details": {
+          "cached_tokens": 1536
+        },
         "completion_tokens_details": {
-          "reasoning_tokens": 576
+          "reasoning_tokens": 281
         }
       }
     },
@@ -1284,5 +1293,5 @@
     }
   },
   "rotationCursor": 0,
-  "updatedAt": "2026-12-19T20:49:51.655Z"
+  "updatedAt": "2026-12-20T02:52:46.089Z"
 }
