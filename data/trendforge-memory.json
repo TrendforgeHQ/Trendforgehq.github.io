@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:39:38.834Z",
+  "updatedAt": "2026-12-20T05:36:05.009Z",
   "policy": {
     "recordsOperationalHistory": true,
     "influencesDecisions": false,
@@ -10,106 +10,6 @@
     "maxArticles": 500
   },
   "runs": [
-    {
-      "recordedAt": "2026-10-24T11:32:57.915Z",
-      "workflowRun": "40090312809",
-      "workflowSha": "db3326c434b661c3c62a16b7595263d781583726",
-      "decisions": {
-        "total": 230,
-        "publishCandidates": 0,
-        "review": 14,
-        "hold": 216,
-        "reject": 0,
-        "strongEvidenceReady": 17,
-        "singleSourceVerifiedReady": 69
-      },
-      "evidence": {
-        "candidates": 230,
-        "passed": 79,
-        "blocked": 24,
-        "strong": 15,
-        "singleSource": 64
-      },
-      "claims": {
-        "title": "1Password Enables AI Agents to Sign In Without Exposing Passwords",
-        "claimCount": 27,
-        "verified": 18,
-        "partial": 8,
-        "unsupported": 1,
-        "averageConfidence": 74,
-        "pass": false
-      },
-      "editorial": {
-        "status": "pass",
-        "articleCount": 70,
-        "averageScore": 76
-      },
-      "lifecycle": {
-        "articles": 70,
-        "refreshCandidates": 44,
-        "watch": 17,
-        "fresh": 9,
-        "stale": 22,
-        "duplicateClusters": 0
-      },
-      "growth": {
-        "totalArticles": 70,
-        "averageEditorialScore": 76,
-        "editorialReviewCount": 56,
-        "refreshCandidates": 44
-      },
-      "distribution": {
-        "articlesPlanned": 20,
-        "externalPostingPerformed": false
-      },
-      "monetization": {
-        "readyForAdSenseFoundation": false
-      },
-      "providers": {
-        "Groq": {
-          "failures": 134,
-          "successes": 263,
-          "lastStatus": 200,
-          "lastClass": "success",
-          "inCooldown": false
-        },
-        "Gemini": {
-          "failures": 87,
-          "successes": 11,
-          "lastStatus": 200,
-          "lastClass": "success",
-          "inCooldown": false
-        },
-        "OpenAI": {
-          "failures": 3,
-          "successes": 0,
-          "lastStatus": 429,
-          "lastClass": "quota",
-          "inCooldown": false
-        },
-        "Cerebras": {
-          "failures": 7,
-          "successes": 0,
-          "lastStatus": 402,
-          "lastClass": "error",
-          "inCooldown": false
-        },
-        "OpenRouter": {
-          "failures": 117,
-          "successes": 2,
-          "lastStatus": 504,
-          "lastClass": "server",
-          "inCooldown": false
-        },
-        "Cohere": {
-          "failures": 143,
-          "successes": 20,
-          "lastStatus": 200,
-          "lastClass": "success",
-          "inCooldown": false
-        }
-      }
-    },
     {
       "recordedAt": "2026-10-24T16:13:12.441Z",
       "workflowRun": "40110496372",
@@ -12009,179 +11909,109 @@
           "inCooldown": false
         }
       }
+    },
+    {
+      "recordedAt": "2026-12-20T05:36:05.009Z",
+      "workflowRun": "50586646531",
+      "workflowSha": "fae29423ee06c11597cbda76883f6de41a678aca",
+      "decisions": {
+        "total": 232,
+        "publishCandidates": 0,
+        "review": 7,
+        "hold": 225,
+        "reject": 0,
+        "strongEvidenceReady": 29,
+        "singleSourceVerifiedReady": 72
+      },
+      "evidence": {
+        "candidates": 232,
+        "passed": 50,
+        "blocked": 16,
+        "strong": 13,
+        "singleSource": 37
+      },
+      "claims": {
+        "title": "FAA Officials Advocate for AI in Air Traffic Control Roles",
+        "claimCount": 8,
+        "verified": 5,
+        "partial": 3,
+        "unsupported": 0,
+        "averageConfidence": 76,
+        "pass": true
+      },
+      "editorial": {
+        "status": "pass",
+        "articleCount": 138,
+        "averageScore": 77
+      },
+      "lifecycle": {
+        "articles": 138,
+        "refreshCandidates": 50,
+        "watch": 8,
+        "fresh": 1,
+        "stale": 114,
+        "duplicateClusters": 0
+      },
+      "growth": {
+        "totalArticles": 138,
+        "averageEditorialScore": 77,
+        "editorialReviewCount": 107,
+        "refreshCandidates": 50
+      },
+      "distribution": {
+        "articlesPlanned": 20,
+        "externalPostingPerformed": false
+      },
+      "monetization": {
+        "readyForAdSenseFoundation": false
+      },
+      "providers": {
+        "Groq": {
+          "failures": 143,
+          "successes": 478,
+          "lastStatus": 200,
+          "lastClass": "success",
+          "inCooldown": false
+        },
+        "Gemini": {
+          "failures": 95,
+          "successes": 34,
+          "lastStatus": 0,
+          "lastClass": "transient",
+          "inCooldown": false
+        },
+        "OpenAI": {
+          "failures": 3,
+          "successes": 0,
+          "lastStatus": 429,
+          "lastClass": "quota",
+          "inCooldown": false
+        },
+        "Cerebras": {
+          "failures": 7,
+          "successes": 0,
+          "lastStatus": 402,
+          "lastClass": "error",
+          "inCooldown": false
+        },
+        "OpenRouter": {
+          "failures": 125,
+          "successes": 3,
+          "lastStatus": 404,
+          "lastClass": "request",
+          "inCooldown": false
+        },
+        "Cohere": {
+          "failures": 144,
+          "successes": 39,
+          "lastStatus": 200,
+          "lastClass": "success",
+          "inCooldown": false
+        }
+      }
     }
   ],
   "topics": [
-    {
-      "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf?oc=5",
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-04T21:09:47.072Z",
-      "decision": "hold",
-      "score": 62,
-      "confidence": 88,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEVKTnBUSlpCbkFaUWNjaXZicUlSLThyMFRTVWN3eUVQM1dYSWhiQ2ZxSDNGQmFvWm9reDdxMVhjbmZHRnYzdVNCNnREMnE3ZDdWeWYtOHEzdXlwa1dSLU4yakh5S3BCRzZMN1ZrMGZBLUxyeW8yWTlyNGVkbEFOU0kzRWd3SE9uRTVLMEl2YmlIQzZCTzB4WXZmSFRVdFBEZlh6bnR3UUhXWnYxYWExUUcyMGQ?oc=5",
-      "title": "A guide to securing software supply chains for early stage startups - Microsoft",
-      "category": "How-To",
-      "lastSeenAt": "2026-12-04T21:09:47.072Z",
-      "decision": "hold",
-      "score": 54,
-      "confidence": 64,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5",
-      "title": "Jensen Huang testimony shows national security commitment, Nvidia says - CNBC",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-04T21:09:47.072Z",
-      "decision": "review",
-      "score": 66,
-      "confidence": 77,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenJQOTBWY1AyNFZCR3dMSFVrT20ydnJkRWY3b29RZXRFc3F2SlRNcG55V25vajNjMlEtam5sM002WW91X3E1TTFvdWUwV1RFeEk5MEtJaEl2VGc2eVJBOC12bjM0ZnlGZkpSUm1yU0FnRUpIZHNyZ3ZTdzNEM0pTSGlIeEFrenM?oc=5",
-      "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime - Help Net Security",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-04T21:09:47.072Z",
-      "decision": "review",
-      "score": 66,
-      "confidence": 91,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDVlWXFmaEJDcHM3ckE1OEtCSGVRazBfN1RMTzVuWTV2c1d6cU9DYVljeVZ5NWJrR2FiNDZUOFNxOF9RRnFEa2VyQVNlaTg5Q2N6RTl2THBaSlRFd0NyZ3RoWXNmdlVpbVNkajdUcjlTOVhCYmNoVi1PNmRFWjRqWFRCMFdoVVNjejdlcXJiT1o5SnpaeGJRVjVNQdIBoAFBVV95cUxPcHhiX0VZVV9SRXpfSzNINW9zSi1NR1VIQWJNclYtRng0VW53RW5RU3dQTVFUQVltWTBjWnY0SE9NVHBQa0Q5T1dVN3lkc0xIWWNjQWRSelN5cTgteHlTajJLOHJPeVNJMUpGT2Q1aGxKbnRBUGZpSUZkV2lRbDBIUjVUT2pyNk5POXZ2OUh2WHp4ak9LN3g2TWRZbGUzbFBz?oc=5",
-      "title": "Huang believes computers with Nvidia chips are being smuggled into China - Fox Business",
-      "category": "Technology",
-      "lastSeenAt": "2026-12-04T21:09:47.072Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 81,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDVLeHpyQUt1cThKT05fQVZaNmFYbWdfZzRSWXIxTk9JWUVrbzBKWEtXX1VkdkZWTUlFUGZqR1JnMDF3NGRZN091bkxCYnJKWEZLMVpjQWZ5WktGQXpOT1BSSWxBUlBoLXBmLW1zdG9xMFpCX3I1c3ZFcktDTHdmRU1heWJGTzY4YXFlRW9sOTdNRUtRQmRBRG1rSl9FRDRVdUhXdmE4N1BUdUdWYUR1OEo5TllwaVRGZk1ycW02Yw?oc=5",
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target - CoinDesk",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-04T21:09:47.072Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 82,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVpJMV9pZDc5MV8tZVktTW9SWi01SU9fMTAteWJyNllUcmZfT3l3MFE2Z0FIVlJUNENxNWtiYkU3aGlMZFBEUllaRG9FZDR4bjZCM1RDUGxfMmFmeE5BOVE0Y0QwQXpNTFlVdXVMbFBzLU94UEFaRXlMdms5Q2FGS1RTQU94aDQ1bDhoY1JRaldYT0wtcDR4cGh6Z1BTc1Q0LTlFNk5NRTVuMUM4V2pIejFjaml1RFczR2JWeHNOQTNCRy0yNTJQNw?oc=5",
-      "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says - NBC News",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-05T08:22:18.066Z",
-      "decision": "review",
-      "score": 75,
-      "confidence": 83,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkVkak1vUTdPeUVwSG9QSXltU3FPd2R4ckNpSllNRFYyQVVfMnE5SG04aTZWcC1sbHRjU1ZYeXpPZWxrTFBUR05ad1Jhakhwclg3Z0JwMTNhYVdyN3V0ZzFtVUxkX0QzLUpFNXk1LVhLOTh4SXVXbEpLeXdDZkRiREt4WFF4N3ZYZGJicE5YQ2FlUGw0cEFXaW4wYVBLaWh4?oc=5",
-      "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-05T08:22:18.066Z",
-      "decision": "review",
-      "score": 69,
-      "confidence": 92,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkZVazBjbkxKNHBCRThIbEJoOVdSVW5WYUgwd19MUk5zcWJNTndRalZ3MmM3U1QweDEwTVJmcHk3bzZ4RUh6Z2tjUHRVU2FTWTNITFExa0h5ZEY0NmJjQlBreWJWN0tXS1VoZXNUU0VfazNmd1dOYWx3Y3F6alJ5bEZMeVhmYTZ20gGOAUFVX3lxTE1nV0FMSm1rQjJfamJ5N1FrYi1XZnVjNEVqT3VwRFRUTGN5NmgtTUdZMVlFcHhTSmYxRnpSd1VGbXNjMlVaLW5qSEp0UUtBNC1Fc2VHZGUwRGRKSlo5Z2xrM1FQX3ZPT1dnR2k2OFlpSE92dVI4TTNyd0JYVnFsRWlwR004ZHNhTW1LcUJHZ0E?oc=5",
-      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks - CNBC",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-05T08:22:18.066Z",
-      "decision": "review",
-      "score": 73,
-      "confidence": 86,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
-      "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily",
-      "category": "AI",
-      "lastSeenAt": "2026-12-05T08:22:18.066Z",
-      "decision": "review",
-      "score": 73,
-      "confidence": 89,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQU94UUJFM09SVlp0NjNZdVllYXh5cVhQcVlSX3lqX3B5bjBxdktEdjdhSzRkWVpDQjdQZWFfVWV0eGs0T1lVOEZ2M0FHWnV6eXNvdENaRm0xZlpWNGEyUnJuQVR2NWJ5VWFtTjBZbjR3cUgyY3JKT3FFOGo1ckJoeGZ3aERva1U?oc=5",
-      "title": "Jensen Huang said he wasn't sure if he still has security clearance, but it ended when he resigned from Nvidia - CBS News",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-05T08:22:18.066Z",
-      "decision": "review",
-      "score": 72,
-      "confidence": 82,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFYyb2RzeHpab0NqT0h1dDk5dUlTMFlRY2JuYXk1Uk0tX2h5OUJzbHNiSUlDeUJNRTdvcW5NdVE0YWZjQUxha1lQWlBmZnBldmtCdk1TZGdEU2JfUk5veTE2Z1FIWWJMZFVWajdleDNXeHdmZ1VocWhQQk53U0Myc0w3MkhUVFdobmNnS9IBkgFBVV95cUxORTd6NmEySGsxYUtrRVh4dVFFa1hyeThxb0d5ZzBaRG0tb0lmdFRoRFVnMEFjS2ZhSlVyZTFNN3VoNXlnUHBHdnVWR1JsUDZIME9kUDZYX3kxUUNWeEI1aXpUTDZ3QXN2QVFSWkJ6Rkc5eDFEMHFTc244NlRIWkJnMkR3c19HaHNWaHdiXzN2WDlvUQ?oc=5",
-      "title": "Trump official says Huang lost security clearance, ‘no plans’ for reinstatement - The Hill",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-05T08:22:18.066Z",
-      "decision": "review",
-      "score": 72,
-      "confidence": 83,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-      "category": "AI",
-      "lastSeenAt": "2026-12-05T08:22:18.066Z",
-      "decision": "review",
-      "score": 71,
-      "confidence": 90,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclZYQ3Z4RW5Ybno1ZE40TVNRRGgyZDBXNTY4MV9WYXNIM0FwbW9IbmJydU55U2VqejZHSnVLeG1CUDVCZ29RaEhjSWk5NWNidmtxOUVQbXdFT1pCdWhZMm9VMXpxQlY0Y1E4ZFJFeVNyWHFLZHVtSkxVX28wN1h5TzBrTUpHaDdOZjJ4ajdiUk1EMHpESjZKVkxsdmszaktjMXfSAacBQVVfeXFMTmtPdWZqUGVsZUYyWU14cDhnVXNHRG9sTS0zWEdncFBCY2k5aGsxOG9RUmo4ZHpFM0RvZm53Y3NBZHd2dHo1VXRiNkI0V0dod3hVVGJLSmlfWnlsTWtlRGdZaEpoSV9rSmxGWVZBUUgyOFpjNkNVbTlGQlo3cDh6UFBSanBIaF9NcU9TTmJwOG5ueFVKWFQxX2pKTUxLZzRsQkc2YnFVRkU?oc=5",
-      "title": "Bitcoin faces a race against time to prepare for quantum threat - CNBC",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-06T20:54:03.440Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 82,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmpaSFNjaVFBRF80Zk55S2dXeF9iVnB6cU13R25Mc0V6VFVPZkhyVEVSdWxMU3Z6eVoyOEI3OFdxNFl2TENwdUxKRTE3WGtyYnQyTEJzYnFEMnpsQ2lUcS1IMF9aRjlzbDJZb3I4bzlEUW1tN2hKbm1Qd2lwY0JNdFVYTy14d25TNjRsZHFISHVIeE5ERGF3cHZsUTVKeVBZZ25NT0M1OVoxTDVaY1puTERiaW1aemU3clEyV3RWWVYxQQ?oc=5",
-      "title": "Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-05T20:51:36.302Z",
-      "decision": "hold",
-      "score": 62,
-      "confidence": 87,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-06T08:06:17.170Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 81,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
-      "title": "Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor - Yahoo Finance",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-06T08:06:17.170Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 86,
-      "evidenceLevel": "single-source-verified"
-    },
     {
       "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2FrMlJKWUg3NG5DWlRZUk0zV1o2V3dxSkNodjk5bGNESndwTkgzeldRd0puLU8taGt4SWNVLU13WEFnLXVsc0lYYThuWk9tOTB5dWd3X0FSd2xNXzF1WkhmSFdPTGhwNnZ1MVVmMUhTRXpueXl5YTM5bWRpaV81QXdaWFd5bkVyY0pOQXJFckJXZ3JYejVxdlMyVnRWVjDSAaQBQVVfeXFMT01NUlRXdzhUR2t3c2xqSlV0dnhnRXhkUml2MnpteDB1WUl3ZHZNTklQR25vNWxFdzBhMU1NSDVLa2x3bTlIUktOLVhZRWRSRjJkLTVheGtEWGpDdGZnSVFvOHB1ZTBUVml0ZUNOamRSZXloTlM4ZFVWVlJLVmc5cWk5cGM4V25MWlRRdGJ6czhZMFUzWVBFVEJrSnNHNXZ6U0Uxbk0?oc=5",
       "title": "Cryptocurrencies tumble as Bitcoin falls below $52,000 - ABC News - Breaking News, Latest News and Videos",
@@ -13156,7 +12986,7 @@
       "key": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rVG5TTXdNYjFEOURLeWluRmNkSHZBYnM5Z2xKY19QTUttZmdzRUVzVnpQTVREVTZPTFRkSTBMYXlXak1udlhIeng4Z25hZmo3?oc=5",
       "title": "Research, innovation and invention top priority for prosperity, Minister Pun says - The Rising Nepal",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 60,
       "confidence": 58,
@@ -13696,7 +13526,7 @@
       "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVNzbDZ0MFJxOE5lM2RGaVI2YVNabjAtTHpXQjBqbllLQXFnUWt2NTNKVV8taDY0ajh0bVR5aG1Mb2lBSEFhRFhtNmh5MDEyX09RY01LakRwQXk2WnVtdEltZ1lMSTlTQlBSXzR2ZWt1MjRDQk9jVXFkM2dyNGNGWVFfa3lLRWIwazJIbFhKX2Vjd29qc1lsSA?oc=5",
       "title": "Innovation, Invention and Impact: NJIT Undergrads Present Summer Research - NJIT News",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 60,
       "confidence": 58,
@@ -13706,7 +13536,7 @@
       "key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2RFUmVmRTktYzJ2U1JfSDZkbUlrWGZINklMTFFreWRBeGRXcndDRjlIeUg1QmE0RTFlRWpEVnp4ZlgtN0gtLVNxUjU3aFc5Ung1d19XcHB6dUJ5SlRBcEt2UTgzWGo1bkpYRmFKV1VvTzlKS0ItQTVCMUhabkpYOXlQa2xydkEzWnBQS2ZpajA?oc=5",
       "title": "A History of Invention and Innovation - Boston University",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 60,
       "confidence": 60,
@@ -14006,7 +13836,7 @@
       "key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONG4yd18weXgzb29JbzVWeTk1SzVjaEx6bkJaYUNadUFnUjBCS3pTODJkcWMteUxPaHpHOEZTXzlfMnBZVEdhaFA3dWxNRkFxanVpSkNDNm5xMGtnTEJWbHZpcWZUN0hkbmFFYzdmblZXclVNVnNTczI5WWJ0WUk1MXRlYzNNZVgzNkxMSmVRZElBQXBrN05QcnoxdFhHR3J2cEVQSjEtRVVxcVZsMzBiT3QtdWRlOWVPYW9ZUnBCbGtMa2JT?oc=5",
       "title": "Innovation that works on site: Why adoption matters as much as invention in mining - Mining Technology",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 58,
       "confidence": 58,
@@ -14026,7 +13856,7 @@
       "key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2J0VDBuLWNKbnhRN2szc0lCc0VzQ2kxcnFYSlo2bTdPdDkzc00tY0pNZ3Bwb0wtMmkzNmViMTQ1MnR0YTBzNkE0cXN4WlcyY3hTckdUR191YmNtTmdocFQ2Qk9ZSGRKRVlqNE9lYU5CV082R3B0cWRXeXRiWTFHNWNKYkp1Y1JxTF93Z2o1TURieGg5ZTFPdlRPNlBuQ3lEZ2Yya2lXSmNBZUNpRWN4MjZtSk0xa25tSHJESTlXSzBNYzhKWjFTeE1pQQ?oc=5",
       "title": "From Invention to Innovation – Does Ownership Matter? - Stockholms universitet",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 58,
       "confidence": 58,
@@ -15096,7 +14926,7 @@
       "key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3lzNUJ4UmNJS1JhQmNWRnVjX1pSUk8wZnFKZ19nX3U3a193aVNJZ0Fxd3A3bzREWFRuZ3l1WkRyNlRwWjUxYVpsMVFLNGEyTndOS1JCZTFEQkczRXZpcmtLaWw5RDltTU9ydUdoVHFGUC1tbFltb2VPUktWWUF6RFNrUktrTWhtMW9JdGV0T3YzTFRmU2pOWmYtc3Y2T2xMX0gyaVE5U2ZHS2VpNVA4VTcyZ0Nwb3N0UVVR?oc=5",
       "title": "Interview with DXC Technology – Genuine experimentation and invention in the age of AI - Netzpalaver",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 51,
       "confidence": 55,
@@ -15376,7 +15206,7 @@
       "key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzk0TWk4S0VyQWxkc3RaSDRScGcyQ0xURDNjcUFmaWtISnhkT3F1ODI0SDZyWV9XMnJrY2hGdl9nN2otbGZFbndwN1F6SVVPdU5uaTVCZnVWcmZGVHNBM2lfRGM4ZEs4MU5Rb205dk9vZldwa09BS0tFaXlQSnBHWUs2Ukw?oc=5",
       "title": "Scientists invent entirely new kind of clock - The Independent",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 52,
       "confidence": 60,
@@ -15426,7 +15256,7 @@
       "key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2lnazdsTi1SQTEySUt1UXZPRVhQYllzaDdIUEFET2VHSzZ3WG1DREY0cEZpSENYbnJrdFhlVFc1QjhiNTBrSGdnZXZxVjZERERLN3NzM1ZKQkpadVgwTkZTbGtwQVNoMUFjcU1sOHBwRExOM3lhY1djN1hXaF9ZWkptTGxUblZfVzdBS3dOLVB2aGxVWkFVcGM0bGxWQk11NDZWZzA4WUNMOTZKM2xzMmJlWWJJY3BMMUVmSzFhRHR3allhelZfXzFsWVA1MEF4R2FxRQ?oc=5",
       "title": "Leaders at Davos 2026 on how we can deploy innovation and technology at scale and responsibly - World Economic Forum",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 50,
       "confidence": 54,
@@ -15646,7 +15476,7 @@
       "key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LclJWWWRhUFNQTjUtOVRvQzhHUjJnSXNLZW9yNmQ4aDhzSDNqZDRYODRHT29tRk43UGY5RUl3bWxkSzY1ZjBvdUh4TVFsTS1laFBhX3RyMDB3ZTdwUjVCa0JfY1VCS1lr?oc=5",
       "title": "Best Travel Apps for Europe Flights (2026 Guide) - Kiwi.com",
       "category": "How-To",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 52,
       "confidence": 61,
@@ -15726,7 +15556,7 @@
       "key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
       "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
       "category": "Product Launches",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 63,
       "confidence": 90,
@@ -15946,7 +15776,7 @@
       "key": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FbS1YRWluaTQ3NDY0VlZCazcxZ2RVOWRYdUt3S1JkQndoQ1U3blFHQVotcW8wNWk5TEZlSDQ4V3lua2huckVPM0FINzd3M2UxMEVFQUI3ejc3ZEk4WkFfeA?oc=5",
       "title": "From Edison’s Invention Factory to the new architecture of innovation - Science | AAAS",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 58,
       "confidence": 58,
@@ -15956,7 +15786,7 @@
       "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEFEcHd5ZmxxSFlJSVdkRjllUWJnblRldzR1WVRDYmlqaHZFYXFIdnlaZW5TUjVwX2RpZ1RUWWdpczFuc280ZnQ3TFhjWVdndHA2dnMzYUxEMVJuTnRhSmkyZktfTmI1R2lSamgtdVpzbXRwMDE3ZDl6empSSGwtZEd5c3Nna2F6WWdOR0dZTzNKRFlGSkNMLXJEZ3Q5bDg?oc=5",
       "title": "NLR Battery Innovation Awarded NASA’s Invention of the Year - CleanTechnica",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 57,
       "confidence": 57,
@@ -15966,27 +15796,27 @@
       "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOTBGUXpac3JGbGhmY1pTczMwRmdIQjRUYWJlZG9hTWlaQ2R3YldmN3dQZmZObnY3SXVoenoxZVNSa3ZQQ3JscEN2alJXUGxpRHA0RkNkNW1CNHVGckUyWkttdHZmVHdtWGVKZVp3ajdRUkdsNnFfc3BJeHF6OEtpeWVtMWFlYXJfVFA4aVB0UjV5UHVZN1pldzVWU05WbVR3QVNvaWpic0Q?oc=5",
       "title": "America's true innovation advantage: we don't just invent technologies — we reinvent how innovation works - Fortune",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
-      "score": 57,
+      "score": 59,
       "confidence": 60,
       "evidenceLevel": "none"
     },
     {
       "key": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaWlLQndiYXEzcWRjNnFRaDl1QUlMOFh6MWp2R21WX1dkZkV5RzE5enNTRm9FSmpxVGhfdEtiMU9Xd05FWEFBbm9QLVZGbGRyYlBVWXdhMG05R0dvaGZyZUtQcFNKdmRUdEFQcWcyOGFkckozNURNa2lhU3E4VlltOHI1aExtOXhxb19GNlE5S0dfNi1rQ1QtVFhMSG1WWEtXWVB2cllYa3gzVlZPaVI4OWpuYnlYRzJaUUVFSzFIZlJMR1lnVWgxLW1TZWw3dzFzNVRZbi1NV0NQWVNDbHlvc0tScmhWVWZ0SlMwRHU1N0NQVGxyN1hHb1RSTTI5V2Jl?oc=5",
-      "title": "From invention to impact: Hong Kong Science Fair gives young innovators a wider stage - SCMP",
+      "title": "From invention to impact: Hong Kong Science Fair gives young innovators a wider stage - South China Morning Post",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
-      "score": 55,
-      "confidence": 58,
+      "score": 56,
+      "confidence": 59,
       "evidenceLevel": "none"
     },
     {
       "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenZIYzdLZUNXaTV0d3lKdlYyT3JFdTd1a1ZOODYtY3gxc2Y4aUJsVE02WDlzc0RDZWVxTE5qVklMR2ZYbkF3SkJVdUlYQmswVjlkZjZrNmNSUUIxYWFEWERsNHJFd1hlRG95bTVqQXRSVEd6WTlpY3ZpUnNsRUdCRFZhOWNVZkdpV2lTcVpVZEUzN2NFWmRqbHUydEFITEZVc0c4MmR1cV9iS1FoOWViU1pHcUcyQQ?oc=5",
       "title": "Sixth Asia International Innovation and Invention Hong Kong Showcases Over 180 Innovations from the Asia-Pacific - Newswav",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 58,
       "confidence": 58,
@@ -16006,7 +15836,7 @@
       "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbThIcnhGUzFXQmk5SUxzdkRUcGoxaFcwWVREcjhMT1E4THY0Q0JzQndIRWRXeTVaWF9fUnNyX0h6djgyQ3FrVlRYZ3YwNVg3UEVObThZdjJsZWxvQzdCUGpVdS1DY2pCdXAzOFVEZ1pEZHJSRWRwV25HVjJoTGFaZHhJRk14MGtsWTUtWklXV25IX1dQR1dSR1pfSnJFazg?oc=5",
       "title": "OpenAI Device Launch: March-April Report, 0 Confirmed - shattered.io",
       "category": "Product Launches",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 59,
       "confidence": 73,
@@ -16026,7 +15856,7 @@
       "key": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGoycFo3VnlqNFdTT2NGUTF1Q1ViYTJXaE5GRHdQMDgyWGFoRTFBRU9EYUx0ak14SXNaVFRrdUdOZnF3VmtIRmZYRTRXX3AtYWR5YU9GbXFIYWdfVVQzQW1FeHFxc1E4V29JUG5EWms5MkNQeWRPYnVxbzBjS0lfZnIzbXJHaWdveWJ6R0NENjVMWFNTUTMzZFpXZ0doWGVLZHc0VnVtNlFzX2M?oc=5",
       "title": "New details on OpenAI hardware product include release timing, software, more - 9to5Mac",
       "category": "Product Launches",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 54,
       "confidence": 74,
@@ -16036,7 +15866,7 @@
       "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRk1fRmpqUHphSV9Wd20xNzhWZFN6Y2ctRzhFd0kzbXdRRF9yanVndV9LbVNyME1QaHpyWDBFZDVIRXNrU05EZnFUV1N0MUpsTVg4NGwtaHVMbFlkX1VIODVwcG5ZWUlsZ1YtV3FPTU1mMjBzNmV1OHh4bzNBR1BnSzZQTlA5TEl4SENJUUN2V0lCN2YxSnk0WDd2Sm5xTVlIQmJaMk1qbXlaRW5YODBjaVlOel9Hc29DOUNSaF9rSdIBzAFBVV95cUxOYlotUWZiaTA1V29TSTJ3Z01KMnhhdmg1ZzNyendFUnNlZS1SWmNTaDBhUElvSnRjb1otWGhuR2N2c1BFV3p0TVoxdGg1cjRmRnJZM1JWLU1MUk5SeVlZWnhNRk1ETUczeFk0eWxDbkJTNUEwUWpFVDdKb3V3QXNqcUNnVjQyUEhjc3picE5Kc0dXblZVY251YnFLN2djWlBxalY0RVhTOC1ad095czkwaTJPUEIyeldhVzBlSGJ0UWx0cGR0ZzExVEZvRC0?oc=5",
       "title": "Narayana Murthy calls for more research, education investment - The New Indian Express",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 52,
       "confidence": 58,
@@ -16286,7 +16116,7 @@
       "key": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeUVfUEpNOHJvWFo1NUhJWjJTcnE0NXZ3VS13SFExeG1hWjY5a3d0WFZ0X1ZrTTM1TUVUUDVvNzMya1ZzZEtwWkhmejljWjgyekVMU2tMRjdWMjgwNDdNSDVlWmVjTHl0SUlTX2QyMDA5THJwekFEaktwNkl2djMzZThaMl81SmV4M01ERndRdkRzSHhqcHoxeUNzcmhSRzVwc2VhZXljMXVRSDZseExHbmo5MHU2QVZiOGpnbTM0UzM0TjVlLXhQQnRIVUdIMGJPazNCTlM5WXFzNUNDdVE?oc=5",
       "title": "News - Microsoft joins UAH Invention to Innovation Center as corporate partner, strengthening Huntsville’s federal tech ecosystem - The University of Alabama in Huntsville - The University of Alabama in Huntsville (UAH)",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 57,
       "confidence": 57,
@@ -16296,7 +16126,7 @@
       "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlozQ0ZKTlBZR1MxOUx4MkhXVElGQlVNVm8xNERxYjA0SldBQzIyMkM3alVQSi15dE1UTURGQndvb2hkWU56ZDlTNFdITmxTcXh6dkZlVklfUFVlUDAwTWc4OHAwNEliMkhhQjM2dTJIczBKM1QySlA5U28xQk1fUm5aR1N5SDhxa1N0R1c1UnJma0JxR0lxbnZiMFBOc0ZLZDIw?oc=5",
       "title": "Innovation, invention, scientific investigation on display - Times.co.nz",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 56,
       "confidence": 56,
@@ -16316,7 +16146,7 @@
       "key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUlF2YXVvNHVuOXJDZVZzZHY1YmR1VUhLcll4Ym1HeFMtTElYRnVSSVQybVM0RVFSOUZhRDBSV0ZPeTNNTHh1UDMzTkVybjFzR1FraUh3TXlSRkZRS3gtalZ6blpxTXNUaG1xWmNJbDFFTnM5czlYU2Q3dThDNmMzUVlxeDRJbkJyeWQ2c2ZuVVZiLWVHOGFqcWhvUzFpTnRKYWxEOVc5cGdwcVNWZVFqc1FFLXFZMnFpLXlveDE3N1F2clZIOVFhNmF5TQ?oc=5",
       "title": "Could This Dutch Invention Help Tackle Plastic Pollution in America’s Waterways? - Smithsonian Magazine",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 53,
       "confidence": 58,
@@ -16526,9 +16356,9 @@
       "key": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hVW9UV0F3REJZWlF5eHI1WVZ3a3B0c0FmWndFMVFPcmZqbUxRYW5kcnhyeDZEMW14Vzktd2R4QnZoU3dnbUg1eFJOU2R2T0xlVHc2Z0dadnF2eXVCendGd2tsaUZNbUVUTTNHRmlVOWNRQQ?oc=5",
       "title": "UMSL’s Mike Seper looks to spark creativity, invention with inaugural Missouri Innovation Week - UMSL Blogs",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
-      "score": 58,
+      "score": 60,
       "confidence": 58,
       "evidenceLevel": "none"
     },
@@ -16756,7 +16586,7 @@
       "key": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5",
       "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches - About Amazon",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 54,
       "confidence": 57,
@@ -16766,17 +16596,17 @@
       "key": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "title": "The year AI got better, and the backlash got worse",
       "category": "Digital Life",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "review",
-      "score": 69,
-      "confidence": 97,
+      "score": 66,
+      "confidence": 93,
       "evidenceLevel": "strong"
     },
     {
       "key": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3BzSWJ6Q0o2U2ZBd0JjVzRyZGx0VkxsR1N4WFNmM1NiSC1OVGdQX0pTWXA5U3ZXUmdFZEpMRXhSemN4UmQtUWREaGM5eGFkTmVxVzlDcTVkaWNwV0paQVJFQmZEQ3dKdzZDT2xiN2p6aDRoSUlDLS1JcjEzajd6Y1RvWmU0UU1wUDZ1N1pqSENjVVBweGlmZVo5b1MzbzJOUHh4YnQwYmdXQnBxTmpMdzA4RE9kQ2ZHUEt0cEtBTlJaeE9CdEpz?oc=5",
       "title": "Navigation apps strand Oregon motorists each year. It’s getting worse, officials say. - Oregon Capital Chronicle",
       "category": "Digital Life",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "review",
       "score": 66,
       "confidence": 81,
@@ -16786,7 +16616,7 @@
       "key": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
       "category": "Product Launches",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 58,
       "confidence": 79,
@@ -16796,10 +16626,10 @@
       "key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzd5VHNwTzQzMTRrQjVTNUo5Y3dyTW1VaF8ySDJCM2tCVVBTckU1eTdJaFIySTVoWVF4MzVJblNZSlloNFc3Q3dPR0d0MU9xbWN6cHpQMUxzOFI3UlY3aURjUXVHYzdXN2RwMzEtVG1qbDhTWnViNUxHYU9TUGY4VFJLQThTd0Z0aVl3MkFQVHNNOUYxci1qamJ5VmYybVZENmcwbXVmMDlkNVA1ME1KSkNWVEM3NHBuOElTRTdya1BZWENsaTJHRzNqTGludmYxR3c?oc=5",
       "title": "Bitcoin Is Recovering, but These 5 Cryptocurrencies Have Rebounded Even Higher - 24/7 Wall St.",
       "category": "Crypto",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
-      "decision": "review",
-      "score": 65,
-      "confidence": 84,
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 63,
+      "confidence": 80,
       "evidenceLevel": "none"
     },
     {
@@ -16816,10 +16646,10 @@
       "key": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
       "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
       "category": "Crypto",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
-      "score": 64,
-      "confidence": 82,
+      "score": 61,
+      "confidence": 78,
       "evidenceLevel": "none"
     },
     {
@@ -16846,10 +16676,10 @@
       "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWNnOWtWU29jbnhkaURGQi1hVWgxaDdYd3FpZm5YRm1XMThCN1FrdEVtMy11T0xJcFFtc01pMUE3S2o0REtRNy04Y0dKR2U0aGpfQnR5dUhtZ1pLaEdiMmJTMjQwcVEwMHc1SFBkamhSNjI5RVJnMXhzRDk3SmFjR3NPanRpLUt3SFZkZVhqUVdxZ2R3MFM3d1dvN0JHSXE4WnRCSk83cTc?oc=5",
       "title": "From Monitoring to Escalation: How APPs Are Navigating Modern CLL Care - Oncology Nursing News",
       "category": "Digital Life",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
-      "score": 63,
-      "confidence": 85,
+      "score": 59,
+      "confidence": 81,
       "evidenceLevel": "none"
     },
     {
@@ -16896,17 +16726,17 @@
       "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2ptUWEtQnZ5NDcyOGxidDY2VG1WWnpWUDZObXZBalc4SFRReVBrODRZUUxsVkhha1YwRkJ1c21iM0U4djhKMFF3MWIzTUlDQWd0S3BrcTZoc2JydnF4dm4wMkVUQmJZNHRkckwzZS1TbU0yRmNESnVMaHQyRnNWVTVmMFI4ZXd2cGpuWGxyR1k5N0w5NWFzWVRORTA2QQ?oc=5",
       "title": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? - Yahoo Finance",
       "category": "Crypto",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
-      "score": 62,
-      "confidence": 88,
-      "evidenceLevel": "single-source-verified"
+      "score": 64,
+      "confidence": 89,
+      "evidenceLevel": "strong"
     },
     {
       "key": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10YUpmVkxsalZSNzlDNEZPemZwSDJLYklBc3pvUXFVdnRfazQ0U04wQWI1UzFzNlNYSG1XV3JiUWZIbVFSb25VR1hiVjZQR2I4MmRxWXZwdW1WdzZwQkZtYXJkcUlvR3hsLUIwZU5jZmFydS1rYzV6VHZYMDc?oc=5",
       "title": "The Best Task Management Apps for 2027 - PCMag Australia",
       "category": "How-To",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 54,
       "confidence": 67,
@@ -16936,10 +16766,10 @@
       "key": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11T01MelNJZjRRYVRDZVpwLVFTTWd1RFZBQUlYd3FjNWFqaGs2dGROSEgyVWZ6RXJfUU1HWHdkeC01MWFKZWVfdTZvX0ZqTllrbFBBSk9jVUxKM1JkMlNGb1NOQmUzbDBpa2FaeElwT2dTQnhZamZ4cDJ1QU1IZw?oc=5",
       "title": "I replaced 4 Samsung apps I never really liked - How-To Geek",
       "category": "Digital Life",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
-      "score": 61,
-      "confidence": 84,
+      "score": 59,
+      "confidence": 80,
       "evidenceLevel": "none"
     },
     {
@@ -16986,7 +16816,7 @@
       "key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5",
       "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage - The Guardian",
       "category": "Crypto",
-      "lastSeenAt": "2026-12-19T21:39:38.834Z",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
       "decision": "hold",
       "score": 60,
       "confidence": 87,
@@ -17010,6 +16840,176 @@
       "decision": "hold",
       "score": 59,
       "confidence": 79,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27422cc3d943f49b1f71279131f681&url=https%3a%2f%2fphys.org%2fnews%2f2026-12-digital-eco-company-productivity.html&c=12308846526938301425&mkt=en-us",
+      "title": "Digital transformation together with eco-innovation improves company productivity",
+      "category": "Innovation",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 64,
+      "confidence": 73,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27422cc3d943f49b1f71279131f681&url=https%3a%2f%2fwww.forbes.com%2fsites%2femilsayegh%2f2026%2f12%2f19%2f2026-cybersecurity-recap-the-year-ai-changed--cyberwarfare%2f&c=439824264396579764&mkt=en-us",
+      "title": "2026 Cybersecurity Recap: The Year AI Changed Cyberwarfare",
+      "category": "Innovation",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 58,
+      "confidence": 65,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUlKTUdjdVNuY0JDcjhyVjB2U3JqZm1CekN3NlJJcXNmcHFBZFF5OXExWTJKZS1ybklPZWlheEdkbjEyR1dqd0NEelA2dXZBODZ1bnRESkdhLWhIclRYQU9HR09YbmRZRjcyWVdMajdrZVd4M1V4SVhtY0E4ZUlyNmgtalZDb0lFM2hPZWI4TnYzWlZ4ZFcxVA?oc=5",
+      "title": "Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’ - Yahoo Finance",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "review",
+      "score": 68,
+      "confidence": 91,
+      "evidenceLevel": "single-source-verified"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdS1YNUhZOGhzVmlnYWlqT1BKZ1ptaXZDb1ZNdnFJdXZCTk5NaVkwNUdQLVlfWFJ6Tzc5eWhyMExLS1pVbVZsVkxKcE1HSnR3NDNoOFVvRDNVSEZ6cHAteTJXMXVabjRQbEZNQVVOY2dCYjJ0MlNZOEhGQWJKRi04emR3UEw5ZDFuajZIbVhpcWd2cmUxbFE?oc=5",
+      "title": "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - Yahoo Finance",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "review",
+      "score": 66,
+      "confidence": 84,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVBUaGtiVmxWcGdzRGlaMkRGLW5uWjYxcEY5RmhKZHQxQ1EtMnVoSUdzeW1IZnNwMVl0Ym96MVpVcXBNbkpzdUhmTEpRT2pJZHJmbnBFQk1rc3dGeV82cmVXbXI1UHdTLWhVZ19hcUdDczlPNW1rNEVPeWY1cHZJVF9tckppemJrVE93ZnFJT3lLdm9NLU5fclF0ejdEbzVHRHE4S2dnbUxqWUVDNUFDZ0ZKaUtQcjB0ZVZJRzVBTkY4VEpQOE9FdkFVdVhjZDFMc1laU05R?oc=5",
+      "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "review",
+      "score": 66,
+      "confidence": 90,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnRxNks0ZWIwaHNkRFZzNWZyQlN4Qm1tTUFJdXdYMW5BMVZMZlJNcERBbjZKRl92dVFWekRVdE40akxpQ2pvcmJaQ0Y2RDY5OXFKVnlBZ2ZBZjJBZ2psMnFNbkk3OG5ucWJsSTB2eDJxT3VsVG1VYU1PSEpnTVFmNDJiNHJWM1pCaG5lWk5OeS16YnBrUkNoaEFVWDNHV3FIQTlnTlQzSklyUFJBb054ejc2WDVDaGJi?oc=5",
+      "title": "The 25 most powerful ideas of the 21st century (so far), picked by the world’s top thinkers - BBC Science Focus Magazine",
+      "category": "Innovation",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 50,
+      "confidence": 58,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcUhsMzQwbkF2RDFqYThSQURMR2tLWWt2VDQxaXluUG5SMzVzd3ZoX0wwLWVvdUJyeTI0WmttbmIyVjlJLUdHZ1lBLTNab2I2WU1aQzBKRUhfUEhpZl9JRWdNUUhhVXFrV3ZNYmhRQTJBM1NXaHpHUDFaUjgxWlhiZ2Q4YjNPVXlZcmdVUFpoMjJYa0pfNGVaVnMzaWM3Ulo4LTVzT2ZRV1VzaUNONWl1Mk9qQVFpZWhSOWNkMFZNVEI1bFN5ajFEdHNFdnJ4M1A0Y2dtbXhtYmNaRExzS2UyZA?oc=5",
+      "title": "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - 24/7 Wall St.",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 64,
+      "confidence": 87,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmM3OUpVbEl5am5EMXBaMGJNR2FfQWIxQjBuZXpodTRJQlVRTWNfNXNFdUQzNE92WTJReEhPUVNfemQ4UWtOU1ZfaE0xUUdfVEFnY3l1b1RtcEhrc3BWSmxHOXpUY0NXVVNNV0doVFhOZ1ZKZHVrVTV5dTFPd3MyU1BQRU9EUHJaWWM0TW9mM2ZaS18yXzBjMWhYYndzenc?oc=5",
+      "title": "12/19/26 National Security and Korean News and Commentary - Small Wars Journal",
+      "category": "Digital Life",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 63,
+      "confidence": 84,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnpQZ05Ya21uUmV1ZWU2T3JHZml5Y3psMTlDb0pBdVBNV24wSndlOVpfcDE2MHdQclhkZExSbkwyNWlHR184NGx5d3BmREktTmN5Uk85WmJlcEhnbDc5SmFza3duVEVrSU1hdEx2SDZ3ancxak9WaTV5cWJBX2tnZnA0TmpXVHozMDM0eF9IYkNRcU5ZSGkxc3g5U1pFSmN4UTJ5OHE4M3FsRHJZemJNR1d3YTdNd9IBuwFBVV95cUxOcTVJa0llUnN4TXZuSV9YZDdGNk1uNk5FaGtCbDd6RXBHc1lUTTJycDZDVm0xNHZFdXZkRG5jbzdnU29XamM4NTNKVmVWU0FvS0pITFFCNnBLYXRBZ2h0NTh3LXp6OGZBdWtaOTZBRHJXQjdIZGVhanlzTDNxMUdUUjZGMUlNTXJwYjNUSml6T0ZZVFllUElYNmVqSGEtYXp6dzc0M0ZzcDNscHVDSmNqZmRYdU5NdWtvMGZj?oc=5",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces - Al Jazeera",
+      "category": "Digital Life",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 63,
+      "confidence": 87,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1QwTU9ib0lDc3BvdE9NRkhYTVFVNDgyel85Z04zYVFBa3dVb0VxZTF4Ym50Q1VVRm53ekxqWHlDUlgxSUFBZ1JmUDBhT1JheWI1Y3daQkV2TW9oT1hlOFRnZEZodFF5NEFBekpTSkllZDc3NDVXcktLUnJDTDB0TFVCRHBPZFVvSERaSHZ1WFpJM0JMaUROVDZn?oc=5",
+      "title": "I disable these 6 Samsung apps every time I set up a new Galaxy phone - MakeUseOf",
+      "category": "Digital Life",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 62,
+      "confidence": 84,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRk5rU05hSzJ6ai10RV9qQXU3aTl2dEhGNFRXUWNpdHhXeHRtazdTMzNzZXFObW5KYUxjUDd5azVjR3U1dkZlZW90Um9TbTNhd0xnUGxoXzdULWFtVHpQQVlwTmluSzYwdFc3UEVSbTFWQ0FXM0pkYmtWQWsxYVBON0Z5WUZtN1FSek01bWh5MzB2M3dvenFMMVZSRWRYRFNVZF9ZRnBfcE1BNVZlRDhwN3hyX0FrbDkzOTdCd29Va29JMEU?oc=5",
+      "title": "If Stocks Move Onto Blockchains, Do Ethereum, Solana and XRP Benefit? - 24/7 Wall St.",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 61,
+      "confidence": 80,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "category": "Digital Life",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 61,
+      "confidence": 87,
+      "evidenceLevel": "single-source-verified"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOUt6cTZ2a3EzUHFpZUhoellZbUFQWEZsbG5lZXJkV2tSanctdnN4TVl5aVp2YXNtX3J6amtDMlIyRS1OVUFzdGoxM21sbGcwalp2eXpkYUF4ZHRXTmpBaUFGLWh3bjctVFpFVm5qQ2R3M09ETjRCWlVld2ZJeXdRQnZJMnJIaGRJNFpWb2pZUzBDUFViS29MV3lXQXpFejZXaTBrdVhocFVSZDRrOUE?oc=5",
+      "title": "NIAOZUN Announces the Launch of Its Next-Generation Phone Farm Box - TMX Newsfile",
+      "category": "Product Launches",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 53,
+      "confidence": 67,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUmgxbUI0SzRVdEpNYm5EUm01NXNWU0VINEZ2NjhtTWEzZ1BKUzZtVzRSaEd4a3h0bXBUNkpGOXhadTNnOFdwV1FIa08tV3ZzTUh3OXBBQ0tZNzctMExtLUt3LVRMbFJjMlNhazRnMzZCc0lwblJxWHduWjk4dmNjS3VwaC1uRXA4bVgwNjc3T2ZjRzBod1ZackIzNUZ2RjBqbjBiV1pscTMzczR1QUlVUXBlQU9zVU9MYjZvcG5rcHhhc0tzc0Q3MFBfYlhmNzJhRVV6NmJDdUhrai1jVzBNbw?oc=5",
+      "title": "Google will allow students to use its search tools without artificial intelligence features as part of a billion-dollar settlement with the Federal Trade Commission, the tech giant said Wednesday.\n\nRead More at https://radiofreehubcity.com/2026/12/18/google-to-allow-schools-to-opt-out-of-its-ai-features-in-billion-dollar-ftc-settlement/ - Facebook",
+      "category": "AI",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "review",
+      "score": 72,
+      "confidence": 83,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVUJqNG84eTZNYkVBN1p5NGRJZE92OFkyQWtuU3JRRHZPcF9wTXhqZDFkSE95TUhmUHBhb0I0M0ZTS1l3a1piaEhSUGlVazNWU0pZaERFaldrQlF6UFB6MThDbTJXclYybzVVcU8wcm9iOWhCMFBCVjdBQ3oyd2ZaeVZUTUV2QWN6aTV4cDhqaW1wY2txLUdvY3NCVjNIOC00RzdQbE8tangxUlpSYUVzRWNpdmZsYW1hbTc5dWZkVFp6NFBTUXJkZmRHTGZ6OG5zTFg5aUFTZ0pxMUdEdDBDQmRSckpkb0k?oc=5",
+      "title": "PHX Sky Train security guard stabbed, suspect taken into custody - 12News",
+      "category": "Digital Life",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 60,
+      "confidence": 82,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVhmWXV0MXlHLW96QmdsaEtMR3h1UEVjMlF3bVVrTTVmUmNlZnFiZ2RKdkN1Q2lTbFIzY3dZSmZSTlMxQVJscHBadVRKWXFGMGVNQ043b1FjZkNvXzB3NFM1UlBvSEFYemhDZnhHTGpDN1VxYk5qbDBGTV9CeDdURmtHdDNhMnY5YTBtbGp6NU1TRGpXUFVUQ0NXYWp6cjZJOEZFZGVMU2VZSi1EcE1QSFNSdV9JdzQ?oc=5",
+      "title": "ETH price range on Dec 19, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 60,
+      "confidence": 84,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT19fSGFEQjdVUEFaOXU4SWNUYzBhM0dHUmVYam9KLVpmNEluTVpBcXpUVFhzMnJrcTdVNnlUQWk0LVJaZ3BXNXB0Nk8weGJWakt2bHdsTWpPSVo3eEJYZzBOYzBBaENhQjdqeUJnNV81eEtFSkFobmY0M2prcWR3dGFDa0VqVS1qenB0alViQlh5ZFZJQ1N6NVQtWUdtZ3djb011MXRHTVl4dzjSAb8BQVVfeXFMTmNlTDRIaG5WOXF3ZDhZaDhMZVNBdHFzYVJub2JISlFjcTdTWkYwX3VHa013Y0lkSkNDRVFWRVRMMHNPak15SEJNbTV3ek5xNmtIQnRxdGt1c08tXzBGMXZnN2sxcVpTNFQyUUFWZDFYZUFtSUt5Q1Z0cnh3dDlhWkV5X3QtbUhVVVZIb2xyRGszTzByU3BLcndXdTFxeWd6dnNHUDdGMzRqcl82R1MzMWF3bWRURUc0aU9uSm5RSk0?oc=5",
+      "title": "Security guard fighting for life after stabbing at Phoenix Sky Harbor station - AZ Family",
+      "category": "Digital Life",
+      "lastSeenAt": "2026-12-20T05:36:05.009Z",
+      "decision": "hold",
+      "score": 59,
+      "confidence": 83,
       "evidenceLevel": "strong"
     }
   ],
@@ -17325,6 +17325,12 @@
       "title": "Exclusive: Paying for frontier AI models buys 4-month head start at 5x the cost",
       "category": "Technology",
       "publishedAt": "2026-09-16T09:01:41.744Z"
+    },
+    {
+      "file": "faa-officials-advocate-for-ai-in-air-traffic-control-roles.md",
+      "title": "FAA Officials Advocate for AI in Air Traffic Control Roles",
+      "category": "AI",
+      "publishedAt": "2026-12-20T02:52:27.427Z"
     },
     {
       "file": "fairphone-unveils-fairbuds-2-repairable-earbuds-on-october-14.md",
@@ -17841,20 +17847,20 @@
     "Technology": 25,
     "Digital Life": 39,
     "Crypto": 22,
-    "AI": 40,
+    "AI": 41,
     "Product Launches": 7,
     "How-To": 3,
     "World": 1
   },
   "sources": {
-    "evidenceCandidates": 236,
-    "passed": 61,
+    "evidenceCandidates": 232,
+    "passed": 50,
     "blocked": 16,
-    "strong": 16,
-    "singleSource": 45
+    "strong": 13,
+    "singleSource": 37
   },
   "decisionMemory": {
     "records": 200,
-    "updatedAt": "2026-12-19T20:45:57.989Z"
+    "updatedAt": "2026-12-20T02:52:25.850Z"
   }
 }
