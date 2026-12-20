@@ -1840,6 +1840,39 @@ export const articles: Article[] = [
     "imageGeneratedBy": "Cloudflare FLUX.1 Schnell"
   },
   {
+    "slug": "eff-s-just-the-links-extension-removes-ai-overviews-from-google-and-bing-searches",
+    "title": "EFF’s Just the Links Extension Removes AI Overviews From Google and Bing Searches",
+    "description": "The Electronic Frontier Foundation has released a free, open‑source browser extension called Just the Links that blocks AI‑generated overviews in Google and Bing search results while preserving images, Maps, and other features.",
+    "category": "AI",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T20:58:13.506Z",
+    "author": "Tejendra Pal Singh",
+    "readTime": "2 min read",
+    "content": [
+      "## How Just the Links Works\nThe Electronic Frontier Foundation (EFF) has launched a browser extension named Just the Links that removes AI‑generated overviews from Google and Bing search results. The extension is free and open‑source, and it runs in Firefox, Safari, Edge, Chrome, Vivaldi, and Brave. It can be turned on or off quickly from the browser toolbar, giving users immediate control.",
+      "## What It Preserves\nUnlike some other cleanup tools, Just the Links keeps the search features that users rely on. The extension preserves inline images, Maps, and other search‑page elements. This means users who prefer a cleaner interface can avoid AI overviews without losing the information they need.",
+      "## Existing Opt‑Out Options\nGoogle already offers an opt‑out for AI overviews, but the option is limited to schools and was mandated by an FTC settlement.The only available opt‑out for AI overviews is limited to schools and was mandated by an FTC settlement, so a comparable setting is not available to the general public.",
+      "## Alternatives and Context\nOther extensions such as Bye Bye, Google AI and Hide Google AI Overviews provide similar functionality, but Just the Links is the latest EFF initiative aimed at combating misinformation and web annoyances. The EFF’s approach echoes its earlier HTTPS Everywhere project, which it retired after browsers added native HTTPS‑only modes.",
+      "## What Users Should Watch\nBecause Just the Links is a new, community‑supported tool, its long‑term maintenance and compatibility with future browser updates remain uncertain. Users who rely on AI overviews for quick summaries may find the removal helpful, but should monitor updates to ensure the extension continues to function as browsers evolve.",
+      "## Takeaway\nThe EFF’s Just the Links extension gives users a lightweight, open‑source way to eliminate AI overviews from Google and Bing searches without sacrificing useful search features. Its availability across major browsers and the ability to toggle it on or off makes it a practical option for those seeking a cleaner search experience."
+    ],
+    "sources": [
+      {
+        "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension — Just the Links runs in all major browsers and doesn't ruin the search results - Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results"
+      },
+      {
+        "title": "EFF's Just the Links removes Google and Bing AI overviews while keeping search features - news.lavx.hu",
+        "url": "https://news.lavx.hu/article/eff-s-just-the-links-removes-google-and-bing-ai-overviews-while-keeping-search-features"
+      }
+    ],
+    "image": "/images/articles/eff-s-just-the-links-extension-removes-ai-overviews-from-google-and-bing-searches.1024x576.png",
+    "imageAlt": "Editorial image for EFF’s Just the Links Extension Removes AI Overviews From Google and Bing Searches",
+    "imageSource": "Cloudflare Workers AI — FLUX.1 Schnell",
+    "imageLicense": "Model-generated",
+    "imageGeneratedBy": "Cloudflare FLUX.1 Schnell"
+  },
+  {
     "slug": "ella-langley-cancels-tulsa-show-over-serious-security-threat",
     "title": "Ella Langley Cancels Tulsa Show Over Serious Security Threat",
     "description": "The country star pulled her sold‑out Tulsa concert after police warned of a credible threat. Fans and venue staff are awaiting refund details while the tour continues.",
