@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T14:35:41.418Z",
+  "updatedAt": "2026-12-22T23:32:38.561Z",
   "mode": "shadow",
   "policy": {
     "advisoryOnly": true,
@@ -28,12 +28,12 @@
     "samples": 120,
     "passRate": 32,
     "blockRate": 9,
-    "strongRate": 10,
+    "strongRate": 11,
     "singleSourceRate": 22
   },
   "claims": {
     "samples": 120,
-    "passRate": 67,
+    "passRate": 66,
     "averageConfidence": 71,
     "averageUnsupported": 0,
     "averageClaimsPerArticle": 15
@@ -50,8 +50,8 @@
     },
     "Cohere": {
       "samples": 120,
-      "successes": 3589,
-      "failures": 17190,
+      "successes": 3608,
+      "failures": 17191,
       "successRate": 17,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -59,8 +59,8 @@
     },
     "Gemini": {
       "samples": 120,
-      "successes": 3101,
-      "failures": 11090,
+      "successes": 3123,
+      "failures": 11098,
       "successRate": 22,
       "cooldownRuns": 0,
       "latestStatus": 503,
@@ -68,8 +68,8 @@
     },
     "Groq": {
       "samples": 120,
-      "successes": 46510,
-      "failures": 16674,
+      "successes": 46729,
+      "failures": 16682,
       "successRate": 74,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -86,8 +86,8 @@
     },
     "OpenRouter": {
       "samples": 120,
-      "successes": 358,
-      "failures": 14428,
+      "successes": 359,
+      "failures": 14437,
       "successRate": 2,
       "cooldownRuns": 0,
       "latestStatus": 404,
@@ -96,17 +96,17 @@
   },
   "categories": {
     "AI": {
-      "topicSamples": 153,
+      "topicSamples": 143,
       "averageScore": 64,
       "averageConfidence": 86,
       "evidenceLevels": {
-        "none": 55,
-        "strong": 63,
-        "single-source-verified": 35
+        "strong": 62,
+        "none": 49,
+        "single-source-verified": 32
       },
       "decisions": {
-        "review": 60,
-        "hold": 93
+        "review": 58,
+        "hold": 85
       }
     },
     "Crypto": {
@@ -124,17 +124,17 @@
       }
     },
     "Digital Life": {
-      "topicSamples": 165,
+      "topicSamples": 181,
       "averageScore": 63,
       "averageConfidence": 86,
       "evidenceLevels": {
-        "strong": 73,
-        "none": 66,
-        "single-source-verified": 26
+        "strong": 77,
+        "none": 73,
+        "single-source-verified": 31
       },
       "decisions": {
-        "review": 34,
-        "hold": 131
+        "review": 37,
+        "hold": 144
       }
     },
     "How-To": {
@@ -149,24 +149,25 @@
       }
     },
     "Innovation": {
-      "topicSamples": 35,
-      "averageScore": 56,
-      "averageConfidence": 60,
+      "topicSamples": 39,
+      "averageScore": 57,
+      "averageConfidence": 61,
       "evidenceLevels": {
-        "none": 35
+        "none": 38,
+        "single-source-verified": 1
       },
       "decisions": {
-        "review": 2,
-        "hold": 33
+        "review": 4,
+        "hold": 35
       }
     },
     "Product Launches": {
       "topicSamples": 14,
-      "averageScore": 58,
-      "averageConfidence": 76,
+      "averageScore": 57,
+      "averageConfidence": 75,
       "evidenceLevels": {
-        "strong": 6,
-        "none": 7,
+        "none": 8,
+        "strong": 5,
         "single-source-verified": 1
       },
       "decisions": {
@@ -175,30 +176,30 @@
       }
     },
     "Technology": {
-      "topicSamples": 60,
+      "topicSamples": 50,
       "averageScore": 67,
       "averageConfidence": 84,
       "evidenceLevels": {
-        "single-source-verified": 14,
-        "strong": 33,
-        "none": 13
+        "strong": 26,
+        "none": 12,
+        "single-source-verified": 12
       },
       "decisions": {
-        "hold": 18,
-        "review": 42
+        "review": 35,
+        "hold": 15
       }
     }
   },
   "trends": {
     "latestVsPrevious": {
-      "evidencePassRate": -4,
-      "evidenceBlockRate": -2,
-      "claimConfidence": 0,
-      "claimUnsupported": 0,
+      "evidencePassRate": -1,
+      "evidenceBlockRate": 3,
+      "claimConfidence": -10,
+      "claimUnsupported": 2,
       "editorialAverage": 0
     },
-    "latestRunAt": "2026-12-22T14:33:53.209Z",
-    "previousRunAt": "2026-12-22T00:59:21.685Z"
+    "latestRunAt": "2026-12-22T23:31:18.662Z",
+    "previousRunAt": "2026-12-22T14:33:53.209Z"
   },
   "signals": [
     {
@@ -209,8 +210,8 @@
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "singleSource": 5863,
-        "strong": 2858
+        "singleSource": 5870,
+        "strong": 2873
       }
     },
     {
@@ -239,38 +240,38 @@
       "id": "evidence-pass-rate-change",
       "type": "trend",
       "observation": false,
-      "detail": "Evidence pass rate changed by -4 percentage points versus the previous run.",
+      "detail": "Evidence pass rate changed by -1 percentage points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": -4
+        "delta": -1
       }
     },
     {
       "id": "claim-confidence-change",
       "type": "trend",
-      "observation": false,
-      "detail": "Average claim confidence changed by +0 points versus the previous run.",
+      "observation": true,
+      "detail": "Average claim confidence changed by -10 points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 0
+        "delta": -10
       }
     },
     {
       "id": "claim-unsupported-change",
       "type": "trend",
-      "observation": false,
-      "detail": "Unsupported-claim count changed by +0 versus the previous run.",
+      "observation": true,
+      "detail": "Unsupported-claim count changed by +2 versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 0
+        "delta": 2
       }
     }
   ],
   "history": {
-    "previousUpdatedAt": "2026-12-22T01:00:36.730Z",
+    "previousUpdatedAt": "2026-12-22T14:35:41.418Z",
     "previousVersion": 2
   }
 }
