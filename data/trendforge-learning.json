@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T19:10:44.414Z",
+  "updatedAt": "2026-12-26T06:36:37.844Z",
   "mode": "shadow",
   "policy": {
     "advisoryOnly": true,
@@ -13,7 +13,7 @@
   "sample": {
     "runs": 120,
     "topics": 500,
-    "articles": 143
+    "articles": 144
   },
   "decisions": {
     "samples": 120,
@@ -36,7 +36,7 @@
     "passRate": 63,
     "averageConfidence": 71,
     "averageUnsupported": 0,
-    "averageClaimsPerArticle": 16
+    "averageClaimsPerArticle": 15
   },
   "providers": {
     "Cerebras": {
@@ -50,8 +50,8 @@
     },
     "Cohere": {
       "samples": 120,
-      "successes": 3741,
-      "failures": 17201,
+      "successes": 3760,
+      "failures": 17203,
       "successRate": 18,
       "cooldownRuns": 0,
       "latestStatus": 0,
@@ -59,8 +59,8 @@
     },
     "Gemini": {
       "samples": 120,
-      "successes": 3275,
-      "failures": 11148,
+      "successes": 3297,
+      "failures": 11155,
       "successRate": 23,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -68,8 +68,8 @@
     },
     "Groq": {
       "samples": 120,
-      "successes": 48245,
-      "failures": 16738,
+      "successes": 48462,
+      "failures": 16746,
       "successRate": 74,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -87,7 +87,7 @@
     "OpenRouter": {
       "samples": 120,
       "successes": 360,
-      "failures": 14495,
+      "failures": 14504,
       "successRate": 2,
       "cooldownRuns": 0,
       "latestStatus": 404,
@@ -96,45 +96,45 @@
   },
   "categories": {
     "AI": {
-      "topicSamples": 127,
+      "topicSamples": 130,
       "averageScore": 64,
       "averageConfidence": 85,
       "evidenceLevels": {
-        "none": 58,
-        "strong": 41,
-        "single-source-verified": 28
+        "strong": 49,
+        "none": 56,
+        "single-source-verified": 25
       },
       "decisions": {
-        "review": 48,
-        "hold": 79
+        "review": 55,
+        "hold": 75
       }
     },
     "Crypto": {
-      "topicSamples": 72,
-      "averageScore": 63,
+      "topicSamples": 75,
+      "averageScore": 64,
       "averageConfidence": 85,
       "evidenceLevels": {
         "single-source-verified": 15,
-        "strong": 28,
-        "none": 29
+        "strong": 30,
+        "none": 30
       },
       "decisions": {
-        "review": 24,
-        "hold": 48
+        "review": 26,
+        "hold": 49
       }
     },
     "Digital Life": {
-      "topicSamples": 201,
+      "topicSamples": 190,
       "averageScore": 63,
       "averageConfidence": 85,
       "evidenceLevels": {
-        "strong": 83,
-        "none": 83,
-        "single-source-verified": 35
+        "none": 81,
+        "strong": 76,
+        "single-source-verified": 33
       },
       "decisions": {
-        "review": 40,
-        "hold": 161
+        "review": 39,
+        "hold": 151
       }
     },
     "How-To": {
@@ -150,57 +150,57 @@
       }
     },
     "Innovation": {
-      "topicSamples": 35,
+      "topicSamples": 37,
       "averageScore": 57,
       "averageConfidence": 61,
       "evidenceLevels": {
-        "none": 33,
+        "none": 35,
         "single-source-verified": 2
       },
       "decisions": {
-        "hold": 32,
+        "hold": 34,
         "review": 3
       }
     },
     "Product Launches": {
-      "topicSamples": 9,
-      "averageScore": 56,
+      "topicSamples": 10,
+      "averageScore": 57,
       "averageConfidence": 75,
       "evidenceLevels": {
-        "strong": 2,
+        "strong": 3,
         "none": 5,
         "single-source-verified": 2
       },
       "decisions": {
         "review": 1,
-        "hold": 8
+        "hold": 9
       }
     },
     "Technology": {
-      "topicSamples": 50,
+      "topicSamples": 52,
       "averageScore": 67,
       "averageConfidence": 85,
       "evidenceLevels": {
         "none": 11,
-        "strong": 29,
+        "strong": 31,
         "single-source-verified": 10
       },
       "decisions": {
-        "review": 32,
-        "hold": 18
+        "review": 33,
+        "hold": 19
       }
     }
   },
   "trends": {
     "latestVsPrevious": {
-      "evidencePassRate": -5,
+      "evidencePassRate": 2,
       "evidenceBlockRate": -3,
-      "claimConfidence": -19,
-      "claimUnsupported": 2,
+      "claimConfidence": 9,
+      "claimUnsupported": -2,
       "editorialAverage": 0
     },
-    "latestRunAt": "2026-12-25T18:58:41.160Z",
-    "previousRunAt": "2026-12-25T06:55:08.432Z"
+    "latestRunAt": "2026-12-26T06:35:08.873Z",
+    "previousRunAt": "2026-12-25T18:58:41.160Z"
   },
   "signals": [
     {
@@ -211,8 +211,8 @@
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "singleSource": 5737,
-        "strong": 2923
+        "singleSource": 5715,
+        "strong": 2918
       }
     },
     {
@@ -240,39 +240,39 @@
     {
       "id": "evidence-pass-rate-change",
       "type": "trend",
-      "observation": true,
-      "detail": "Evidence pass rate changed by -5 percentage points versus the previous run.",
+      "observation": false,
+      "detail": "Evidence pass rate changed by +2 percentage points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": -5
+        "delta": 2
       }
     },
     {
       "id": "claim-confidence-change",
       "type": "trend",
       "observation": true,
-      "detail": "Average claim confidence changed by -19 points versus the previous run.",
+      "detail": "Average claim confidence changed by +9 points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": -19
+        "delta": 9
       }
     },
     {
       "id": "claim-unsupported-change",
       "type": "trend",
       "observation": true,
-      "detail": "Unsupported-claim count changed by +2 versus the previous run.",
+      "detail": "Unsupported-claim count changed by -2 versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": 2
+        "delta": -2
       }
     }
   ],
   "history": {
-    "previousUpdatedAt": "2026-12-25T06:57:23.606Z",
+    "previousUpdatedAt": "2026-12-25T19:10:44.414Z",
     "previousVersion": 2
   }
 }
