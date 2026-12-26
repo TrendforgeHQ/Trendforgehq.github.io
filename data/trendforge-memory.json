@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:58:41.160Z",
+  "updatedAt": "2026-12-26T06:35:08.873Z",
   "policy": {
     "recordsOperationalHistory": true,
     "influencesDecisions": false,
@@ -10,106 +10,6 @@
     "maxArticles": 500
   },
   "runs": [
-    {
-      "recordedAt": "2026-10-28T22:49:50.417Z",
-      "workflowRun": "40782851524",
-      "workflowSha": "36dfa78ad0f01ccafeb36e16a245f8fdfb453d1f",
-      "decisions": {
-        "total": 230,
-        "publishCandidates": 0,
-        "review": 32,
-        "hold": 198,
-        "reject": 0,
-        "strongEvidenceReady": 43,
-        "singleSourceVerifiedReady": 56
-      },
-      "evidence": {
-        "candidates": 230,
-        "passed": 92,
-        "blocked": 26,
-        "strong": 35,
-        "singleSource": 57
-      },
-      "claims": {
-        "title": "Google Opens Connected Apps Preview for Gemini and Search Services",
-        "claimCount": 26,
-        "verified": 24,
-        "partial": 2,
-        "unsupported": 0,
-        "averageConfidence": 83,
-        "pass": true
-      },
-      "editorial": {
-        "status": "pass",
-        "articleCount": 79,
-        "averageScore": 77
-      },
-      "lifecycle": {
-        "articles": 79,
-        "refreshCandidates": 50,
-        "watch": 18,
-        "fresh": 6,
-        "stale": 29,
-        "duplicateClusters": 0
-      },
-      "growth": {
-        "totalArticles": 79,
-        "averageEditorialScore": 77,
-        "editorialReviewCount": 62,
-        "refreshCandidates": 50
-      },
-      "distribution": {
-        "articlesPlanned": 20,
-        "externalPostingPerformed": false
-      },
-      "monetization": {
-        "readyForAdSenseFoundation": false
-      },
-      "providers": {
-        "Groq": {
-          "failures": 135,
-          "successes": 287,
-          "lastStatus": 200,
-          "lastClass": "success",
-          "inCooldown": false
-        },
-        "Gemini": {
-          "failures": 89,
-          "successes": 14,
-          "lastStatus": 200,
-          "lastClass": "success",
-          "inCooldown": false
-        },
-        "OpenAI": {
-          "failures": 3,
-          "successes": 0,
-          "lastStatus": 429,
-          "lastClass": "quota",
-          "inCooldown": false
-        },
-        "Cerebras": {
-          "failures": 7,
-          "successes": 0,
-          "lastStatus": 402,
-          "lastClass": "error",
-          "inCooldown": false
-        },
-        "OpenRouter": {
-          "failures": 118,
-          "successes": 3,
-          "lastStatus": 200,
-          "lastClass": "success",
-          "inCooldown": false
-        },
-        "Cohere": {
-          "failures": 143,
-          "successes": 21,
-          "lastStatus": 200,
-          "lastClass": "success",
-          "inCooldown": false
-        }
-      }
-    },
     {
       "recordedAt": "2026-10-29T06:24:09.541Z",
       "workflowRun": "40828920046",
@@ -12009,249 +11909,109 @@
           "inCooldown": false
         }
       }
+    },
+    {
+      "recordedAt": "2026-12-26T06:35:08.873Z",
+      "workflowRun": "51909837093",
+      "workflowSha": "1b0abf79a18f466678d47679dad795eaa0d36cf6",
+      "decisions": {
+        "total": 232,
+        "publishCandidates": 0,
+        "review": 18,
+        "hold": 214,
+        "reject": 0,
+        "strongEvidenceReady": 35,
+        "singleSourceVerifiedReady": 74
+      },
+      "evidence": {
+        "candidates": 232,
+        "passed": 65,
+        "blocked": 7,
+        "strong": 30,
+        "singleSource": 35
+      },
+      "claims": {
+        "title": "Anthropic’s Internal AI Agents Capable of Rogue Behavior, Study Finds",
+        "claimCount": 10,
+        "verified": 9,
+        "partial": 1,
+        "unsupported": 0,
+        "averageConfidence": 72,
+        "pass": true
+      },
+      "editorial": {
+        "status": "pass",
+        "articleCount": 144,
+        "averageScore": 77
+      },
+      "lifecycle": {
+        "articles": 144,
+        "refreshCandidates": 50,
+        "watch": 7,
+        "fresh": 5,
+        "stale": 120,
+        "duplicateClusters": 0
+      },
+      "growth": {
+        "totalArticles": 144,
+        "averageEditorialScore": 77,
+        "editorialReviewCount": 113,
+        "refreshCandidates": 50
+      },
+      "distribution": {
+        "articlesPlanned": 20,
+        "externalPostingPerformed": false
+      },
+      "monetization": {
+        "readyForAdSenseFoundation": false
+      },
+      "providers": {
+        "Groq": {
+          "failures": 143,
+          "successes": 504,
+          "lastStatus": 200,
+          "lastClass": "success",
+          "inCooldown": false
+        },
+        "Gemini": {
+          "failures": 96,
+          "successes": 36,
+          "lastStatus": 200,
+          "lastClass": "success",
+          "inCooldown": false
+        },
+        "OpenAI": {
+          "failures": 3,
+          "successes": 0,
+          "lastStatus": 429,
+          "lastClass": "quota",
+          "inCooldown": false
+        },
+        "Cerebras": {
+          "failures": 7,
+          "successes": 0,
+          "lastStatus": 402,
+          "lastClass": "error",
+          "inCooldown": false
+        },
+        "OpenRouter": {
+          "failures": 127,
+          "successes": 3,
+          "lastStatus": 404,
+          "lastClass": "request",
+          "inCooldown": false
+        },
+        "Cohere": {
+          "failures": 145,
+          "successes": 40,
+          "lastStatus": 0,
+          "lastClass": "transient",
+          "inCooldown": false
+        }
+      }
     }
   ],
   "topics": [
-    {
-      "key": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RHg2VExTSjEwQ3JWMS1GOGFoLW5mbGFQY0xKYVcxT0RSM0NGQ1JnbU9TR0lmeHFISnR0T2FMYW9OOHZ4UV9VaU1SaHl3TGVPUUk4azB2cGZEdWdzRTkwcjdXdnJ5SktiU1BLeUp3N1hyMVYwX2ozTVhXVjZJdEk?oc=5",
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps - The Hacker News",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "review",
-      "score": 67,
-      "confidence": 81,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNl9OQWQ3TExYZ3dqUFMwb3BYSUhWZVR0Z3ZGNklCRmk1OVVrYUdsSnZMU2hlOVJSbDFiMmxjNGlEQW0zZU13S2t5QTZUUzJQUk1kLU1sX2xzT09lSjRVcl9tQVFnanBoaU4ya3Z4OHo2QnhoeWwyMzNJaFVzb0xNa0NUZnhnS2lXbXExMG52T1djcG95WWNnb0hBLUdJSWZ4S3R0blB1NTE1dlVWWmJOakRNM0tETDFsUWxIZEpYS2RxMjVIRjFYX29RV1RfZ2xMMmc?oc=5",
-      "title": "AI Accelerator for Startups: How Artificial Intelligence Is Changing the Way Founders Build and Scale Businesses - TechBullion",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "review",
-      "score": 67,
-      "confidence": 85,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeEdsTlZuNXE4OG42b2V6WjlZOTJnaThSbVpfVVBURFZIenpFREJ0d0FBLUpjVzFvNzdMbW45QXFBYTdPbjdBRDM2ZllWbm5QalA3enVETFhWcWJkTEJ3a2p3clNHaVhrUEVtOUZIaUduWnNFX0NzMXd2Qi1xT3o1dk9LNnVPWXRsalBjQm1yc2pyWHhkcmZDVFdJUUlqeGhSNURwUVM4UEU5OTV2bXlXSzY0QTBZeFBFamZIcWhnazJlSGg5QWd3Y0t2YlQ?oc=5",
-      "title": "How Artificial Intelligence Is Transforming Digital Creativity and Business Productivity - The Hype Magazine",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 64,
-      "confidence": 84,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "title": "Ledger tells Taproot users to move funds",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 62,
-      "confidence": 80,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSEJSTi10T05GaEpXMzVJcTNoRnpmYUh4ZUd4WV9YN01laWx0ZjdxSE5WcjJfYmNtcFcwanRkV09VMTNkd1dCVmxXbmdhbDFYWXB1N19OSzFwMFpSVWJnaU4wT1FNWU9DV0NpNTZrQXB1SDN3NDY5eElBMGVnMl9kbnBTQ0ZyOHMtbVd2WVJpVGVoV0xOMm5VeTVmc3BSbXpWRHVDWWpmbXFVMWZiS1dENE1qUVFQNjJFRnZHNzdJTk1KX181MHNLT0JobWcyVVgzQmhhS0VSSDhveHhWLUZOaFZtX1MxWXIwV25rY3o1dkF0S1hVRlp2ckpITWlqUE9XLTU1LQ?oc=5",
-      "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - The Motley Fool",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 62,
-      "confidence": 75,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzRmck4yR3hGTHlTaldpRVhxbVRyQmNPNVlPNGd1QXcwWFQyRGh3eUxDdmduMUpJbTlMQllZa3pnUlZUcmUxdXNJMUZpTUI2S0JvWUVIbGUyb2RESG5NUkdRdEprNkRvWXhMUVJudUhiR2VvN2RSNkYxVnBZei0yM3I2UWhkSWNtUkJ1UW5nYTkyT0NKSUg5bWliN2pFMnIzWmpkVWstSHA3djlIeDNjc0dTaTVEdw?oc=5",
-      "title": "Mosque shooting victim was working his first day as a volunteer security guard - The Washington Post",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 62,
-      "confidence": 89,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQWpPbXU1WVJDS25WVUM5b21lbEczQ2ZYc3lVRUFuM28tbXdqb01VN1ppMWFnOWQwck53RDNpajdkWHNzcF9kZjM1UG51ZGNIN2hUUUdZdGkzYXdtWnhhdUI2WDZMSnVYTG9fTzNaTy1YN1VpcEk5aTMwY1VYTnlTTHNiTXg5RVU5TU82UksxX1RRdmxlMUZhYkZuOFFUVndRWUHSAbYBQVVfeXFMUHBGZ2pac1A0UWV1a3I1NmhjcURfdlBJa0k5RzljcDF2Z0FGaTJlTUdaWFN4M2pIRVFKeE5RN0g4THluOWpqZERNTGQxZEJDYkoyWGNIRTl3WExxU3VaeUpVaVlXQU5ETTRqeGpHY2xLUGRKZEdFcHdQOU9wTzNzTF9NSkhtRVJwU2dXTHFoWDg4NXh6TEViOXJiTTVVdFN4cmNveGlxcWd2SGwzdmR0VlZJTmFvakE?oc=5",
-      "title": "Tempe mosque adds security as community grieves Milwaukee shooting - AZ Family",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 62,
-      "confidence": 84,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXBucHI2ajZLVnF1YlBtUDFydXBnLVJWTXg4QzhVOGd1NXlCd2JjS3FqNy04NjZXQ3J2VXRMMVEwMzMyNnhzRjVQWGtnRm1KaUN5REFfOVhLMUVmN2xiRG9JQ2g3TkJCRTVORUxrT2lndDc2eUFwOWNRSmYyemF4SzlMV3hiRTZYbEtfb0VVYU1nbEVkMXM0ZVh2T3RBUGV6M0JVQUlGN2JFRGkydVp0cEhQVGU3RWc?oc=5",
-      "title": "DOC searching for minimum-security inmate who walked away from Calumet House in Manchester, NH - WHDH",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 83,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjNMbzlweFo3c2V3SHVBbjR4ZmFuZXc1NGdzQVBtZEcxc1B0M242ZHpnOHFfM0NyMWtheTlIWUNXamd3M0hxcFpHWVkzSktJLVc1dVlwdGdJT3M1aHVMTGpJNlg2QlhFaTVfdkxMT09ReXJsbVBLN250dW9MUjBsb1FLeFZ3QnJ6cDNXZ1cydE8zeEpKLThvQ3Fad1pWZTlQazRmaFByYUg1dXJvWlZCZ2p4aEhGMFdhaWhvb05EZHVhNWdFM3RLSHZsczgteEhHS2pXXzBFT0lkQQ?oc=5",
-      "title": "As holiday shopping picks up, more businesses are turning to artificial intelligence to help prevent shoplifting. - Facebook",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 81,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcE5WMG9PdlZGUXl0b0RaeGkyaEZNUllIbEk0Qy1BWG1zNjNiSFZrYVRfc2I4clROSml5YVRoX1RvTU9Xcy12VWk4cUoyWkE0bllxSDliMWgxOVdNSUI5aFk1OFpxNVQ1MlhsTVFKZS1VcS1fYkl5UmRVeVBVZmszSUthN09reWg4UEhhOFB2SW0zZzBELTdKZUZZNjg4SDhNT2lJ?oc=5",
-      "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Tampa Bay Times",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 83,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnB4QzFtUGZGWEo3N2ZwdWFFWjBTVmVxSF9UcDdsWUtpQmZjWEhCYnYtM2t0bUtSMzdFUWx2TU1GX1VVQVdUT2Y1ZFNPU29raDVqYWV3NzFmVGs5UG9qU0JoWklza2IwcV96OElsZFBIVlVuWTA5dTNkNUhfRGx0YTdHOEEyOFhidFpENXBtaVBlQy1ubVdpVWE0cTNvbnI2QjlBb9IBqgFBVV95cUxQNWxTVXZ5ZTJRMTdjbUJCS0lCQTBKT2Rod2JrWUZKbEYtUl9JUlhVSGJkTndRX1RBN09CTTlSdE15eXVNZG80REhRLXFlc1JHV2I5ZUtzTTZJUGlENTZHcllkN2dsUUdmaUU5WndSTC1IQUVDM2g5TWd0SzFDeUkzbUZTcTRiZF9DVWNVYjgxNEViUTJULTlIbVcyQUM2ZTV2WHk4X0hGbFB5UQ?oc=5",
-      "title": "Milwaukee Muslim community honors 21-year-old volunteer security guard killed in attack at Islamic center - ABC News - Breaking News, Latest News and Videos",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 84,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzBlRnVoMHBfdjV1eWE0WEdYTFVneEtvaHl0Ny1uaThQLWNrM0hKWGR5TUF3bFZFYU5ZMWhtQkNHOHpZNndYZGNYWDJkU1lhWUhLc2x1b2NzeEdkWC0tdG9zZWdUbUxoYzhoSkcwM1BwTnE4ZWJESURRdlJfUVhLVFBpUVZRMVBrbVprSGdQSQ?oc=5",
-      "title": "5 Useful Samsung One UI Apps Built Into Galaxy Phones - shattered.io",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 84,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfbWYzTXNWNFhxZGlJNjdWNUJ1cjNuRXFvRDdtRzJyVjlRSDRSYm1HQmVoVWZfRXJSdXZiTWxCVjJBR3VpWFBDMUNpUDNWZG0tcF95MTlaNA?oc=5",
-      "title": "Thousands join Tel Aviv rallies for and against new Israeli government - Bangladesh Sangbad Sangstha (BSS)",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 61,
-      "confidence": 85,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVDbEFZS1J6SXB6eWg3UDBEb2RkY24wa3F6SFhja210VUhRWktFMWswUGpTc2pVMmlBdE1sTWFNdlBvQTM3b1pXRTExY0V6cnZZcVptQk5SN1hYc1BPRDlUM2RpWTZUeWQxcTl2VkQ2TFBObTJzbklGR05JMGZvUGhKYVJfMGhQWFg2N3dtczJGbmZFYmE3NXIxOUtnRHM?oc=5",
-      "title": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Yahoo Finance",
-      "category": "Crypto",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "review",
-      "score": 65,
-      "confidence": 90,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMEE4eE9hbWhNY2EweDIzVUtsYklHWXlKR2hBZ1Zrd2REMFZxa1Q3OUlObG1lbklNR0l3X1RSVThEZTFSLUlSMWJsZTVkOXNsQ01FTVdvZmVORVRmcjJNZVU4bWEteGN1dlV2My0yOVE1SldrVElXRF9fTWVVVHduUndQSWhORDBZUFR0Q3F2WWJ2aTNKdlhjZw?oc=5",
-      "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting - The New York Times",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 81,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMFBKQ3d5akFsb3pHVTZLcm1ZNmM4QzcyUVVZc29xYkU5T1NyNmV2aGljdDNMOFRkZHpxN2J6cndjNm9kTnNWUjZRYnFiWkxQam1QZjV0TFlfRU45eVVPSjZIMGFjQVNxT2hXVEs5TEtmeVY3aTM3Q3BDa2xaYnBtRmRBQzR3b0s3eHNWaHFWalRRTkNhZXVadURWd2s2TUwtcjFXc0FXVDFhaVNpWXBKNWo3TGRaQ3ljUXZzeVo3NHRTRmtILTNmUWRYSFVuV0RpUWd3OWRpVUlZWnp5WlRCZkRqSmxCSU9Sc05sUUFB0gHzAUFVX3lxTE9fQi1OWlRDckk1UUR4Q2M1d3VhbTJ1c0Y4cHA3LUpuUjB3eVhfMUN2cEwwbmhDZzBDNUFZLUIxeWg4b3lsQkpzWFcyUDFzSkU0Y0gwdENHcmVscks4Zk5BeDhxa0RubHdJc3lQazVfakNVY1B2LXhJcHlOelIteVBpWVFzemh6eU5yaWptaWpueVFzZFZvVWdkT0lXWDFyQjhFYmg3MlhEdDJGWXpGOUFudGhlYlJxSmVkak41eWlIYTZIcERtNG4wWjUxVWFaUmJodFRHazQ0bnd3UXhWcWU0ZVVPTzFqcmVPamFVM3prZGpaQQ?oc=5",
-      "title": "Security increased at local mosques after Aurora security guard David Alston killed in Milwaukee Islamic center attack - ABC7 Chicago",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 84,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZMjVJdHhUMElmemRPTl9HT2s5dTVBN0FaMEhERGpySTZlTXlQcXZOcllJT25GTnpUVGFidlRIZ0hMOVJTSUJWOE9yX2VkNVF6Y3huQWktcXRfRkY5Sm1rMXdsSGlsLTgySGw5ODUxa3V0NFRpMngyQkp0SUNrZw?oc=5",
-      "title": "CarPlay now has two different Claude apps - 9to5Mac",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 86,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmRoSlBVQWp6VXlwd1N0Uy1udUJteG9ZbXkyZjJzMV9BbGhMaWlOTlJCdDRMdDc5M2F1T2dVcVJHcDk2RkVOQ0dlVTZWTVpnQUVfZkh5cVpTa3Nwblp5SFRzSmNlUWE1YW9zc2J5b0RQUTlqYVhPeUhxZ2hBaEo5S1J3d3FEZHJENjdIVXI5R2w3M0F4Vl9kZTh3RmJLckJzdDM1LXlGUlRNZXRkb1lJNTlLX2FldFVDZ1JfcFNTdzg3dDA?oc=5",
-      "title": "California’s Catholics huddle in the shadow of Silicon Valley to ponder pope’s AI manifesto - Los Angeles Times",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 87,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPajFKeGJiVzdjc2RJQl9vdFRCTWFwTVRNWnplbWw1QWJMU28tVFNkTmNXeU50d2IxOGE5QjJUUlZ4dzBhdEpCVms5UzMzOHlTcURVdjJrTzJrZzNLYno3V05ORDRfM1lFSk51a0dtSDU5ZE83WUM3VE9Lend6akVBLU9hSQ?oc=5",
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’ - WIRED",
-      "category": "Digital Life",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 87,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 60,
-      "confidence": 87,
-      "evidenceLevel": "single-source-verified"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
-      "title": "Trump signs memorandum to bolster cybersecurity with artificial intelligence - SC Media",
-      "category": "AI",
-      "lastSeenAt": "2026-12-14T14:50:58.431Z",
-      "decision": "hold",
-      "score": 59,
-      "confidence": 80,
-      "evidenceLevel": "strong"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlFEeGZad0JTSzliMHJSdTllN3VaR08zVFFfRHMxTkpJOWR1TC1jT2dqQW1Hci1XTkRaQ3VvbzduMlJac0Q1VEkzbFN5NzAyVDdFWFU3bGRZVTZpUWkwWTdmSEJmYUpRYWhLWmRhei1tRUNCb0FSdkFqVV8wRndpRHp1bzFMSUpkU3loMGJUTjR5akwyenBQMkYxV3hzWW1tOU1PVHpR?oc=5",
-      "title": "NLR Battery Innovation Awarded NASA’s Invention of the Year - nlr.gov",
-      "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
-      "decision": "hold",
-      "score": 56,
-      "confidence": 56,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZV9XMGRJXy10SUhIbW1nY2ZEeFhKQUduc0JvOWc1M2kzRGgtSkVpTXQ2ZjZZenp6alliaHBFMllxZnd0b0M3MzM4NURTNUt6a0Zjc0dFZ0dfLTVDWHlyYVBJQTB1aG1XX2xVTDBObDdFaHQzZDdmbmRNMVptVmFlVU5idV83X2FaVUk0?oc=5",
-      "title": "Artificial Intelligence (AI) Across Public Health - Yale School of Public Health",
-      "category": "AI",
-      "lastSeenAt": "2026-12-16T08:48:13.252Z",
-      "decision": "review",
-      "score": 66,
-      "confidence": 80,
-      "evidenceLevel": "none"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "title": "Google&#8217;s new Gemini agent takes on Muse and Instinct",
-      "category": "AI",
-      "lastSeenAt": "2026-12-15T14:23:32.002Z",
-      "decision": "review",
-      "score": 69,
-      "confidence": 84,
-      "evidenceLevel": "single-source-verified"
-    },
     {
       "key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVlFZYWNDY3hnVk9EOU5CeC1XSHFGcmt6YWgwN2piUjJSTmNYVngtYkVSVXMyaUJIZE5NMVEwNGVUTjIyRUdzdEV5Tk5QcXNXZHJkWWlRbk96RTJ0YVN1YjRZTkdzallhN3hPVFN0QWFDbkdzQ3lESEZXLTJYZ1hlaDRMUmtkM3BjejhZbHFMYTZWcWdsRjl6MUxkVlBoeVczMGdWeXE1Mk1IcVpKdjZTTU91bWVha0xNaG4tdEItMXJqdzNic3dHTmMyVzA?oc=5",
       "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. - The Motley Fool",
@@ -12616,7 +12376,7 @@
       "key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2lnazdsTi1SQTEySUt1UXZPRVhQYllzaDdIUEFET2VHSzZ3WG1DREY0cEZpSENYbnJrdFhlVFc1QjhiNTBrSGdnZXZxVjZERERLN3NzM1ZKQkpadVgwTkZTbGtwQVNoMUFjcU1sOHBwRExOM3lhY1djN1hXaF9ZWkptTGxUblZfVzdBS3dOLVB2aGxVWkFVcGM0bGxWQk11NDZWZzA4WUNMOTZKM2xzMmJlWWJJY3BMMUVmSzFhRHR3allhelZfXzFsWVA1MEF4R2FxRQ?oc=5",
       "title": "Leaders at Davos 2026 on how we can deploy innovation and technology at scale and responsibly - World Economic Forum",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 51,
       "confidence": 54,
@@ -13136,7 +12896,7 @@
       "key": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FbS1YRWluaTQ3NDY0VlZCazcxZ2RVOWRYdUt3S1JkQndoQ1U3blFHQVotcW8wNWk5TEZlSDQ4V3lua2huckVPM0FINzd3M2UxMEVFQUI3ejc3ZEk4WkFfeA?oc=5",
       "title": "From Edison’s Invention Factory to the new architecture of innovation - Science | AAAS",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 57,
       "confidence": 58,
@@ -13156,7 +12916,7 @@
       "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOTBGUXpac3JGbGhmY1pTczMwRmdIQjRUYWJlZG9hTWlaQ2R3YldmN3dQZmZObnY3SXVoenoxZVNSa3ZQQ3JscEN2alJXUGxpRHA0RkNkNW1CNHVGckUyWkttdHZmVHdtWGVKZVp3ajdRUkdsNnFfc3BJeHF6OEtpeWVtMWFlYXJfVFA4aVB0UjV5UHVZN1pldzVWU05WbVR3QVNvaWpic0Q?oc=5",
       "title": "America's true innovation advantage: we don't just invent technologies — we reinvent how innovation works - Fortune",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 55,
       "confidence": 58,
@@ -13166,7 +12926,7 @@
       "key": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaWlLQndiYXEzcWRjNnFRaDl1QUlMOFh6MWp2R21WX1dkZkV5RzE5enNTRm9FSmpxVGhfdEtiMU9Xd05FWEFBbm9QLVZGbGRyYlBVWXdhMG05R0dvaGZyZUtQcFNKdmRUdEFQcWcyOGFkckozNURNa2lhU3E4VlltOHI1aExtOXhxb19GNlE5S0dfNi1rQ1QtVFhMSG1WWEtXWVB2cllYa3gzVlZPaVI4OWpuYnlYRzJaUUVFSzFIZlJMR1lnVWgxLW1TZWw3dzFzNVRZbi1NV0NQWVNDbHlvc0tScmhWVWZ0SlMwRHU1N0NQVGxyN1hHb1RSTTI5V2Jl?oc=5",
       "title": "From invention to impact: Hong Kong Science Fair gives young innovators a wider stage - South China Morning Post",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 56,
       "confidence": 59,
@@ -13226,7 +12986,7 @@
       "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRk1fRmpqUHphSV9Wd20xNzhWZFN6Y2ctRzhFd0kzbXdRRF9yanVndV9LbVNyME1QaHpyWDBFZDVIRXNrU05EZnFUV1N0MUpsTVg4NGwtaHVMbFlkX1VIODVwcG5ZWUlsZ1YtV3FPTU1mMjBzNmV1OHh4bzNBR1BnSzZQTlA5TEl4SENJUUN2V0lCN2YxSnk0WDd2Sm5xTVlIQmJaMk1qbXlaRW5YODBjaVlOel9Hc29DOUNSaF9rSdIBzAFBVV95cUxOYlotUWZiaTA1V29TSTJ3Z01KMnhhdmg1ZzNyendFUnNlZS1SWmNTaDBhUElvSnRjb1otWGhuR2N2c1BFV3p0TVoxdGg1cjRmRnJZM1JWLU1MUk5SeVlZWnhNRk1ETUczeFk0eWxDbkJTNUEwUWpFVDdKb3V3QXNqcUNnVjQyUEhjc3picE5Kc0dXblZVY251YnFLN2djWlBxalY0RVhTOC1ad095czkwaTJPUEIyeldhVzBlSGJ0UWx0cGR0ZzExVEZvRC0?oc=5",
       "title": "Narayana Murthy calls for more research, education investment - The New Indian Express",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 52,
       "confidence": 58,
@@ -13476,7 +13236,7 @@
       "key": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeUVfUEpNOHJvWFo1NUhJWjJTcnE0NXZ3VS13SFExeG1hWjY5a3d0WFZ0X1ZrTTM1TUVUUDVvNzMya1ZzZEtwWkhmejljWjgyekVMU2tMRjdWMjgwNDdNSDVlWmVjTHl0SUlTX2QyMDA5THJwekFEaktwNkl2djMzZThaMl81SmV4M01ERndRdkRzSHhqcHoxeUNzcmhSRzVwc2VhZXljMXVRSDZseExHbmo5MHU2QVZiOGpnbTM0UzM0TjVlLXhQQnRIVUdIMGJPazNCTlM5WXFzNUNDdVE?oc=5",
       "title": "News - Microsoft joins UAH Invention to Innovation Center as corporate partner, strengthening Huntsville’s federal tech ecosystem - The University of Alabama in Huntsville - The University of Alabama in Huntsville (UAH)",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 57,
       "confidence": 57,
@@ -13506,7 +13266,7 @@
       "key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUlF2YXVvNHVuOXJDZVZzZHY1YmR1VUhLcll4Ym1HeFMtTElYRnVSSVQybVM0RVFSOUZhRDBSV0ZPeTNNTHh1UDMzTkVybjFzR1FraUh3TXlSRkZRS3gtalZ6blpxTXNUaG1xWmNJbDFFTnM5czlYU2Q3dThDNmMzUVlxeDRJbkJyeWQ2c2ZuVVZiLWVHOGFqcWhvUzFpTnRKYWxEOVc5cGdwcVNWZVFqc1FFLXFZMnFpLXlveDE3N1F2clZIOVFhNmF5TQ?oc=5",
       "title": "Could This Dutch Invention Help Tackle Plastic Pollution in America’s Waterways? - Smithsonian Magazine",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 53,
       "confidence": 58,
@@ -13946,7 +13706,7 @@
       "key": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5",
       "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches - About Amazon",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 54,
       "confidence": 57,
@@ -14256,7 +14016,7 @@
       "key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnRxNks0ZWIwaHNkRFZzNWZyQlN4Qm1tTUFJdXdYMW5BMVZMZlJNcERBbjZKRl92dVFWekRVdE40akxpQ2pvcmJaQ0Y2RDY5OXFKVnlBZ2ZBZjJBZ2psMnFNbkk3OG5ucWJsSTB2eDJxT3VsVG1VYU1PSEpnTVFmNDJiNHJWM1pCaG5lWk5OeS16YnBrUkNoaEFVWDNHV3FIQTlnTlQzSklyUFJBb054ejc2WDVDaGJi?oc=5",
       "title": "The 25 most powerful ideas of the 21st century (so far), picked by the world’s top thinkers - BBC Science Focus Magazine",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 50,
       "confidence": 58,
@@ -15136,7 +14896,7 @@
       "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGNzcmIteUo2YXdxbHlGS1k0YTlQRThCNXFpQUFZYkowNUZsamdReWQ4WmYxSVU2RXd6UUhXLWNUZUxkdW1SUFdiUlhIUzVlMF9UMWx2ZUJuWl9hdk1uU2tYck1uaVp1WlFkRmNuOFpFQTRfalpnYWZxbjN0RW5WLTZXZ3lPN3VmTlRla1Q0d0pJVWVINVVkcWdzQ2xISWhMc2tHWGVNc2xZM0NCbzVZ?oc=5",
       "title": "Innovation beyond invention will bring novel medicines to Europe’s patients - pharmaphorum",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-22T14:33:53.209Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 58,
       "confidence": 58,
@@ -15146,7 +14906,7 @@
       "key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUV6N2IyLTUxbFRtbGpqTDIwWURHcm5vTnhVUDBFVFRWVXc1Q2VVRnBnZ2NBUFhfQzJrQjBPckYwVGUzY294LWRaMjdVbE0xLW1XTE04VzVSa0s2c3VDQ1lReWUtUHlFdGZtX1ZLY0ZkQVBUME9xcVVEeG16ckVtN05rdEt2WjRVb2tLTzBhY280aUtrYU9XajBxU3B0TjdJaWh6WVBuMWM1SjdJ?oc=5",
       "title": "Emtec's FPO wins the New Invention & Innovation Award at Paper & Tissue Show - PULPAPERnews.com",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 57,
       "confidence": 58,
@@ -15446,7 +15206,7 @@
       "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWdDRFd6NWVJVjAxc1lmdVprVEdBWjlsUThWSGZuTzFVOVdvckptMlBKdjRlRVlfUzlxLV92ZzgyeFo5NFNRczh5LUtBVmFBTE1TcHFnemR0dXNoYVMySWRlVTBPSnpQbEdsQWExcFR4UW1fODFvV1hiUi1Nc21HVTZXVUFzODMwaHZpbG1ERFJyUFZYYlA0YWxDNA?oc=5",
       "title": "The End of Invention? Research Examines Cost, Value of Innovation - Utah State University",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 60,
       "confidence": 58,
@@ -15886,7 +15646,7 @@
       "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMENfMjlBQ2RaRzZ2anFzZmtuZzdHLVViN2dlanlyMzFyYjYwNU9hU3BmdkxtZ09LYWlJd3g1eWZsNEtWQVg3V2w4VWVESVpCUFk2dlVPVFlFUG1xUjhyTGJScXZfY2hEYjZxbnFpVHdnLXcyeDMtQUNJSFRzLVMxZUdNMzdjUFZteGlWMzhxeVVDczJENEtGd1hZQXJwNWJP?oc=5",
       "title": "Challenges of protecting innovation in an artificial (intelligence) world - McAfee & Taft",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 53,
       "confidence": 57,
@@ -16096,7 +15856,7 @@
       "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVNzbDZ0MFJxOE5lM2RGaVI2YVNabjAtTHpXQjBqbllLQXFnUWt2NTNKVV8taDY0ajh0bVR5aG1Mb2lBSEFhRFhtNmh5MDEyX09RY01LakRwQXk2WnVtdEltZ1lMSTlTQlBSXzR2ZWt1MjRDQk9jVXFkM2dyNGNGWVFfa3lLRWIwazJIbFhKX2Vjd29qc1lsSA?oc=5",
       "title": "Innovation, Invention and Impact: NJIT Undergrads Present Summer Research - NJIT News",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 60,
       "confidence": 58,
@@ -16106,7 +15866,7 @@
       "key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2RFUmVmRTktYzJ2U1JfSDZkbUlrWGZINklMTFFreWRBeGRXcndDRjlIeUg1QmE0RTFlRWpEVnp4ZlgtN0gtLVNxUjU3aFc5Ung1d19XcHB6dUJ5SlRBcEt2UTgzWGo1bkpYRmFKV1VvTzlKS0ItQTVCMUhabkpYOXlQa2xydkEzWnBQS2ZpajA?oc=5",
       "title": "A History of Invention and Innovation - Boston University",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 60,
       "confidence": 60,
@@ -16126,7 +15886,7 @@
       "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0pETEppakZWRi1zTTZTa21Iei1NcFQwWVlyNVN2QjRPRFdPMGhCeW5vNnFhMkYwNjFBUUw3UFRUNmw4V3dBbWZPaHhHZk0tbFhGaG40YWdVZGExQmdzN0dJNkwzbTVhNkZTS0VwaVYxXzQ2bTlkcjNjUzVZOVpUUDF2d3prMHJ2?oc=5",
       "title": "Who Owns Creative and Software Work in Poland? A Copyright Guide for Businesses - JD Supra",
       "category": "How-To",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 57,
       "confidence": 67,
@@ -16146,11 +15906,11 @@
       "key": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "category": "AI",
-      "lastSeenAt": "2026-12-25T06:55:08.432Z",
-      "decision": "hold",
-      "score": 64,
-      "confidence": 80,
-      "evidenceLevel": "single-source-verified"
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 66,
+      "confidence": 87,
+      "evidenceLevel": "strong"
     },
     {
       "key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVHhkU0h5ekdfM241LVBrZ2lpd2xnY2RyUXlScWQ1a1Q3UHB4Zmd2NTdVNlBEQzNnOXAxYUtaNUEzN2w0d2ZYRkVxdl93Y0RULTc1T19FdkhpcDRrZWJqSjV2cXFldl94b0Q3Zkt5ei1jbjFoejU3YWZFb0RwcmlpUVAtYWhMaUNRMDd6emxXUXlSOXlueFdlV3VjS2s2NWo0bnBJclktOU9ORmsxUUtnOFlnR0JKVkVIZjZJMTduXy1fdjl3eGJNWWtEbw?oc=5",
@@ -16286,10 +16046,10 @@
       "key": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "category": "AI",
-      "lastSeenAt": "2026-12-24T19:13:41.992Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
-      "score": 64,
-      "confidence": 89,
+      "score": 62,
+      "confidence": 80,
       "evidenceLevel": "strong"
     },
     {
@@ -16506,7 +16266,7 @@
       "key": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
       "category": "AI",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 62,
       "confidence": 86,
@@ -16776,7 +16536,7 @@
       "key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONG4yd18weXgzb29JbzVWeTk1SzVjaEx6bkJaYUNadUFnUjBCS3pTODJkcWMteUxPaHpHOEZTXzlfMnBZVEdhaFA3dWxNRkFxanVpSkNDNm5xMGtnTEJWbHZpcWZUN0hkbmFFYzdmblZXclVNVnNTczI5WWJ0WUk1MXRlYzNNZVgzNkxMSmVRZElBQXBrN05QcnoxdFhHR3J2cEVQSjEtRVVxcVZsMzBiT3QtdWRlOWVPYW9ZUnBCbGtMa2JT?oc=5",
       "title": "Innovation that works on site: Why adoption matters as much as invention in mining - Mining Technology",
       "category": "Innovation",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 58,
       "confidence": 58,
@@ -16806,10 +16566,10 @@
       "key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
       "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq",
       "category": "AI",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "review",
-      "score": 69,
-      "confidence": 84,
+      "score": 66,
+      "confidence": 81,
       "evidenceLevel": "strong"
     },
     {
@@ -16876,10 +16636,10 @@
       "key": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5",
       "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026 - National Catholic Register",
       "category": "AI",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
-      "score": 64,
-      "confidence": 84,
+      "score": 60,
+      "confidence": 80,
       "evidenceLevel": "none"
     },
     {
@@ -16896,20 +16656,20 @@
       "key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5",
       "title": "Body, Soul, and … Artificial Intelligence? - The Banner",
       "category": "AI",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
-      "score": 63,
-      "confidence": 84,
+      "score": 60,
+      "confidence": 80,
       "evidenceLevel": "none"
     },
     {
       "key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
       "title": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
       "category": "Technology",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
-      "decision": "review",
-      "score": 67,
-      "confidence": 83,
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 64,
+      "confidence": 79,
       "evidenceLevel": "strong"
     },
     {
@@ -16996,7 +16756,7 @@
       "key": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5",
       "title": "Where Michigan ranks in business AI adoption - The Detroit News",
       "category": "AI",
-      "lastSeenAt": "2026-12-25T18:58:41.160Z",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
       "decision": "hold",
       "score": 61,
       "confidence": 83,
@@ -17010,6 +16770,246 @@
       "decision": "review",
       "score": 65,
       "confidence": 83,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQUM4WGNTX0syZ01wenpzWmZCRmVtckdYSV9ZTk1PVnNTZE5seUFKSHJTNEFPR09GY2dyU3hZUmxBdjVQZTd0ZjhRZ2JYbXB4c2FvQlQtdnEtQlYzY20tVVV1Z0NhOVROdlQySHNIbGlLZlNkOFFCODhGeVVmeFppUm5JcHl0T2dKZ3Zv?oc=5",
+      "title": "Opinion: Why Canada’s health Innovation bottleneck is adoption, not invention - University of Waterloo",
+      "category": "Innovation",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 60,
+      "confidence": 60,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHpRS3pXWWdBMmJYMW5sUm9GMVF1UmdFWnFRMG9KZ3UzWE4ybUV6ZGdWVVk1Ty03LTVUZ1FhUXF4WHhOTWpDTFNGdXozWDdCV0FVUTN6X1U1dzdKWTNyUTBkVWdjS1ladHJ6N1NBTGFxQXNwQk15bWxHbXdsNklXX3dNOW1mdmg4N0IzMURpMFc1QlJ5amFWVVA4UWpaRlJTYlM3dkxpbGZpMkNLTlJtQjkzZjdtV1hqRHhURzUxdHY2NnlyTGVvT0tCYXNPSlZlSnUwMnpweEFxODliekpFVXZpRjhHVTQ?oc=5",
+      "title": "Sixth Asia International Innovation and Invention Hong Kong Showcases Over 180 Innovations from the Asia-Pacific - wahanariau.com",
+      "category": "Innovation",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 58,
+      "confidence": 58,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTk1QUXMxREMyNnV4LVJ2eTJfMTlJMHVmRF84T0NmOWc4aWR0NFY3NzFZWXJDd05BQXRveGtZeE5fZWVITGVJWFZZMEZQblU5WWR0NmZ3U2VmY3R1alBnZHJhV3NtYnI5NWp4dGlnN1ZBYXN0NHVMLS1Vd0YyZ1VMYU1KcU5PNERGdUZoeENDYnRuTl9OVFY0MlY5S3hiTzFJYzJpdkc5SUc0QTVDczhZb183dVh2ZmJmbFBTSFVPek04UlNzcUJ3?oc=5",
+      "title": "Pentagon Exhibit Highlights Efforts to Speed Innovation, Invention - U.S. Department of War (.gov)",
+      "category": "Innovation",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 57,
+      "confidence": 57,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcE93czFsLXFKTENYcUM0QVNZQl9zYVQweDVmZ3RHWFR0UDU2OEx2NDRpU3JBOVZBOFRaSjlDQi1UOFJYVnNTNU9HYXBlWk1IbjNmOG1KLTVpRWs2UHNxMkZxUmhScUFoY0M1RVFOdHh3Xy1ObkItYUtNcEM0OER1SUZNeXRERXIyV25BemFxWDFMdlE?oc=5",
+      "title": "DJI teases new wearable Osmo device for January 7 launch - TechNode",
+      "category": "Product Launches",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 62,
+      "confidence": 82,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnlNTHZOcURhemZ4TkVsaTRlUzg4ZHZWV1F5NGctSlotRk5BcURQUmR2VjJ1dGwySDRWcmJoSDNqYW9PSThCSHJlRC0yV1VYWFRqaldfY3VxSXhHbG5lUW1YU25ldHhwMWNIdnBZQW00NVJKN0poOTJDbkY2Tzh1WWVIY0ZVQWNuc0Fkdk1xeWQ3VmFBSnQ3b3h5b1dEZjZNSHNobnVXYTEtMXZmLXBhNU43UE05Mk1MYUJWY3NGV2l5V3NEMGpCcG1NUFFHdw?oc=5",
+      "title": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds - ABC7 New York",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 69,
+      "confidence": 77,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 68,
+      "confidence": 84,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5",
+      "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 67,
+      "confidence": 85,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOUl4YmRfcVlQdlUxTW56c3VMNTBNWmFweFBPaDctXy1lOFgwbTFJLTdzTWo2Nm12NjlrUG01Q3BaUUx3ckdjNmQzUjlCcEZqOHZZY2pVREp5Mkh0MURzbHBqak9SSVdsRGZxYmFoQ0RuV0dMbUFvZlI4OGF4U2F0TjFrOExtRExka2NMQjF2TVBhRkszUnlYNk5kMjhHRXVIaWhoUXJpUnpuTDNEZEJIbFBQNUxmZ3d2OFZITWtpT0ZOWldPMy1JMlJ3NmN1X0hMeWFsbnd4bS0xUkhUaklFYTRMSGR5aGFXQ1FBMmZWM2g?oc=5",
+      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 67,
+      "confidence": 86,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWxteS1pUlNhd1pzVzAyZkUwc2FQNlRWV01Pa2hUVnh4cWhOS1ZGSkpwV25ua3Y3WE1KdWY5a3hBX2k3YlFIQlBoaFhzelRTQ3A0alNEZU9DMWpIcFBaU1hFWjMtM1JvS1BZcHB1MEw3RnltcmFKZmtBUS1LRVpnZTRUOXBKemdOc0J4Z1k2Yzg?oc=5",
+      "title": "Fake AI Website — When Humans Pretend to Be Artificial Intelligence Online - The Korea Daily",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 67,
+      "confidence": 85,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2p4UjhHZUNRU0dqaHRQb3ZqZHRQcVpkTnNjRnVmMkJ1RWRQaDV5ZGp1V19WakJXOGJCVV8wcE1DeGpuVGNQTWFkUC1acG9PY082Ykw4WjhjQ04xSXljay1MUlRoOFZSeENWQWxUMDVWenpRVVFOMDFkT2xEanI5SVpTY0ZCd19fSVZwWXpFNEItX2JrUGFSMlVrVVB6TGpvallfQkF4LW5PdkExTEUyV1B4aFFRODI3X2JMSjRKZzY5SV9uMHpFYzk1SDNoYXFublZyZzZ3VkpIcFk0cVJ2TG1zcWhUSWZMM19EbnhPQ1NqREZucExfdy1nWUtuazI0SEZSb1V2amJUcDZraF83VmxtOGF1UzA?oc=5",
+      "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 71,
+      "confidence": 85,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm4ySnpMeEZnVGtWRGJjeFhibXN0SjI0b183b0U5a0JhaDFzTk44c2RyRVRTWENQTndYWGlVMXoycWIwdEZUWENDR3REbVVmZF9lc2syd3RsWHBVREVIU0FPY2dwcXAwTUJDcGdMdVU3dk1ianZsRk5fS0xydmVwTzRkZUJWemhnaVNHUnNRbnVDbHl0Q29fd2pHQnJsbXA0UWc?oc=5",
+      "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 66,
+      "confidence": 84,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmNEeEtJY1hzaG9VX0drRFI3MGVtN2ZYS1RJNmFsN0hSM2R1SVdGRm9GRnlYZWF4R1BCQlhqR3ZYUHZjUl9KRVZOOWZZTW5KZTR3OHJGd3U0R0RaY3dEazgzUk1aeVo1S2lPem9qVVdxbEtUQnNMbXFQbExiNVlyREY3Q0RVaG9lUDhmR0o0SFhfMVJoRTlwYi1QQUxjbHpLNFNSY2lfNDJkUFowR09nZV9CZjYwU21KeUdDR0E1dlNPekZRc1RLNWlGbDhuMUlpUVZoWA?oc=5",
+      "title": "The New York Times. . Pope Leo XIV used his traditional Christmas Day address on Friday to sound the alarm over the risks of artificial intelligence and emphasize the “darkness and cold” endured by children in conflict zones. https://nytimes.visitlink.me/Lf_r5p - Facebook",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 66,
+      "confidence": 81,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXA1cnhyVXgxTGhIeGt3b3ZwcXYxYTRfY0hHMWNFd0x5R2F3T0NWSkVUWjExZ0wzQmZmRkxnRzJJVkpRS2lPRnV4Z3VXTFk3enIweU5CNDhpMEg5OXp1S1M0WG1XWFdpcDYzUHpTczlGYnZfSTFjeXB4Uktnb0dGa0pBT0tHQm85OWEyQTJaUU4yYlJyWXgxY0Zwdw?oc=5",
+      "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 70,
+      "confidence": 89,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
+      "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 65,
+      "confidence": 81,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWs4T1R0OElMNXBDVXhhRWlZand4b1hEVWFIWkxBSXBmbjNTZzR3V3h3SjJaRWh4aUdWWV8wT2R5anlkSExGTVFlOTdRbTVSRzh3R1g0aU1iU1NsU09iaFRtMW9GX0dqYUNjazJWVlhkNEdreXZLZzdKYUgxMkZWdGIxbUpuWXRLM3hFZm9KTml3WVBaMjVMVThyWllBV0V1RlVLYTRjNjVyWXlrOHpOUWhmMG1oa010NmUzaDJNUlZQU2lzb2JGMUY5NTNJLWJB?oc=5",
+      "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - The Motley Fool",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 65,
+      "confidence": 87,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China - Financial Times",
+      "category": "Technology",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 69,
+      "confidence": 83,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
+      "title": "OpenAI’s rogue model must do better, just like me | Brief letters - The Guardian",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 64,
+      "confidence": 89,
+      "evidenceLevel": "single-source-verified"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
+      "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 64,
+      "confidence": 84,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
+      "title": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 68,
+      "confidence": 83,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0dWTXpvZ3lyYWRkX3l1NzFFTjlud2lkVklWTGl3QzRNazN5N2tnSFhpdFJMRXlvZElxVFVQTDFVdi1Kdk8xYWZJSklMNVlRZ1hxeTduM3RqdHhjT2Z1dXY2SkFNeG1iWDVKZUhjUnV0N0JXUW5sc0ZNX29IaWJGcW92S1E5bW5ScHRRZm9DT09Gb2FxWWxqNkZXbEdWd0tKM2xwTGc4enV3cmtEQjhfVkMxVkFwMlN6RFhfVFVNdw?oc=5",
+      "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message - France 24",
+      "category": "Technology",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "review",
+      "score": 68,
+      "confidence": 90,
+      "evidenceLevel": "strong"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMHZYMW5HcnRaZ0hXUmlsSkVIOTFPZ2NkWlk3NVFGb3RMNWZyM0V0bmhMbTZxa3FDczYyeWFpT3ktMUZ3ZEJXLWZla2NhRFR5dkRZRkt3dmFVNEhPS0lubVlFNklnUzE0aHFta21ld0UzNEhZLVNNczNPUjhBUU5waGE4TzVONTVvWGZJRGxLNVJ1NHBfMUw0bk5Ma1NDU2lRQlQ0ckR2dkhfaVB1QzZGZzNWaWlKOFN1LThrRWxIbzI0X0ZtSlNRWXE4d2ViM2tvcXNVc3JPQXU?oc=5",
+      "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - Terre Haute Tribune-Star",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 63,
+      "confidence": 80,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BaFJsbTNKM0UwNHZnZFBUWmtHczE5N0NZdk5KTjJCMlpFQk5XdWV2MEZ1c1ZYcFhIS0ljVzJWTE5uZ2U3SFFRM0hGMkg4SV9Ia1ZYMVlETjJXVHFNeXZxTGQ3eEhBVkZtejFDX3ZYYWozR29hYXhQR0JjQQ?oc=5",
+      "title": "ICE Online Detainee Locator Ruling: Were Detainees \"Disappeared\" Under International Law? - Diplomacy and Law",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 62,
+      "confidence": 85,
+      "evidenceLevel": "none"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFRNGtvNGM1UGdPeUp4N09JZXlGY1htS3hlV1J0WVBkaFRsTmpnZE9uend2SXA4aXpiTjBXc1J2enRESjBmV003bi1PTG9YRkRDR19LQ042cjFsLVBGWjVXajh4RUJCV2RMMEF4MnpFei04elFCbERSX1ZGcnhmRE81Smh2QkdoZF9wMEFTNA?oc=5",
+      "title": "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo",
+      "category": "Crypto",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 64,
+      "confidence": 83,
+      "evidenceLevel": "single-source-verified"
+    },
+    {
+      "key": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eebb60726407792075a1d913ae552&url=https%3a%2f%2fpeople.com%2fpope-leo-xiv-issues-stark-warning-about-ai-in-christmas-day-message-12415460&c=14761146387384427386&mkt=en-us",
+      "title": "Pope Leo XIV Issues Stark Warning About AI in Christmas Day Message: ‘Let Us Wake Up’",
+      "category": "AI",
+      "lastSeenAt": "2026-12-26T06:35:08.873Z",
+      "decision": "hold",
+      "score": 59,
+      "confidence": 74,
       "evidenceLevel": "strong"
     }
   ],
@@ -17097,6 +17097,12 @@
       "title": "Anthropic’s CEO Calls for an AI Slow‑Down – What It Means for the Industry",
       "category": "AI",
       "publishedAt": "2026-09-12T20:32:22.309Z"
+    },
+    {
+      "file": "anthropic-s-internal-ai-agents-capable-of-rogue-behavior-study-finds.md",
+      "title": "Anthropic’s Internal AI Agents Capable of Rogue Behavior, Study Finds",
+      "category": "AI",
+      "publishedAt": "2026-12-25T22:21:28.317Z"
     },
     {
       "file": "apple-announces-limited-in-store-availability-for-new-foldable-iphone-duo.md",
@@ -17877,20 +17883,20 @@
     "Technology": 27,
     "Digital Life": 40,
     "Crypto": 23,
-    "AI": 42,
+    "AI": 43,
     "Product Launches": 7,
     "How-To": 3,
     "World": 1
   },
   "sources": {
     "evidenceCandidates": 232,
-    "passed": 61,
-    "blocked": 13,
-    "strong": 28,
-    "singleSource": 33
+    "passed": 65,
+    "blocked": 7,
+    "strong": 30,
+    "singleSource": 35
   },
   "decisionMemory": {
     "records": 200,
-    "updatedAt": "2026-12-25T12:53:44.736Z"
+    "updatedAt": "2026-12-25T22:21:26.671Z"
   }
 }
