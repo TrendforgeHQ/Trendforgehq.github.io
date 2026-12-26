@@ -5268,6 +5268,47 @@ export const articles: Article[] = [
     "imageGeneratedBy": "Cloudflare FLUX.1 Schnell"
   },
   {
+    "slug": "un-security-council-names-catherine-pollard-as-interim-secretary-general",
+    "title": "UN Security Council Names Catherine Pollard as Interim Secretary‑General",
+    "description": "The UN Security Council has adopted a resolution by acclamation to appoint Under‑Secretary‑General Catherine Pollard as caretaker head of the organization for two months, a first in 65 years.",
+    "category": "Digital Life",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T12:10:06.846Z",
+    "author": "Tejendra Pal Singh",
+    "readTime": "2 min read",
+    "content": [
+      "## Appointment by Acclamation\nThe Security Council adopted a draft resolution by acclamation, meaning the resolution was accepted without a formal vote.The Security Council recommended appointing Under‑Secretary‑General Catherine Pollard as interim acting head of the United Nations for two months, from January 1 to February 28 2027. She is not being considered for the permanent Secretary‑General role.",
+      "## Historical Context\nThe UN has used interim arrangements only twice before. After the death of Secretary‑General Dag Hammarskjöld in a plane crash on 18 September 1961, an acting head was elected to fill the vacancy. In 1950, the General Assembly extended Trygve Lie’s term without a new Council recommendation, a rare exception when a veto by the Soviet Union and opposition from the United States blocked a replacement.",
+      "## Straw Polls and Deadlock\nSince July, Security Council members have conducted 11 straw polls during this selection process. This tally is the highest number of straw polls held in a single selection process since the Council began using straw polls in 1981, reflecting the difficulty in reaching consensus.",
+      "## Uncertain Scope of the Caretaker Role\nWhile the resolution names Pollard as caretaker, it does not clarify the specific responsibilities she will hold. The use of the title “Caretaker” suggests a position for continuity without the full prerogatives normally associated with a Secretary‑General, yet the exact duties remain unspecified.",
+      "## What Happens Next\nThe Council is expected to formalise the decision under United Nations Resolution 2846 of 2026.",
+      "## Takeaway\nThe appointment marks a rare instance of the Security Council using an interim solution after a deadlock over the Secretary‑General post. It underscores the challenges of consensus in the UN’s leadership selection and the Council’s willingness to adopt unconventional measures when consensus cannot be reached."
+    ],
+    "sources": [
+      {
+        "title": "Secretary-General Selection Process: Consultations and Adoption of a Draft Resolution Recommending a Caretaker Secretary-General* - Security Council Report",
+        "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+      },
+      {
+        "title": "UN Security Council fails to elect Secretary-General. Interim acting head to be appointed for the first time - Наша Ніва",
+        "url": "https://nashaniva.com/en/412196"
+      },
+      {
+        "title": "Security Council names Catherine Pollard as UN's interim Secretary General",
+        "url": "https://www.business-standard.com/world-news/security-council-names-catherine-pollard-as-un-s-interim-secretary-general-126122200063_1.html"
+      },
+      {
+        "title": "UN Security Council Recommends Pollard as Caretaker Secretary-General - Real Broadcasting Network",
+        "url": "https://therealmediang.com/world/un-security-council-recommends-pollard-as-caretaker-secretary-general"
+      }
+    ],
+    "image": "/images/articles/un-security-council-names-catherine-pollard-as-interim-secretary-general.1024x576.png",
+    "imageAlt": "Editorial image for UN Security Council Names Catherine Pollard as Interim Secretary‑General",
+    "imageSource": "Cloudflare Workers AI — FLUX.1 Schnell",
+    "imageLicense": "Model-generated",
+    "imageGeneratedBy": "Cloudflare FLUX.1 Schnell"
+  },
+  {
     "slug": "us-congress-passes-broad-chip-export-controls-sending-bill-to-president",
     "title": "US Congress Passes Broad Chip Export Controls, Sending Bill to President",
     "description": "The House and Senate have approved a sweeping export‑control package aimed at limiting China’s access to advanced AI chips. The legislation, which includes the AI Overwatch Act, Chip Security Act and MATCH Act, now awaits the President’s signature and could trigger diplomatic and trade responses.",
