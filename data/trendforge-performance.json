@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:44:51.027Z",
+  "updatedAt": "2026-12-26T22:26:16.170Z",
   "mode": "shadow",
   "policy": {
     "observationalOnly": true,
@@ -16,16 +16,16 @@
     "topicCount": 500,
     "articleCount": 145,
     "latestEditorialScore": 77,
-    "latestClaimConfidence": 80,
-    "latestEvidencePassRate": 16,
+    "latestClaimConfidence": 77,
+    "latestEvidencePassRate": 20,
     "latestEvidenceBlockRate": 7,
     "singleSourceReadyRate": 34,
     "publishCandidateRate": 0
   },
   "changes": {
     "editorialScore": 0,
-    "claimConfidence": 8,
-    "evidencePassRate": -12
+    "claimConfidence": -3,
+    "evidencePassRate": 4
   },
   "providers": {
     "Cerebras": {
@@ -38,24 +38,24 @@
     },
     "Cohere": {
       "successRate": 18,
-      "successes": 3779,
-      "failures": 17205,
+      "successes": 3798,
+      "failures": 17208,
       "cooldownRuns": 0,
       "latestStatus": 0,
       "latestClass": "transient"
     },
     "Gemini": {
       "successRate": 23,
-      "successes": 3319,
-      "failures": 11162,
+      "successes": 3341,
+      "failures": 11169,
       "cooldownRuns": 0,
       "latestStatus": 200,
       "latestClass": "success"
     },
     "Groq": {
       "successRate": 74,
-      "successes": 48679,
-      "failures": 16754,
+      "successes": 48898,
+      "failures": 16762,
       "cooldownRuns": 0,
       "latestStatus": 200,
       "latestClass": "success"
@@ -71,7 +71,7 @@
     "OpenRouter": {
       "successRate": 2,
       "successes": 360,
-      "failures": 14513,
+      "failures": 14522,
       "cooldownRuns": 0,
       "latestStatus": 404,
       "latestClass": "request"
@@ -79,63 +79,64 @@
   },
   "categories": {
     "AI": {
-      "topicSamples": 122,
+      "topicSamples": 113,
       "averageScore": 64,
-      "averageConfidence": 85,
+      "averageConfidence": 84,
       "evidenceLevels": {
-        "strong": 46,
-        "single-source-verified": 22,
-        "none": 54
+        "strong": 43,
+        "single-source-verified": 19,
+        "none": 51
       },
       "decisions": {
-        "review": 52,
-        "hold": 70
+        "hold": 66,
+        "review": 47
       }
     },
     "Crypto": {
-      "topicSamples": 82,
+      "topicSamples": 88,
       "averageScore": 63,
       "averageConfidence": 85,
       "evidenceLevels": {
         "single-source-verified": 16,
-        "strong": 32,
-        "none": 34
+        "strong": 36,
+        "none": 36
       },
       "decisions": {
-        "review": 26,
-        "hold": 56
+        "review": 27,
+        "hold": 61
       }
     },
     "Digital Life": {
-      "topicSamples": 180,
+      "topicSamples": 174,
       "averageScore": 63,
       "averageConfidence": 85,
       "evidenceLevels": {
-        "single-source-verified": 34,
-        "strong": 70,
-        "none": 76
+        "strong": 68,
+        "single-source-verified": 32,
+        "none": 74
       },
       "decisions": {
-        "review": 37,
-        "hold": 143
+        "hold": 140,
+        "review": 34
       }
     },
     "How-To": {
-      "topicSamples": 11,
-      "averageScore": 53,
-      "averageConfidence": 63,
+      "topicSamples": 12,
+      "averageScore": 54,
+      "averageConfidence": 64,
       "evidenceLevels": {
-        "none": 10,
+        "none": 11,
         "single-source-verified": 1
       },
       "decisions": {
-        "hold": 11
+        "hold": 11,
+        "review": 1
       }
     },
     "Innovation": {
       "topicSamples": 37,
       "averageScore": 58,
-      "averageConfidence": 61,
+      "averageConfidence": 62,
       "evidenceLevels": {
         "none": 35,
         "single-source-verified": 2
@@ -148,38 +149,33 @@
     "Product Launches": {
       "topicSamples": 11,
       "averageScore": 57,
-      "averageConfidence": 76,
+      "averageConfidence": 74,
       "evidenceLevels": {
-        "strong": 3,
-        "none": 6,
+        "strong": 2,
+        "none": 7,
         "single-source-verified": 2
       },
       "decisions": {
-        "review": 2,
-        "hold": 9
+        "review": 1,
+        "hold": 10
       }
     },
     "Technology": {
-      "topicSamples": 57,
+      "topicSamples": 65,
       "averageScore": 66,
       "averageConfidence": 85,
       "evidenceLevels": {
-        "none": 15,
-        "strong": 32,
-        "single-source-verified": 10
+        "none": 20,
+        "strong": 34,
+        "single-source-verified": 11
       },
       "decisions": {
-        "review": 33,
-        "hold": 24
+        "review": 34,
+        "hold": 31
       }
     }
   },
   "bottlenecks": [
-    {
-      "id": "evidence-throughput",
-      "severity": "high",
-      "detail": "Validated evidence is reaching only a minority of research candidates."
-    },
     {
       "id": "publish-eligibility",
       "severity": "high",
@@ -212,19 +208,19 @@
       "id": "claim-trend",
       "type": "trend",
       "confidence": "medium",
-      "detail": "Average claim confidence changed by +8 points versus the previous run."
+      "detail": "Average claim confidence changed by -3 points versus the previous run."
     },
     {
       "id": "evidence-trend",
       "type": "trend",
       "confidence": "medium",
-      "detail": "Evidence pass rate changed by -12 percentage points versus the previous run."
+      "detail": "Evidence pass rate changed by +4 percentage points versus the previous run."
     },
     {
       "id": "current-bottlenecks",
       "type": "bottleneck",
       "confidence": "medium",
-      "detail": "5 operational bottleneck(s) observed; this is diagnostic only and does not change gates."
+      "detail": "4 operational bottleneck(s) observed; this is diagnostic only and does not change gates."
     }
   ],
   "experimentSummary": {
