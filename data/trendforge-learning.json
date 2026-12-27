@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T06:29:36.886Z",
+  "updatedAt": "2026-12-27T13:56:59.266Z",
   "mode": "shadow",
   "policy": {
     "advisoryOnly": true,
@@ -21,7 +21,7 @@
     "reviewRate": 8,
     "holdRate": 92,
     "rejectRate": 0,
-    "strongEvidenceRate": 14,
+    "strongEvidenceRate": 13,
     "singleSourceReadyRate": 32
   },
   "evidence": {
@@ -29,12 +29,12 @@
     "passRate": 31,
     "blockRate": 9,
     "strongRate": 11,
-    "singleSourceRate": 21
+    "singleSourceRate": 20
   },
   "claims": {
     "samples": 120,
-    "passRate": 62,
-    "averageConfidence": 71,
+    "passRate": 61,
+    "averageConfidence": 70,
     "averageUnsupported": 0,
     "averageClaimsPerArticle": 15
   },
@@ -50,8 +50,8 @@
     },
     "Cohere": {
       "samples": 120,
-      "successes": 3817,
-      "failures": 17211,
+      "successes": 3836,
+      "failures": 17214,
       "successRate": 18,
       "cooldownRuns": 0,
       "latestStatus": 0,
@@ -59,8 +59,8 @@
     },
     "Gemini": {
       "samples": 120,
-      "successes": 3363,
-      "failures": 11177,
+      "successes": 3385,
+      "failures": 11185,
       "successRate": 23,
       "cooldownRuns": 0,
       "latestStatus": 503,
@@ -68,8 +68,8 @@
     },
     "Groq": {
       "samples": 120,
-      "successes": 49115,
-      "failures": 16770,
+      "successes": 49329,
+      "failures": 16778,
       "successRate": 75,
       "cooldownRuns": 0,
       "latestStatus": 200,
@@ -87,7 +87,7 @@
     "OpenRouter": {
       "samples": 120,
       "successes": 360,
-      "failures": 14533,
+      "failures": 14544,
       "successRate": 2,
       "cooldownRuns": 0,
       "latestStatus": 404,
@@ -195,13 +195,13 @@
   "trends": {
     "latestVsPrevious": {
       "evidencePassRate": 0,
-      "evidenceBlockRate": -1,
-      "claimConfidence": -77,
-      "claimUnsupported": -1,
+      "evidenceBlockRate": 0,
+      "claimConfidence": 0,
+      "claimUnsupported": 0,
       "editorialAverage": 0
     },
-    "latestRunAt": "2026-12-27T06:28:09.652Z",
-    "previousRunAt": "2026-12-26T22:23:11.706Z"
+    "latestRunAt": "2026-12-27T13:55:31.888Z",
+    "previousRunAt": "2026-12-27T06:28:09.652Z"
   },
   "signals": [
     {
@@ -212,8 +212,8 @@
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "singleSource": 5617,
-        "strong": 2870
+        "singleSource": 5579,
+        "strong": 2863
       }
     },
     {
@@ -252,28 +252,28 @@
     {
       "id": "claim-confidence-change",
       "type": "trend",
-      "observation": true,
-      "detail": "Average claim confidence changed by -77 points versus the previous run.",
+      "observation": false,
+      "detail": "Average claim confidence changed by +0 points versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": -77
+        "delta": 0
       }
     },
     {
       "id": "claim-unsupported-change",
       "type": "trend",
-      "observation": true,
-      "detail": "Unsupported-claim count changed by -1 versus the previous run.",
+      "observation": false,
+      "detail": "Unsupported-claim count changed by +0 versus the previous run.",
       "confidence": "medium",
       "sampleRuns": 120,
       "evidence": {
-        "delta": -1
+        "delta": 0
       }
     }
   ],
   "history": {
-    "previousUpdatedAt": "2026-12-26T22:24:48.119Z",
+    "previousUpdatedAt": "2026-12-27T06:29:36.886Z",
     "previousVersion": 2
   }
 }
