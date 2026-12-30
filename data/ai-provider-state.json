@@ -2,74 +2,14 @@
   "version": 10,
   "providers": {
     "Groq": {
-      "failures": 143,
+      "failures": 144,
       "quotaBlockedUntil": 0,
       "lastStatus": 200,
       "lastError": null,
       "lastClass": "success",
-      "successes": 522,
-      "lastSuccessAt": "2026-12-30T04:12:59.826Z",
+      "successes": 524,
+      "lastSuccessAt": "2026-12-30T13:31:24.665Z",
       "history": [
-        {
-          "at": 1798203563990,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 811,
-          "usage": {
-            "queue_time": 0.0661045,
-            "prompt_tokens": 2754,
-            "prompt_time": 0.019634217,
-            "completion_tokens": 554,
-            "completion_time": 0.604124634,
-            "total_tokens": 3308,
-            "total_time": 0.623758851,
-            "prompt_tokens_details": {
-              "cached_tokens": 2560
-            },
-            "completion_tokens_details": {
-              "reasoning_tokens": 372
-            }
-          }
-        },
-        {
-          "at": 1798237288268,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 1133,
-          "usage": {
-            "queue_time": 0.167972408,
-            "prompt_tokens": 4942,
-            "prompt_time": 0.262700157,
-            "completion_tokens": 559,
-            "completion_time": 0.576719234,
-            "total_tokens": 5501,
-            "total_time": 0.839419391,
-            "completion_tokens_details": {
-              "reasoning_tokens": 81
-            }
-          }
-        },
-        {
-          "at": 1798287006805,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 1170,
-          "usage": {
-            "queue_time": 0.170169489,
-            "prompt_tokens": 5240,
-            "prompt_time": 0.280989368,
-            "completion_tokens": 596,
-            "completion_time": 0.601115959,
-            "total_tokens": 5836,
-            "total_time": 0.882105327,
-            "completion_tokens_details": {
-              "reasoning_tokens": 25
-            }
-          }
-        },
         {
           "at": 1798287008889,
           "ok": true,
@@ -398,67 +338,79 @@
               "reasoning_tokens": 112
             }
           }
+        },
+        {
+          "at": 1798637388010,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 2055,
+          "usage": {
+            "queue_time": 0.076955679,
+            "prompt_tokens": 4287,
+            "prompt_time": 0.216079481,
+            "completion_tokens": 1600,
+            "completion_time": 1.6200961010000001,
+            "total_tokens": 5887,
+            "total_time": 1.836175582,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1408
+            }
+          }
+        },
+        {
+          "at": 1798637424773,
+          "ok": false,
+          "class": "request",
+          "status": 400
+        },
+        {
+          "at": 1798637484665,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 1107,
+          "usage": {
+            "queue_time": 0.169439648,
+            "prompt_tokens": 4287,
+            "prompt_time": 0.022178072,
+            "completion_tokens": 773,
+            "completion_time": 0.805069491,
+            "total_tokens": 5060,
+            "total_time": 0.827247563,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 551
+            }
+          }
         }
       ],
-      "lastLatencyMs": 517,
+      "lastLatencyMs": 1107,
       "lastUsage": {
-        "queue_time": 0.07680771,
-        "prompt_tokens": 1612,
-        "prompt_time": 0.086788713,
-        "completion_tokens": 193,
-        "completion_time": 0.195608842,
-        "total_tokens": 1805,
-        "total_time": 0.282397555,
+        "queue_time": 0.169439648,
+        "prompt_tokens": 4287,
+        "prompt_time": 0.022178072,
+        "completion_tokens": 773,
+        "completion_time": 0.805069491,
+        "total_tokens": 5060,
+        "total_time": 0.827247563,
+        "prompt_tokens_details": {
+          "cached_tokens": 4096
+        },
         "completion_tokens_details": {
-          "reasoning_tokens": 112
+          "reasoning_tokens": 551
         }
       }
     },
     "Gemini": {
-      "failures": 97,
+      "failures": 98,
       "quotaBlockedUntil": 0,
       "lastStatus": 200,
-      "lastError": null,
-      "lastClass": "success",
+      "lastError": "Invalid repair structured output",
+      "lastClass": "error",
       "history": [
-        {
-          "at": 1794319377370,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 6291,
-          "usage": {
-            "promptTokenCount": 5946,
-            "candidatesTokenCount": 665,
-            "totalTokenCount": 6611,
-            "promptTokensDetails": [
-              {
-                "modality": "TEXT",
-                "tokenCount": 5946
-              }
-            ],
-            "serviceTier": "standard"
-          }
-        },
-        {
-          "at": 1794441463743,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 9152,
-          "usage": {
-            "promptTokenCount": 5932,
-            "candidatesTokenCount": 693,
-            "totalTokenCount": 6625,
-            "promptTokensDetails": [
-              {
-                "modality": "TEXT",
-                "tokenCount": 5932
-              }
-            ],
-            "serviceTier": "standard"
-          }
-        },
         {
           "at": 1794961121944,
           "ok": false,
@@ -735,23 +687,48 @@
             ],
             "serviceTier": "standard"
           }
+        },
+        {
+          "at": 1798637384639,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 23260,
+          "usage": {
+            "promptTokenCount": 6225,
+            "candidatesTokenCount": 1140,
+            "totalTokenCount": 7365,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 6225
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        {
+          "at": 1798637432378,
+          "ok": false,
+          "class": "error",
+          "status": 200
         }
       ],
-      "lastLatencyMs": 57305,
+      "lastLatencyMs": 23260,
       "lastUsage": {
-        "promptTokenCount": 5701,
-        "candidatesTokenCount": 789,
-        "totalTokenCount": 6490,
+        "promptTokenCount": 6225,
+        "candidatesTokenCount": 1140,
+        "totalTokenCount": 7365,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 5701
+            "tokenCount": 6225
           }
         ],
         "serviceTier": "standard"
       },
-      "successes": 39,
-      "lastSuccessAt": "2026-12-30T04:12:58.477Z"
+      "successes": 40,
+      "lastSuccessAt": "2026-12-30T13:29:44.639Z"
     },
     "OpenAI": {
       "failures": 3,
@@ -948,31 +925,13 @@
     },
     "Cohere": {
       "failures": 146,
-      "quotaBlockedUntil": 1798320089497,
-      "lastStatus": 0,
-      "lastError": "The operation was aborted due to timeout",
-      "lastClass": "transient",
-      "successes": 40,
-      "lastSuccessAt": "2026-12-22T13:16:13.790Z",
+      "quotaBlockedUntil": 0,
+      "lastStatus": 200,
+      "lastError": null,
+      "lastClass": "success",
+      "successes": 41,
+      "lastSuccessAt": "2026-12-30T13:31:23.451Z",
       "history": [
-        {
-          "at": 1793799164775,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 2985,
-          "usage": {
-            "billed_units": {
-              "input_tokens": 1367,
-              "output_tokens": 49
-            },
-            "tokens": {
-              "input_tokens": 1537,
-              "output_tokens": 50
-            },
-            "cached_tokens": 144
-          }
-        },
         {
           "at": 1793852142970,
           "ok": true,
@@ -1278,22 +1237,40 @@
           "ok": false,
           "class": "transient",
           "status": 0
+        },
+        {
+          "at": 1798637483451,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 51073,
+          "usage": {
+            "billed_units": {
+              "input_tokens": 4589,
+              "output_tokens": 662
+            },
+            "tokens": {
+              "input_tokens": 4759,
+              "output_tokens": 663
+            },
+            "cached_tokens": 144
+          }
         }
       ],
-      "lastLatencyMs": 28816,
+      "lastLatencyMs": 51073,
       "lastUsage": {
         "billed_units": {
-          "input_tokens": 4955,
-          "output_tokens": 536
+          "input_tokens": 4589,
+          "output_tokens": 662
         },
         "tokens": {
-          "input_tokens": 5125,
-          "output_tokens": 537
+          "input_tokens": 4759,
+          "output_tokens": 663
         },
         "cached_tokens": 144
       }
     }
   },
   "rotationCursor": 0,
-  "updatedAt": "2026-12-30T04:12:59.826Z"
+  "updatedAt": "2026-12-30T13:31:24.665Z"
 }
