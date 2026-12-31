@@ -7,28 +7,9 @@
       "lastStatus": 200,
       "lastError": null,
       "lastClass": "success",
-      "successes": 526,
-      "lastSuccessAt": "2026-12-31T04:21:52.481Z",
+      "successes": 527,
+      "lastSuccessAt": "2026-12-31T13:44:53.374Z",
       "history": [
-        {
-          "at": 1798320108856,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 381,
-          "usage": {
-            "queue_time": 0.065898838,
-            "prompt_tokens": 1366,
-            "prompt_time": 0.084942123,
-            "completion_tokens": 165,
-            "completion_time": 0.17160585,
-            "total_tokens": 1531,
-            "total_time": 0.256547973,
-            "completion_tokens_details": {
-              "reasoning_tokens": 91
-            }
-          }
-        },
         {
           "at": 1798342090157,
           "ok": true,
@@ -372,48 +353,48 @@
               "reasoning_tokens": 23
             }
           }
+        },
+        {
+          "at": 1798724693374,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 727,
+          "usage": {
+            "queue_time": 0.16681199,
+            "prompt_tokens": 1649,
+            "prompt_time": 0.100685547,
+            "completion_tokens": 351,
+            "completion_time": 0.369370802,
+            "total_tokens": 2000,
+            "total_time": 0.470056349,
+            "completion_tokens_details": {
+              "reasoning_tokens": 245
+            }
+          }
         }
       ],
-      "lastLatencyMs": 1285,
+      "lastLatencyMs": 727,
       "lastUsage": {
-        "queue_time": 0.17559719,
-        "prompt_tokens": 5771,
-        "prompt_time": 0.314408873,
-        "completion_tokens": 655,
-        "completion_time": 0.675298453,
-        "total_tokens": 6426,
-        "total_time": 0.989707326,
+        "queue_time": 0.16681199,
+        "prompt_tokens": 1649,
+        "prompt_time": 0.100685547,
+        "completion_tokens": 351,
+        "completion_time": 0.369370802,
+        "total_tokens": 2000,
+        "total_time": 0.470056349,
         "completion_tokens_details": {
-          "reasoning_tokens": 23
+          "reasoning_tokens": 245
         }
       }
     },
     "Gemini": {
       "failures": 99,
-      "quotaBlockedUntil": 1798690997713,
-      "lastStatus": 503,
-      "lastError": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "lastClass": "server",
+      "quotaBlockedUntil": 0,
+      "lastStatus": 200,
+      "lastError": null,
+      "lastClass": "success",
       "history": [
-        {
-          "at": 1795269461858,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 8246,
-          "usage": {
-            "promptTokenCount": 5607,
-            "candidatesTokenCount": 648,
-            "totalTokenCount": 6255,
-            "promptTokensDetails": [
-              {
-                "modality": "TEXT",
-                "tokenCount": 5607
-              }
-            ],
-            "serviceTier": "standard"
-          }
-        },
         {
           "at": 1796015334697,
           "ok": true,
@@ -696,23 +677,42 @@
           "ok": false,
           "class": "server",
           "status": 503
+        },
+        {
+          "at": 1798724692039,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 11230,
+          "usage": {
+            "promptTokenCount": 5517,
+            "candidatesTokenCount": 630,
+            "totalTokenCount": 6147,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 5517
+              }
+            ],
+            "serviceTier": "standard"
+          }
         }
       ],
-      "lastLatencyMs": 9927,
+      "lastLatencyMs": 11230,
       "lastUsage": {
-        "promptTokenCount": 5347,
-        "candidatesTokenCount": 502,
-        "totalTokenCount": 5849,
+        "promptTokenCount": 5517,
+        "candidatesTokenCount": 630,
+        "totalTokenCount": 6147,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 5347
+            "tokenCount": 5517
           }
         ],
         "serviceTier": "standard"
       },
-      "successes": 41,
-      "lastSuccessAt": "2026-12-31T00:17:32.294Z"
+      "successes": 42,
+      "lastSuccessAt": "2026-12-31T13:44:52.039Z"
     },
     "OpenAI": {
       "failures": 3,
@@ -1256,5 +1256,5 @@
     }
   },
   "rotationCursor": 0,
-  "updatedAt": "2026-12-31T04:21:52.481Z"
+  "updatedAt": "2026-12-31T13:44:53.374Z"
 }
