@@ -7,28 +7,9 @@
       "lastStatus": 200,
       "lastError": null,
       "lastClass": "success",
-      "successes": 525,
-      "lastSuccessAt": "2026-12-31T00:17:34.356Z",
+      "successes": 526,
+      "lastSuccessAt": "2026-12-31T04:21:52.481Z",
       "history": [
-        {
-          "at": 1798320093465,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 726,
-          "usage": {
-            "queue_time": 0.199000146,
-            "prompt_tokens": 1327,
-            "prompt_time": 0.080237372,
-            "completion_tokens": 171,
-            "completion_time": 0.177267484,
-            "total_tokens": 1498,
-            "total_time": 0.257504856,
-            "completion_tokens_details": {
-              "reasoning_tokens": 97
-            }
-          }
-        },
         {
           "at": 1798320108856,
           "ok": true,
@@ -372,48 +353,48 @@
               "reasoning_tokens": 148
             }
           }
+        },
+        {
+          "at": 1798690912481,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 1285,
+          "usage": {
+            "queue_time": 0.17559719,
+            "prompt_tokens": 5771,
+            "prompt_time": 0.314408873,
+            "completion_tokens": 655,
+            "completion_time": 0.675298453,
+            "total_tokens": 6426,
+            "total_time": 0.989707326,
+            "completion_tokens_details": {
+              "reasoning_tokens": 23
+            }
+          }
         }
       ],
-      "lastLatencyMs": 615,
+      "lastLatencyMs": 1285,
       "lastUsage": {
-        "queue_time": 0.212720544,
-        "prompt_tokens": 1465,
-        "prompt_time": 0.081109234,
-        "completion_tokens": 211,
-        "completion_time": 0.224611141,
-        "total_tokens": 1676,
-        "total_time": 0.305720375,
+        "queue_time": 0.17559719,
+        "prompt_tokens": 5771,
+        "prompt_time": 0.314408873,
+        "completion_tokens": 655,
+        "completion_time": 0.675298453,
+        "total_tokens": 6426,
+        "total_time": 0.989707326,
         "completion_tokens_details": {
-          "reasoning_tokens": 148
+          "reasoning_tokens": 23
         }
       }
     },
     "Gemini": {
-      "failures": 98,
-      "quotaBlockedUntil": 0,
-      "lastStatus": 200,
-      "lastError": null,
-      "lastClass": "success",
+      "failures": 99,
+      "quotaBlockedUntil": 1798690997713,
+      "lastStatus": 503,
+      "lastError": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "lastClass": "server",
       "history": [
-        {
-          "at": 1795236575226,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 7964,
-          "usage": {
-            "promptTokenCount": 5199,
-            "candidatesTokenCount": 571,
-            "totalTokenCount": 5770,
-            "promptTokensDetails": [
-              {
-                "modality": "TEXT",
-                "tokenCount": 5199
-              }
-            ],
-            "serviceTier": "standard"
-          }
-        },
         {
           "at": 1795269461858,
           "ok": true,
@@ -709,6 +690,12 @@
             ],
             "serviceTier": "standard"
           }
+        },
+        {
+          "at": 1798690877713,
+          "ok": false,
+          "class": "server",
+          "status": 503
         }
       ],
       "lastLatencyMs": 9927,
@@ -742,7 +729,7 @@
       "lastClass": "error"
     },
     "OpenRouter": {
-      "failures": 129,
+      "failures": 131,
       "quotaBlockedUntil": 0,
       "lastStatus": 404,
       "lastError": "404: {\"error\":{\"message\":\"liquid/lfm-2.5-2.6b:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_3JMLXasaSz6nyI4cn1uM6VTlW3j\"}",
@@ -750,18 +737,6 @@
       "successes": 3,
       "lastSuccessAt": "2026-10-26T18:01:53.331Z",
       "history": [
-        {
-          "at": 1791583417235,
-          "ok": false,
-          "class": "rate_limit",
-          "status": 429
-        },
-        {
-          "at": 1791632238807,
-          "ok": false,
-          "class": "rate_limit",
-          "status": 429
-        },
         {
           "at": 1791632247022,
           "ok": false,
@@ -890,6 +865,18 @@
         },
         {
           "at": 1798342088655,
+          "ok": false,
+          "class": "request",
+          "status": 404
+        },
+        {
+          "at": 1798690910389,
+          "ok": false,
+          "class": "request",
+          "status": 404
+        },
+        {
+          "at": 1798690910820,
           "ok": false,
           "class": "request",
           "status": 404
@@ -1269,5 +1256,5 @@
     }
   },
   "rotationCursor": 0,
-  "updatedAt": "2026-12-31T00:17:34.356Z"
+  "updatedAt": "2026-12-31T04:21:52.481Z"
 }
