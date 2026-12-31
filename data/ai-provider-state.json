@@ -2,52 +2,14 @@
   "version": 10,
   "providers": {
     "Groq": {
-      "failures": 144,
+      "failures": 145,
       "quotaBlockedUntil": 0,
       "lastStatus": 200,
       "lastError": null,
       "lastClass": "success",
-      "successes": 524,
-      "lastSuccessAt": "2026-12-30T13:31:24.665Z",
+      "successes": 525,
+      "lastSuccessAt": "2026-12-31T00:17:34.356Z",
       "history": [
-        {
-          "at": 1798287008889,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 1138,
-          "usage": {
-            "queue_time": 0.079264521,
-            "prompt_tokens": 2047,
-            "prompt_time": 0.125715775,
-            "completion_tokens": 803,
-            "completion_time": 0.831543584,
-            "total_tokens": 2850,
-            "total_time": 0.957259359,
-            "completion_tokens_details": {
-              "reasoning_tokens": 600
-            }
-          }
-        },
-        {
-          "at": 1798320092456,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 575,
-          "usage": {
-            "queue_time": 0.066122054,
-            "prompt_tokens": 1678,
-            "prompt_time": 0.089488562,
-            "completion_tokens": 318,
-            "completion_time": 0.325984184,
-            "total_tokens": 1996,
-            "total_time": 0.415472746,
-            "completion_tokens_details": {
-              "reasoning_tokens": 189
-            }
-          }
-        },
         {
           "at": 1798320093465,
           "ok": true,
@@ -385,22 +347,44 @@
               "reasoning_tokens": 551
             }
           }
+        },
+        {
+          "at": 1798676203485,
+          "ok": false,
+          "class": "request",
+          "status": 400
+        },
+        {
+          "at": 1798676254356,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 615,
+          "usage": {
+            "queue_time": 0.212720544,
+            "prompt_tokens": 1465,
+            "prompt_time": 0.081109234,
+            "completion_tokens": 211,
+            "completion_time": 0.224611141,
+            "total_tokens": 1676,
+            "total_time": 0.305720375,
+            "completion_tokens_details": {
+              "reasoning_tokens": 148
+            }
+          }
         }
       ],
-      "lastLatencyMs": 1107,
+      "lastLatencyMs": 615,
       "lastUsage": {
-        "queue_time": 0.169439648,
-        "prompt_tokens": 4287,
-        "prompt_time": 0.022178072,
-        "completion_tokens": 773,
-        "completion_time": 0.805069491,
-        "total_tokens": 5060,
-        "total_time": 0.827247563,
-        "prompt_tokens_details": {
-          "cached_tokens": 4096
-        },
+        "queue_time": 0.212720544,
+        "prompt_tokens": 1465,
+        "prompt_time": 0.081109234,
+        "completion_tokens": 211,
+        "completion_time": 0.224611141,
+        "total_tokens": 1676,
+        "total_time": 0.305720375,
         "completion_tokens_details": {
-          "reasoning_tokens": 551
+          "reasoning_tokens": 148
         }
       }
     },
@@ -408,15 +392,9 @@
       "failures": 98,
       "quotaBlockedUntil": 0,
       "lastStatus": 200,
-      "lastError": "Invalid repair structured output",
-      "lastClass": "error",
+      "lastError": null,
+      "lastClass": "success",
       "history": [
-        {
-          "at": 1794961121944,
-          "ok": false,
-          "class": "server",
-          "status": 503
-        },
         {
           "at": 1795236575226,
           "ok": true,
@@ -712,23 +690,42 @@
           "ok": false,
           "class": "error",
           "status": 200
+        },
+        {
+          "at": 1798676252294,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 9927,
+          "usage": {
+            "promptTokenCount": 5347,
+            "candidatesTokenCount": 502,
+            "totalTokenCount": 5849,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 5347
+              }
+            ],
+            "serviceTier": "standard"
+          }
         }
       ],
-      "lastLatencyMs": 23260,
+      "lastLatencyMs": 9927,
       "lastUsage": {
-        "promptTokenCount": 6225,
-        "candidatesTokenCount": 1140,
-        "totalTokenCount": 7365,
+        "promptTokenCount": 5347,
+        "candidatesTokenCount": 502,
+        "totalTokenCount": 5849,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 6225
+            "tokenCount": 5347
           }
         ],
         "serviceTier": "standard"
       },
-      "successes": 40,
-      "lastSuccessAt": "2026-12-30T13:29:44.639Z"
+      "successes": 41,
+      "lastSuccessAt": "2026-12-31T00:17:32.294Z"
     },
     "OpenAI": {
       "failures": 3,
@@ -1272,5 +1269,5 @@
     }
   },
   "rotationCursor": 0,
-  "updatedAt": "2026-12-30T13:31:24.665Z"
+  "updatedAt": "2026-12-31T00:17:34.356Z"
 }
