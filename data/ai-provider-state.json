@@ -390,30 +390,11 @@
     },
     "Gemini": {
       "failures": 100,
-      "quotaBlockedUntil": 1798778464737,
-      "lastStatus": 0,
-      "lastError": "The operation was aborted due to timeout",
-      "lastClass": "transient",
+      "quotaBlockedUntil": 0,
+      "lastStatus": 200,
+      "lastError": null,
+      "lastClass": "success",
       "history": [
-        {
-          "at": 1796376679868,
-          "ok": true,
-          "class": "success",
-          "status": 200,
-          "latencyMs": 113392,
-          "usage": {
-            "promptTokenCount": 6147,
-            "candidatesTokenCount": 908,
-            "totalTokenCount": 7055,
-            "promptTokensDetails": [
-              {
-                "modality": "TEXT",
-                "tokenCount": 6147
-              }
-            ],
-            "serviceTier": "standard"
-          }
-        },
         {
           "at": 1796751219445,
           "ok": true,
@@ -696,23 +677,42 @@
           "ok": false,
           "class": "transient",
           "status": 0
+        },
+        {
+          "at": 1798844707182,
+          "ok": true,
+          "class": "success",
+          "status": 200,
+          "latencyMs": 27875,
+          "usage": {
+            "promptTokenCount": 4914,
+            "candidatesTokenCount": 486,
+            "totalTokenCount": 5400,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4914
+              }
+            ],
+            "serviceTier": "standard"
+          }
         }
       ],
-      "lastLatencyMs": 12347,
+      "lastLatencyMs": 27875,
       "lastUsage": {
-        "promptTokenCount": 5318,
-        "candidatesTokenCount": 760,
-        "totalTokenCount": 6078,
+        "promptTokenCount": 4914,
+        "candidatesTokenCount": 486,
+        "totalTokenCount": 5400,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 5318
+            "tokenCount": 4914
           }
         ],
         "serviceTier": "standard"
       },
-      "successes": 43,
-      "lastSuccessAt": "2026-12-31T23:02:16.125Z"
+      "successes": 44,
+      "lastSuccessAt": "2027-01-01T23:05:07.182Z"
     },
     "OpenAI": {
       "failures": 3,
@@ -1256,5 +1256,5 @@
     }
   },
   "rotationCursor": 0,
-  "updatedAt": "2027-01-01T14:14:27.100Z"
+  "updatedAt": "2027-01-01T23:05:07.668Z"
 }
